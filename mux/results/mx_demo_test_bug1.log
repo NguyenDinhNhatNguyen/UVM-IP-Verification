@@ -1,0 +1,451 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=mx_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.mx_tlm_pkg(fast)
+# Loading work.mx_seq_pkg(fast)
+# Loading work.mx_cfg_pkg(fast)
+# Loading work.mx_chk_pkg(fast)
+# Loading work.mx_agent_pkg(fast)
+# Loading work.mx_env_pkg(fast)
+# Loading work.mx_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.mux_if(fast)
+# Loading work.dut(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 348864582
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test mx_demo_test...
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 396000: uvm_test_top.env.agent.driver [driver] STIMULUS request #1: chan=0 data=0x00000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 401000: uvm_test_top.env.sb [sb] QUEUED #1: chan=0 data=0x00000000 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 451000: uvm_test_top.env.sb [sb] ENTRY #1: EXPECTED chan=0 data=0x00000000  ACTUAL chan=0 data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 706000: uvm_test_top.env.agent.driver [driver] STIMULUS request #2: chan=1 data=0x00000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 711000: uvm_test_top.env.sb [sb] QUEUED #2: chan=1 data=0x00000000 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 761000: uvm_test_top.env.sb [sb] ENTRY #2: EXPECTED chan=1 data=0x00000000  ACTUAL chan=1 data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 1016000: uvm_test_top.env.agent.driver [driver] STIMULUS request #3: chan=2 data=0x00000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 1021000: uvm_test_top.env.sb [sb] QUEUED #3: chan=2 data=0x00000000 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 1071000: uvm_test_top.env.sb [sb] ENTRY #3: EXPECTED chan=2 data=0x00000000  ACTUAL chan=2 data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 1326000: uvm_test_top.env.agent.driver [driver] STIMULUS request #4: chan=3 data=0x00000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 1331000: uvm_test_top.env.sb [sb] QUEUED #4: chan=3 data=0x00000000 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 1381000: uvm_test_top.env.sb [sb] ENTRY #4: EXPECTED chan=3 data=0x00000000  ACTUAL chan=3 data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 1636000: uvm_test_top.env.agent.driver [driver] STIMULUS request #5: chan=0 data=0xffffffff idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 1641000: uvm_test_top.env.sb [sb] QUEUED #5: chan=0 data=0xffffffff (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 1691000: uvm_test_top.env.sb [sb] ENTRY #5: EXPECTED chan=0 data=0xffffffff  ACTUAL chan=0 data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 1946000: uvm_test_top.env.agent.driver [driver] STIMULUS request #6: chan=1 data=0xffffffff idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 1951000: uvm_test_top.env.sb [sb] QUEUED #6: chan=1 data=0xffffffff (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 2001000: uvm_test_top.env.sb [sb] ENTRY #6: EXPECTED chan=1 data=0xffffffff  ACTUAL chan=1 data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 2256000: uvm_test_top.env.agent.driver [driver] STIMULUS request #7: chan=2 data=0xffffffff idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 2261000: uvm_test_top.env.sb [sb] QUEUED #7: chan=2 data=0xffffffff (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 2311000: uvm_test_top.env.sb [sb] ENTRY #7: EXPECTED chan=2 data=0xffffffff  ACTUAL chan=2 data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 2566000: uvm_test_top.env.agent.driver [driver] STIMULUS request #8: chan=3 data=0xffffffff idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 2571000: uvm_test_top.env.sb [sb] QUEUED #8: chan=3 data=0xffffffff (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 2621000: uvm_test_top.env.sb [sb] ENTRY #8: EXPECTED chan=3 data=0xffffffff  ACTUAL chan=3 data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 2876000: uvm_test_top.env.agent.driver [driver] STIMULUS request #9: chan=0 data=0x12345678 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 2881000: uvm_test_top.env.sb [sb] QUEUED #9: chan=0 data=0x12345678 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 2931000: uvm_test_top.env.sb [sb] ENTRY #9: EXPECTED chan=0 data=0x12345678  ACTUAL chan=0 data=0x78563412  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 3186000: uvm_test_top.env.agent.driver [driver] STIMULUS request #10: chan=1 data=0x12345678 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 3191000: uvm_test_top.env.sb [sb] QUEUED #10: chan=1 data=0x12345678 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 3241000: uvm_test_top.env.sb [sb] ENTRY #10: EXPECTED chan=1 data=0x12345678  ACTUAL chan=1 data=0x78563412  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 3496000: uvm_test_top.env.agent.driver [driver] STIMULUS request #11: chan=2 data=0x12345678 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 3501000: uvm_test_top.env.sb [sb] QUEUED #11: chan=2 data=0x12345678 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 3551000: uvm_test_top.env.sb [sb] ENTRY #11: EXPECTED chan=2 data=0x12345678  ACTUAL chan=2 data=0x78563412  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 3806000: uvm_test_top.env.agent.driver [driver] STIMULUS request #12: chan=3 data=0x12345678 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 3811000: uvm_test_top.env.sb [sb] QUEUED #12: chan=3 data=0x12345678 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 3861000: uvm_test_top.env.sb [sb] ENTRY #12: EXPECTED chan=3 data=0x12345678  ACTUAL chan=3 data=0x78563412  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 4116000: uvm_test_top.env.agent.driver [driver] STIMULUS request #13: chan=0 data=0x80000001 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 4121000: uvm_test_top.env.sb [sb] QUEUED #13: chan=0 data=0x80000001 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 4171000: uvm_test_top.env.sb [sb] ENTRY #13: EXPECTED chan=0 data=0x80000001  ACTUAL chan=0 data=0x01000080  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 4426000: uvm_test_top.env.agent.driver [driver] STIMULUS request #14: chan=1 data=0x80000001 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 4431000: uvm_test_top.env.sb [sb] QUEUED #14: chan=1 data=0x80000001 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 4481000: uvm_test_top.env.sb [sb] ENTRY #14: EXPECTED chan=1 data=0x80000001  ACTUAL chan=1 data=0x01000080  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 4736000: uvm_test_top.env.agent.driver [driver] STIMULUS request #15: chan=2 data=0x80000001 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 4741000: uvm_test_top.env.sb [sb] QUEUED #15: chan=2 data=0x80000001 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 4791000: uvm_test_top.env.sb [sb] ENTRY #15: EXPECTED chan=2 data=0x80000001  ACTUAL chan=2 data=0x01000080  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 5046000: uvm_test_top.env.agent.driver [driver] STIMULUS request #16: chan=3 data=0x80000001 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 5051000: uvm_test_top.env.sb [sb] QUEUED #16: chan=3 data=0x80000001 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 5101000: uvm_test_top.env.sb [sb] ENTRY #16: EXPECTED chan=3 data=0x80000001  ACTUAL chan=3 data=0x01000080  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 5356000: uvm_test_top.env.agent.driver [driver] STIMULUS request #17: chan=0 data=0xff000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 5361000: uvm_test_top.env.sb [sb] QUEUED #17: chan=0 data=0xff000000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 5411000: uvm_test_top.env.sb [sb] ENTRY #17: EXPECTED chan=0 data=0xff000000  ACTUAL chan=0 data=0x000000ff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 5666000: uvm_test_top.env.agent.driver [driver] STIMULUS request #18: chan=1 data=0xff000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 5671000: uvm_test_top.env.sb [sb] QUEUED #18: chan=1 data=0xff000000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 5721000: uvm_test_top.env.sb [sb] ENTRY #18: EXPECTED chan=1 data=0xff000000  ACTUAL chan=1 data=0x000000ff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 5976000: uvm_test_top.env.agent.driver [driver] STIMULUS request #19: chan=2 data=0xff000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 5981000: uvm_test_top.env.sb [sb] QUEUED #19: chan=2 data=0xff000000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 6031000: uvm_test_top.env.sb [sb] ENTRY #19: EXPECTED chan=2 data=0xff000000  ACTUAL chan=2 data=0x000000ff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 6286000: uvm_test_top.env.agent.driver [driver] STIMULUS request #20: chan=3 data=0xff000000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 6291000: uvm_test_top.env.sb [sb] QUEUED #20: chan=3 data=0xff000000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 6341000: uvm_test_top.env.sb [sb] ENTRY #20: EXPECTED chan=3 data=0xff000000  ACTUAL chan=3 data=0x000000ff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 6596000: uvm_test_top.env.agent.driver [driver] STIMULUS request #21: chan=0 data=0x00ff0000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 6601000: uvm_test_top.env.sb [sb] QUEUED #21: chan=0 data=0x00ff0000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 6651000: uvm_test_top.env.sb [sb] ENTRY #21: EXPECTED chan=0 data=0x00ff0000  ACTUAL chan=0 data=0x0000ff00  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 6906000: uvm_test_top.env.agent.driver [driver] STIMULUS request #22: chan=1 data=0x00ff0000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 6911000: uvm_test_top.env.sb [sb] QUEUED #22: chan=1 data=0x00ff0000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 6961000: uvm_test_top.env.sb [sb] ENTRY #22: EXPECTED chan=1 data=0x00ff0000  ACTUAL chan=1 data=0x0000ff00  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 7216000: uvm_test_top.env.agent.driver [driver] STIMULUS request #23: chan=2 data=0x00ff0000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 7221000: uvm_test_top.env.sb [sb] QUEUED #23: chan=2 data=0x00ff0000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 7271000: uvm_test_top.env.sb [sb] ENTRY #23: EXPECTED chan=2 data=0x00ff0000  ACTUAL chan=2 data=0x0000ff00  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 7526000: uvm_test_top.env.agent.driver [driver] STIMULUS request #24: chan=3 data=0x00ff0000 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 7531000: uvm_test_top.env.sb [sb] QUEUED #24: chan=3 data=0x00ff0000 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 7581000: uvm_test_top.env.sb [sb] ENTRY #24: EXPECTED chan=3 data=0x00ff0000  ACTUAL chan=3 data=0x0000ff00  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 7836000: uvm_test_top.env.agent.driver [driver] STIMULUS request #25: chan=0 data=0x0000ff00 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 7841000: uvm_test_top.env.sb [sb] QUEUED #25: chan=0 data=0x0000ff00 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 7891000: uvm_test_top.env.sb [sb] ENTRY #25: EXPECTED chan=0 data=0x0000ff00  ACTUAL chan=0 data=0x00ff0000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 8146000: uvm_test_top.env.agent.driver [driver] STIMULUS request #26: chan=1 data=0x0000ff00 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 8151000: uvm_test_top.env.sb [sb] QUEUED #26: chan=1 data=0x0000ff00 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 8201000: uvm_test_top.env.sb [sb] ENTRY #26: EXPECTED chan=1 data=0x0000ff00  ACTUAL chan=1 data=0x00ff0000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 8456000: uvm_test_top.env.agent.driver [driver] STIMULUS request #27: chan=2 data=0x0000ff00 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 8461000: uvm_test_top.env.sb [sb] QUEUED #27: chan=2 data=0x0000ff00 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 8511000: uvm_test_top.env.sb [sb] ENTRY #27: EXPECTED chan=2 data=0x0000ff00  ACTUAL chan=2 data=0x00ff0000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 8766000: uvm_test_top.env.agent.driver [driver] STIMULUS request #28: chan=3 data=0x0000ff00 idle_clks=30
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 8771000: uvm_test_top.env.sb [sb] QUEUED #28: chan=3 data=0x0000ff00 (outstanding words before: 0)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 8821000: uvm_test_top.env.sb [sb] ENTRY #28: EXPECTED chan=3 data=0x0000ff00  ACTUAL chan=3 data=0x00ff0000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9176000: uvm_test_top.env.agent.driver [driver] STIMULUS request #29: chan=0 data=0x96d33bd6 idle_clks=40
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9181000: uvm_test_top.env.sb [sb] QUEUED #29: chan=0 data=0x96d33bd6 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9186000: uvm_test_top.env.agent.driver [driver] STIMULUS request #30: chan=0 data=0x84c15d9c idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9191000: uvm_test_top.env.sb [sb] QUEUED #30: chan=0 data=0x84c15d9c (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9196000: uvm_test_top.env.agent.driver [driver] STIMULUS request #31: chan=0 data=0x0f93a605 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9201000: uvm_test_top.env.sb [sb] QUEUED #31: chan=0 data=0x0f93a605 (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9206000: uvm_test_top.env.agent.driver [driver] STIMULUS request #32: chan=0 data=0x31c22d4e idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9211000: uvm_test_top.env.sb [sb] QUEUED #32: chan=0 data=0x31c22d4e (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9216000: uvm_test_top.env.agent.driver [driver] STIMULUS request #33: chan=0 data=0xa5ca2eed idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9221000: uvm_test_top.env.sb [sb] QUEUED #33: chan=0 data=0xa5ca2eed (outstanding words before: 4)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9231000: uvm_test_top.env.sb [sb] ENTRY #29: EXPECTED chan=0 data=0x96d33bd6  ACTUAL chan=0 data=0xd63bd396  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9271000: uvm_test_top.env.sb [sb] ENTRY #30: EXPECTED chan=0 data=0x84c15d9c  ACTUAL chan=0 data=0x9c5dc184  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9311000: uvm_test_top.env.sb [sb] ENTRY #31: EXPECTED chan=0 data=0x0f93a605  ACTUAL chan=0 data=0x05a6930f  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9351000: uvm_test_top.env.sb [sb] ENTRY #32: EXPECTED chan=0 data=0x31c22d4e  ACTUAL chan=0 data=0x4e2dc231  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9391000: uvm_test_top.env.sb [sb] ENTRY #33: EXPECTED chan=0 data=0xa5ca2eed  ACTUAL chan=0 data=0xed2ecaa5  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9626000: uvm_test_top.env.agent.driver [driver] STIMULUS request #34: chan=0 data=0x5d4f83a9 idle_clks=40
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9631000: uvm_test_top.env.sb [sb] QUEUED #34: chan=0 data=0x5d4f83a9 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9636000: uvm_test_top.env.agent.driver [driver] STIMULUS request #35: chan=1 data=0x88515f7e idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9641000: uvm_test_top.env.sb [sb] QUEUED #35: chan=1 data=0x88515f7e (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9646000: uvm_test_top.env.agent.driver [driver] STIMULUS request #36: chan=0 data=0xf1e24b75 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9651000: uvm_test_top.env.sb [sb] QUEUED #36: chan=0 data=0xf1e24b75 (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9656000: uvm_test_top.env.agent.driver [driver] STIMULUS request #37: chan=0 data=0xce87d621 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9661000: uvm_test_top.env.sb [sb] QUEUED #37: chan=0 data=0xce87d621 (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 9666000: uvm_test_top.env.agent.driver [driver] STIMULUS request #38: chan=1 data=0x002bfc06 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 9671000: uvm_test_top.env.sb [sb] QUEUED #38: chan=1 data=0x002bfc06 (outstanding words before: 4)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9681000: uvm_test_top.env.sb [sb] ENTRY #34: EXPECTED chan=0 data=0x5d4f83a9  ACTUAL chan=0 data=0xa9834f5d  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9721000: uvm_test_top.env.sb [sb] ENTRY #35: EXPECTED chan=1 data=0x88515f7e  ACTUAL chan=1 data=0x7e5f5188  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9761000: uvm_test_top.env.sb [sb] ENTRY #36: EXPECTED chan=0 data=0xf1e24b75  ACTUAL chan=0 data=0x754be2f1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9801000: uvm_test_top.env.sb [sb] ENTRY #37: EXPECTED chan=0 data=0xce87d621  ACTUAL chan=0 data=0x21d687ce  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 9841000: uvm_test_top.env.sb [sb] ENTRY #38: EXPECTED chan=1 data=0x002bfc06  ACTUAL chan=1 data=0x06fc2b00  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10076000: uvm_test_top.env.agent.driver [driver] STIMULUS request #39: chan=0 data=0x1edf7292 idle_clks=40
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10081000: uvm_test_top.env.sb [sb] QUEUED #39: chan=0 data=0x1edf7292 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10086000: uvm_test_top.env.agent.driver [driver] STIMULUS request #40: chan=2 data=0x5bed57c1 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10091000: uvm_test_top.env.sb [sb] QUEUED #40: chan=2 data=0x5bed57c1 (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10096000: uvm_test_top.env.agent.driver [driver] STIMULUS request #41: chan=0 data=0x552083f1 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10101000: uvm_test_top.env.sb [sb] QUEUED #41: chan=0 data=0x552083f1 (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10106000: uvm_test_top.env.agent.driver [driver] STIMULUS request #42: chan=0 data=0x2e7de0c6 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10111000: uvm_test_top.env.sb [sb] QUEUED #42: chan=0 data=0x2e7de0c6 (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10116000: uvm_test_top.env.agent.driver [driver] STIMULUS request #43: chan=2 data=0x8fd13c3a idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10121000: uvm_test_top.env.sb [sb] QUEUED #43: chan=2 data=0x8fd13c3a (outstanding words before: 4)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10131000: uvm_test_top.env.sb [sb] ENTRY #39: EXPECTED chan=0 data=0x1edf7292  ACTUAL chan=0 data=0x9272df1e  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10171000: uvm_test_top.env.sb [sb] ENTRY #40: EXPECTED chan=2 data=0x5bed57c1  ACTUAL chan=2 data=0xc157ed5b  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10211000: uvm_test_top.env.sb [sb] ENTRY #41: EXPECTED chan=0 data=0x552083f1  ACTUAL chan=0 data=0xf1832055  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10251000: uvm_test_top.env.sb [sb] ENTRY #42: EXPECTED chan=0 data=0x2e7de0c6  ACTUAL chan=0 data=0xc6e07d2e  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10291000: uvm_test_top.env.sb [sb] ENTRY #43: EXPECTED chan=2 data=0x8fd13c3a  ACTUAL chan=2 data=0x3a3cd18f  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10526000: uvm_test_top.env.agent.driver [driver] STIMULUS request #44: chan=0 data=0xa8bd5aaf idle_clks=40
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10531000: uvm_test_top.env.sb [sb] QUEUED #44: chan=0 data=0xa8bd5aaf (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10536000: uvm_test_top.env.agent.driver [driver] STIMULUS request #45: chan=3 data=0xf833a682 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10541000: uvm_test_top.env.sb [sb] QUEUED #45: chan=3 data=0xf833a682 (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10546000: uvm_test_top.env.agent.driver [driver] STIMULUS request #46: chan=0 data=0x24a0b0a1 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10551000: uvm_test_top.env.sb [sb] QUEUED #46: chan=0 data=0x24a0b0a1 (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10556000: uvm_test_top.env.agent.driver [driver] STIMULUS request #47: chan=0 data=0xc22eb006 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10561000: uvm_test_top.env.sb [sb] QUEUED #47: chan=0 data=0xc22eb006 (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10566000: uvm_test_top.env.agent.driver [driver] STIMULUS request #48: chan=3 data=0xf6b01da9 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10571000: uvm_test_top.env.sb [sb] QUEUED #48: chan=3 data=0xf6b01da9 (outstanding words before: 4)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10576000: uvm_test_top.env.agent.driver [driver] STIMULUS request #49: chan=0 data=0x943bead2 idle_clks=0
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10581000: uvm_test_top.env.sb [sb] ENTRY #44: EXPECTED chan=0 data=0xa8bd5aaf  ACTUAL chan=0 data=0xaf5abda8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10581000: uvm_test_top.env.sb [sb] QUEUED #49: chan=0 data=0x943bead2 (outstanding words before: 5)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10586000: uvm_test_top.env.agent.driver [driver] STIMULUS request #50: chan=1 data=0xd3826f54 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10591000: uvm_test_top.env.sb [sb] QUEUED #50: chan=1 data=0xd3826f54 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10621000: uvm_test_top.env.sb [sb] ENTRY #45: EXPECTED chan=3 data=0xf833a682  ACTUAL chan=3 data=0x82a633f8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10626000: uvm_test_top.env.agent.driver [driver] STIMULUS request #51: chan=2 data=0x74994c0b idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10631000: uvm_test_top.env.sb [sb] QUEUED #51: chan=2 data=0x74994c0b (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10661000: uvm_test_top.env.sb [sb] ENTRY #46: EXPECTED chan=0 data=0x24a0b0a1  ACTUAL chan=0 data=0xa1b0a024  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10666000: uvm_test_top.env.agent.driver [driver] STIMULUS request #52: chan=3 data=0x424e6438 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10671000: uvm_test_top.env.sb [sb] QUEUED #52: chan=3 data=0x424e6438 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10701000: uvm_test_top.env.sb [sb] ENTRY #47: EXPECTED chan=0 data=0xc22eb006  ACTUAL chan=0 data=0x06b02ec2  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10706000: uvm_test_top.env.agent.driver [driver] STIMULUS request #53: chan=0 data=0x27d9f966 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10711000: uvm_test_top.env.sb [sb] QUEUED #53: chan=0 data=0x27d9f966 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10741000: uvm_test_top.env.sb [sb] ENTRY #48: EXPECTED chan=3 data=0xf6b01da9  ACTUAL chan=3 data=0xa91db0f6  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10746000: uvm_test_top.env.agent.driver [driver] STIMULUS request #54: chan=1 data=0x13c6920c idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10751000: uvm_test_top.env.sb [sb] QUEUED #54: chan=1 data=0x13c6920c (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10781000: uvm_test_top.env.sb [sb] ENTRY #49: EXPECTED chan=0 data=0x943bead2  ACTUAL chan=0 data=0xd2ea3b94  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10786000: uvm_test_top.env.agent.driver [driver] STIMULUS request #55: chan=2 data=0x9ad39234 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10791000: uvm_test_top.env.sb [sb] QUEUED #55: chan=2 data=0x9ad39234 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10821000: uvm_test_top.env.sb [sb] ENTRY #50: EXPECTED chan=1 data=0xd3826f54  ACTUAL chan=1 data=0x546f82d3  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10826000: uvm_test_top.env.agent.driver [driver] STIMULUS request #56: chan=3 data=0x0cae0b64 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10831000: uvm_test_top.env.sb [sb] QUEUED #56: chan=3 data=0x0cae0b64 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10861000: uvm_test_top.env.sb [sb] ENTRY #51: EXPECTED chan=2 data=0x74994c0b  ACTUAL chan=2 data=0x0b4c9974  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10866000: uvm_test_top.env.agent.driver [driver] STIMULUS request #57: chan=0 data=0x6bb538a9 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10871000: uvm_test_top.env.sb [sb] QUEUED #57: chan=0 data=0x6bb538a9 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10901000: uvm_test_top.env.sb [sb] ENTRY #52: EXPECTED chan=3 data=0x424e6438  ACTUAL chan=3 data=0x38644e42  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10906000: uvm_test_top.env.agent.driver [driver] STIMULUS request #58: chan=1 data=0x43ff8282 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10911000: uvm_test_top.env.sb [sb] QUEUED #58: chan=1 data=0x43ff8282 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10941000: uvm_test_top.env.sb [sb] ENTRY #53: EXPECTED chan=0 data=0x27d9f966  ACTUAL chan=0 data=0x66f9d927  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10946000: uvm_test_top.env.agent.driver [driver] STIMULUS request #59: chan=2 data=0x5b717041 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10951000: uvm_test_top.env.sb [sb] QUEUED #59: chan=2 data=0x5b717041 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 10981000: uvm_test_top.env.sb [sb] ENTRY #54: EXPECTED chan=1 data=0x13c6920c  ACTUAL chan=1 data=0x0c92c613  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 10986000: uvm_test_top.env.agent.driver [driver] STIMULUS request #60: chan=3 data=0x18753553 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 10991000: uvm_test_top.env.sb [sb] QUEUED #60: chan=3 data=0x18753553 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11021000: uvm_test_top.env.sb [sb] ENTRY #55: EXPECTED chan=2 data=0x9ad39234  ACTUAL chan=2 data=0x3492d39a  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11026000: uvm_test_top.env.agent.driver [driver] STIMULUS request #61: chan=0 data=0x716cefbd idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11031000: uvm_test_top.env.sb [sb] QUEUED #61: chan=0 data=0x716cefbd (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11061000: uvm_test_top.env.sb [sb] ENTRY #56: EXPECTED chan=3 data=0x0cae0b64  ACTUAL chan=3 data=0x640bae0c  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11066000: uvm_test_top.env.agent.driver [driver] STIMULUS request #62: chan=1 data=0x7309badf idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11071000: uvm_test_top.env.sb [sb] QUEUED #62: chan=1 data=0x7309badf (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11101000: uvm_test_top.env.sb [sb] ENTRY #57: EXPECTED chan=0 data=0x6bb538a9  ACTUAL chan=0 data=0xa938b56b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11106000: uvm_test_top.env.agent.driver [driver] STIMULUS request #63: chan=2 data=0xafbac801 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11111000: uvm_test_top.env.sb [sb] QUEUED #63: chan=2 data=0xafbac801 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11141000: uvm_test_top.env.sb [sb] ENTRY #58: EXPECTED chan=1 data=0x43ff8282  ACTUAL chan=1 data=0x8282ff43  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11146000: uvm_test_top.env.agent.driver [driver] STIMULUS request #64: chan=3 data=0x4e314081 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11151000: uvm_test_top.env.sb [sb] QUEUED #64: chan=3 data=0x4e314081 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11181000: uvm_test_top.env.sb [sb] ENTRY #59: EXPECTED chan=2 data=0x5b717041  ACTUAL chan=2 data=0x4170715b  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11221000: uvm_test_top.env.sb [sb] ENTRY #60: EXPECTED chan=3 data=0x18753553  ACTUAL chan=3 data=0x53357518  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11261000: uvm_test_top.env.sb [sb] ENTRY #61: EXPECTED chan=0 data=0x716cefbd  ACTUAL chan=0 data=0xbdef6c71  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11301000: uvm_test_top.env.sb [sb] ENTRY #62: EXPECTED chan=1 data=0x7309badf  ACTUAL chan=1 data=0xdfba0973  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11341000: uvm_test_top.env.sb [sb] ENTRY #63: EXPECTED chan=2 data=0xafbac801  ACTUAL chan=2 data=0x01c8baaf  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11381000: uvm_test_top.env.sb [sb] ENTRY #64: EXPECTED chan=3 data=0x4e314081  ACTUAL chan=3 data=0x8140314e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11556000: uvm_test_top.env.agent.driver [driver] STIMULUS request #65: chan=0 data=0x00000000 idle_clks=40
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11561000: uvm_test_top.env.sb [sb] QUEUED #65: chan=0 data=0x00000000 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11596000: uvm_test_top.env.agent.driver [driver] STIMULUS request #66: chan=2 data=0xbf78df89 idle_clks=3
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11601000: uvm_test_top.env.sb [sb] QUEUED #66: chan=2 data=0xbf78df89 (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11606000: uvm_test_top.env.agent.driver [driver] STIMULUS request #67: chan=3 data=0x30389b5d idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(106) @ 11611000: uvm_test_top.env.sb [sb] ENTRY #65: EXPECTED chan=0 data=0x00000000  ACTUAL chan=0 data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11611000: uvm_test_top.env.sb [sb] QUEUED #67: chan=3 data=0x30389b5d (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11616000: uvm_test_top.env.agent.driver [driver] STIMULUS request #68: chan=1 data=0x8e770ac7 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11621000: uvm_test_top.env.sb [sb] QUEUED #68: chan=1 data=0x8e770ac7 (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11636000: uvm_test_top.env.agent.driver [driver] STIMULUS request #69: chan=3 data=0x72e3a7a4 idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11641000: uvm_test_top.env.sb [sb] QUEUED #69: chan=3 data=0x72e3a7a4 (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11646000: uvm_test_top.env.agent.driver [driver] STIMULUS request #70: chan=1 data=0x856b5902 idle_clks=0
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11651000: uvm_test_top.env.sb [sb] ENTRY #66: EXPECTED chan=2 data=0xbf78df89  ACTUAL chan=2 data=0x89df78bf  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11651000: uvm_test_top.env.sb [sb] QUEUED #70: chan=1 data=0x856b5902 (outstanding words before: 4)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11656000: uvm_test_top.env.agent.driver [driver] STIMULUS request #71: chan=3 data=0x9def1603 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11661000: uvm_test_top.env.sb [sb] QUEUED #71: chan=3 data=0x9def1603 (outstanding words before: 4)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11666000: uvm_test_top.env.agent.driver [driver] STIMULUS request #72: chan=2 data=0x5570dd95 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11671000: uvm_test_top.env.sb [sb] QUEUED #72: chan=2 data=0x5570dd95 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11691000: uvm_test_top.env.sb [sb] ENTRY #67: EXPECTED chan=3 data=0x30389b5d  ACTUAL chan=3 data=0x5d9b3830  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11696000: uvm_test_top.env.agent.driver [driver] STIMULUS request #73: chan=3 data=0x4274ccfd idle_clks=2
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11701000: uvm_test_top.env.sb [sb] QUEUED #73: chan=3 data=0x4274ccfd (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11731000: uvm_test_top.env.sb [sb] ENTRY #68: EXPECTED chan=1 data=0x8e770ac7  ACTUAL chan=1 data=0xc70a778e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11736000: uvm_test_top.env.agent.driver [driver] STIMULUS request #74: chan=1 data=0x4d106898 idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11741000: uvm_test_top.env.sb [sb] QUEUED #74: chan=1 data=0x4d106898 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11771000: uvm_test_top.env.sb [sb] ENTRY #69: EXPECTED chan=3 data=0x72e3a7a4  ACTUAL chan=3 data=0xa4a7e372  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11776000: uvm_test_top.env.agent.driver [driver] STIMULUS request #75: chan=3 data=0xce449763 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11781000: uvm_test_top.env.sb [sb] QUEUED #75: chan=3 data=0xce449763 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11811000: uvm_test_top.env.sb [sb] ENTRY #70: EXPECTED chan=1 data=0x856b5902  ACTUAL chan=1 data=0x02596b85  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11816000: uvm_test_top.env.agent.driver [driver] STIMULUS request #76: chan=0 data=0x2333501a idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11821000: uvm_test_top.env.sb [sb] QUEUED #76: chan=0 data=0x2333501a (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11851000: uvm_test_top.env.sb [sb] ENTRY #71: EXPECTED chan=3 data=0x9def1603  ACTUAL chan=3 data=0x0316ef9d  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11856000: uvm_test_top.env.agent.driver [driver] STIMULUS request #77: chan=0 data=0x7b2ccb6d idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11861000: uvm_test_top.env.sb [sb] QUEUED #77: chan=0 data=0x7b2ccb6d (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11891000: uvm_test_top.env.sb [sb] ENTRY #72: EXPECTED chan=2 data=0x5570dd95  ACTUAL chan=2 data=0x95dd7055  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11896000: uvm_test_top.env.agent.driver [driver] STIMULUS request #78: chan=2 data=0xbbb17a57 idle_clks=3
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11901000: uvm_test_top.env.sb [sb] QUEUED #78: chan=2 data=0xbbb17a57 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11931000: uvm_test_top.env.sb [sb] ENTRY #73: EXPECTED chan=3 data=0x4274ccfd  ACTUAL chan=3 data=0xfdcc7442  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11936000: uvm_test_top.env.agent.driver [driver] STIMULUS request #79: chan=2 data=0xa9302868 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11941000: uvm_test_top.env.sb [sb] QUEUED #79: chan=2 data=0xa9302868 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 11971000: uvm_test_top.env.sb [sb] ENTRY #74: EXPECTED chan=1 data=0x4d106898  ACTUAL chan=1 data=0x9868104d  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 11976000: uvm_test_top.env.agent.driver [driver] STIMULUS request #80: chan=1 data=0x1210c812 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 11981000: uvm_test_top.env.sb [sb] QUEUED #80: chan=1 data=0x1210c812 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12011000: uvm_test_top.env.sb [sb] ENTRY #75: EXPECTED chan=3 data=0xce449763  ACTUAL chan=3 data=0x639744ce  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12016000: uvm_test_top.env.agent.driver [driver] STIMULUS request #81: chan=1 data=0x9b41a7b8 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12021000: uvm_test_top.env.sb [sb] QUEUED #81: chan=1 data=0x9b41a7b8 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12051000: uvm_test_top.env.sb [sb] ENTRY #76: EXPECTED chan=0 data=0x2333501a  ACTUAL chan=0 data=0x1a503323  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12056000: uvm_test_top.env.agent.driver [driver] STIMULUS request #82: chan=2 data=0x9663e0b3 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12061000: uvm_test_top.env.sb [sb] QUEUED #82: chan=2 data=0x9663e0b3 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12091000: uvm_test_top.env.sb [sb] ENTRY #77: EXPECTED chan=0 data=0x7b2ccb6d  ACTUAL chan=0 data=0x6dcb2c7b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12096000: uvm_test_top.env.agent.driver [driver] STIMULUS request #83: chan=1 data=0xcbfad387 idle_clks=2
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12101000: uvm_test_top.env.sb [sb] QUEUED #83: chan=1 data=0xcbfad387 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12131000: uvm_test_top.env.sb [sb] ENTRY #78: EXPECTED chan=2 data=0xbbb17a57  ACTUAL chan=2 data=0x577ab1bb  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12136000: uvm_test_top.env.agent.driver [driver] STIMULUS request #84: chan=1 data=0xcbca5c4d idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12141000: uvm_test_top.env.sb [sb] QUEUED #84: chan=1 data=0xcbca5c4d (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12171000: uvm_test_top.env.sb [sb] ENTRY #79: EXPECTED chan=2 data=0xa9302868  ACTUAL chan=2 data=0x682830a9  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12176000: uvm_test_top.env.agent.driver [driver] STIMULUS request #85: chan=1 data=0xae91ea5c idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12181000: uvm_test_top.env.sb [sb] QUEUED #85: chan=1 data=0xae91ea5c (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12211000: uvm_test_top.env.sb [sb] ENTRY #80: EXPECTED chan=1 data=0x1210c812  ACTUAL chan=1 data=0x12c81012  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12216000: uvm_test_top.env.agent.driver [driver] STIMULUS request #86: chan=2 data=0xe6eb3361 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12221000: uvm_test_top.env.sb [sb] QUEUED #86: chan=2 data=0xe6eb3361 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12251000: uvm_test_top.env.sb [sb] ENTRY #81: EXPECTED chan=1 data=0x9b41a7b8  ACTUAL chan=1 data=0xb8a7419b  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12291000: uvm_test_top.env.sb [sb] ENTRY #82: EXPECTED chan=2 data=0x9663e0b3  ACTUAL chan=2 data=0xb3e06396  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12316000: uvm_test_top.env.agent.driver [driver] STIMULUS request #87: chan=0 data=0x173e3b2e idle_clks=9
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12321000: uvm_test_top.env.sb [sb] QUEUED #87: chan=0 data=0x173e3b2e (outstanding words before: 4)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12326000: uvm_test_top.env.agent.driver [driver] STIMULUS request #88: chan=1 data=0xef1a36fb idle_clks=0
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12331000: uvm_test_top.env.sb [sb] ENTRY #83: EXPECTED chan=1 data=0xcbfad387  ACTUAL chan=1 data=0x87d3facb  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12331000: uvm_test_top.env.sb [sb] QUEUED #88: chan=1 data=0xef1a36fb (outstanding words before: 5)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12336000: uvm_test_top.env.agent.driver [driver] STIMULUS request #89: chan=3 data=0x32dab789 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12341000: uvm_test_top.env.sb [sb] QUEUED #89: chan=3 data=0x32dab789 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12371000: uvm_test_top.env.sb [sb] ENTRY #84: EXPECTED chan=1 data=0xcbca5c4d  ACTUAL chan=1 data=0x4d5ccacb  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12376000: uvm_test_top.env.agent.driver [driver] STIMULUS request #90: chan=0 data=0xe6e2bd8e idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12381000: uvm_test_top.env.sb [sb] QUEUED #90: chan=0 data=0xe6e2bd8e (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12411000: uvm_test_top.env.sb [sb] ENTRY #85: EXPECTED chan=1 data=0xae91ea5c  ACTUAL chan=1 data=0x5cea91ae  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12416000: uvm_test_top.env.agent.driver [driver] STIMULUS request #91: chan=3 data=0x6b303980 idle_clks=3
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12421000: uvm_test_top.env.sb [sb] QUEUED #91: chan=3 data=0x6b303980 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12451000: uvm_test_top.env.sb [sb] ENTRY #86: EXPECTED chan=2 data=0xe6eb3361  ACTUAL chan=2 data=0x6133ebe6  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12456000: uvm_test_top.env.agent.driver [driver] STIMULUS request #92: chan=3 data=0xbd93eaf2 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12461000: uvm_test_top.env.sb [sb] QUEUED #92: chan=3 data=0xbd93eaf2 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12491000: uvm_test_top.env.sb [sb] ENTRY #87: EXPECTED chan=0 data=0x173e3b2e  ACTUAL chan=0 data=0x2e3b3e17  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12496000: uvm_test_top.env.agent.driver [driver] STIMULUS request #93: chan=1 data=0x20289274 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12501000: uvm_test_top.env.sb [sb] QUEUED #93: chan=1 data=0x20289274 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12531000: uvm_test_top.env.sb [sb] ENTRY #88: EXPECTED chan=1 data=0xef1a36fb  ACTUAL chan=1 data=0xfb361aef  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12536000: uvm_test_top.env.agent.driver [driver] STIMULUS request #94: chan=1 data=0x65e63444 idle_clks=3
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12541000: uvm_test_top.env.sb [sb] QUEUED #94: chan=1 data=0x65e63444 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12571000: uvm_test_top.env.sb [sb] ENTRY #89: EXPECTED chan=3 data=0x32dab789  ACTUAL chan=3 data=0x89b7da32  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12576000: uvm_test_top.env.agent.driver [driver] STIMULUS request #95: chan=2 data=0x362dc631 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12581000: uvm_test_top.env.sb [sb] QUEUED #95: chan=2 data=0x362dc631 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12611000: uvm_test_top.env.sb [sb] ENTRY #90: EXPECTED chan=0 data=0xe6e2bd8e  ACTUAL chan=0 data=0x8ebde2e6  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12616000: uvm_test_top.env.agent.driver [driver] STIMULUS request #96: chan=2 data=0xfe08c4ee idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12621000: uvm_test_top.env.sb [sb] QUEUED #96: chan=2 data=0xfe08c4ee (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12651000: uvm_test_top.env.sb [sb] ENTRY #91: EXPECTED chan=3 data=0x6b303980  ACTUAL chan=3 data=0x8039306b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12656000: uvm_test_top.env.agent.driver [driver] STIMULUS request #97: chan=2 data=0x929f9744 idle_clks=3
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12661000: uvm_test_top.env.sb [sb] QUEUED #97: chan=2 data=0x929f9744 (outstanding words before: 5)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12691000: uvm_test_top.env.sb [sb] ENTRY #92: EXPECTED chan=3 data=0xbd93eaf2  ACTUAL chan=3 data=0xf2ea93bd  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12731000: uvm_test_top.env.sb [sb] ENTRY #93: EXPECTED chan=1 data=0x20289274  ACTUAL chan=1 data=0x74922820  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12746000: uvm_test_top.env.agent.driver [driver] STIMULUS request #98: chan=1 data=0x56c71934 idle_clks=8
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12751000: uvm_test_top.env.sb [sb] QUEUED #98: chan=1 data=0x56c71934 (outstanding words before: 4)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12771000: uvm_test_top.env.sb [sb] ENTRY #94: EXPECTED chan=1 data=0x65e63444  ACTUAL chan=1 data=0x4434e665  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12811000: uvm_test_top.env.sb [sb] ENTRY #95: EXPECTED chan=2 data=0x362dc631  ACTUAL chan=2 data=0x31c62d36  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12846000: uvm_test_top.env.agent.driver [driver] STIMULUS request #99: chan=0 data=0x9a269205 idle_clks=9
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12851000: uvm_test_top.env.sb [sb] ENTRY #96: EXPECTED chan=2 data=0xfe08c4ee  ACTUAL chan=2 data=0xeec408fe  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12851000: uvm_test_top.env.sb [sb] QUEUED #99: chan=0 data=0x9a269205 (outstanding words before: 3)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12891000: uvm_test_top.env.sb [sb] ENTRY #97: EXPECTED chan=2 data=0x929f9744  ACTUAL chan=2 data=0x44979f92  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12931000: uvm_test_top.env.sb [sb] ENTRY #98: EXPECTED chan=1 data=0x56c71934  ACTUAL chan=1 data=0x3419c756  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12956000: uvm_test_top.env.agent.driver [driver] STIMULUS request #100: chan=2 data=0x5d564f76 idle_clks=10
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12961000: uvm_test_top.env.sb [sb] QUEUED #100: chan=2 data=0x5d564f76 (outstanding words before: 1)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 12971000: uvm_test_top.env.sb [sb] ENTRY #99: EXPECTED chan=0 data=0x9a269205  ACTUAL chan=0 data=0x0592269a  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12976000: uvm_test_top.env.agent.driver [driver] STIMULUS request #101: chan=3 data=0x91b8f99b idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12981000: uvm_test_top.env.sb [sb] QUEUED #101: chan=3 data=0x91b8f99b (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 12986000: uvm_test_top.env.agent.driver [driver] STIMULUS request #102: chan=3 data=0xcc4c2ada idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 12991000: uvm_test_top.env.sb [sb] QUEUED #102: chan=3 data=0xcc4c2ada (outstanding words before: 2)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13011000: uvm_test_top.env.sb [sb] ENTRY #100: EXPECTED chan=2 data=0x5d564f76  ACTUAL chan=2 data=0x764f565d  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13051000: uvm_test_top.env.sb [sb] ENTRY #101: EXPECTED chan=3 data=0x91b8f99b  ACTUAL chan=3 data=0x9bf9b891  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13076000: uvm_test_top.env.agent.driver [driver] STIMULUS request #103: chan=1 data=0x96d29049 idle_clks=8
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13081000: uvm_test_top.env.sb [sb] QUEUED #103: chan=1 data=0x96d29049 (outstanding words before: 1)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13091000: uvm_test_top.env.sb [sb] ENTRY #102: EXPECTED chan=3 data=0xcc4c2ada  ACTUAL chan=3 data=0xda2a4ccc  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13096000: uvm_test_top.env.agent.driver [driver] STIMULUS request #104: chan=3 data=0xb5c8e800 idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13101000: uvm_test_top.env.sb [sb] QUEUED #104: chan=3 data=0xb5c8e800 (outstanding words before: 1)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13131000: uvm_test_top.env.sb [sb] ENTRY #103: EXPECTED chan=1 data=0x96d29049  ACTUAL chan=1 data=0x4990d296  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13171000: uvm_test_top.env.sb [sb] ENTRY #104: EXPECTED chan=3 data=0xb5c8e800  ACTUAL chan=3 data=0x00e8c8b5  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13186000: uvm_test_top.env.agent.driver [driver] STIMULUS request #105: chan=3 data=0xd021681a idle_clks=8
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13191000: uvm_test_top.env.sb [sb] QUEUED #105: chan=3 data=0xd021681a (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13196000: uvm_test_top.env.agent.driver [driver] STIMULUS request #106: chan=1 data=0xeb6deacf idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13201000: uvm_test_top.env.sb [sb] QUEUED #106: chan=1 data=0xeb6deacf (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13206000: uvm_test_top.env.agent.driver [driver] STIMULUS request #107: chan=1 data=0x1f000e44 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13211000: uvm_test_top.env.sb [sb] QUEUED #107: chan=1 data=0x1f000e44 (outstanding words before: 2)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13241000: uvm_test_top.env.sb [sb] ENTRY #105: EXPECTED chan=3 data=0xd021681a  ACTUAL chan=3 data=0x1a6821d0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13246000: uvm_test_top.env.agent.driver [driver] STIMULUS request #108: chan=2 data=0x8f84d618 idle_clks=3
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13251000: uvm_test_top.env.sb [sb] QUEUED #108: chan=2 data=0x8f84d618 (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13276000: uvm_test_top.env.agent.driver [driver] STIMULUS request #109: chan=3 data=0x5be1b045 idle_clks=2
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13281000: uvm_test_top.env.sb [sb] ENTRY #106: EXPECTED chan=1 data=0xeb6deacf  ACTUAL chan=1 data=0xcfea6deb  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13281000: uvm_test_top.env.sb [sb] QUEUED #109: chan=3 data=0x5be1b045 (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13296000: uvm_test_top.env.agent.driver [driver] STIMULUS request #110: chan=2 data=0x48e88e45 idle_clks=1
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13301000: uvm_test_top.env.sb [sb] QUEUED #110: chan=2 data=0x48e88e45 (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13306000: uvm_test_top.env.agent.driver [driver] STIMULUS request #111: chan=1 data=0x63988b37 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13311000: uvm_test_top.env.sb [sb] QUEUED #111: chan=1 data=0x63988b37 (outstanding words before: 4)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13321000: uvm_test_top.env.sb [sb] ENTRY #107: EXPECTED chan=1 data=0x1f000e44  ACTUAL chan=1 data=0x440e001f  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13361000: uvm_test_top.env.sb [sb] ENTRY #108: EXPECTED chan=2 data=0x8f84d618  ACTUAL chan=2 data=0x18d6848f  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13386000: uvm_test_top.env.agent.driver [driver] STIMULUS request #112: chan=1 data=0x47a78a7d idle_clks=7
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13391000: uvm_test_top.env.sb [sb] QUEUED #112: chan=1 data=0x47a78a7d (outstanding words before: 3)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13401000: uvm_test_top.env.sb [sb] ENTRY #109: EXPECTED chan=3 data=0x5be1b045  ACTUAL chan=3 data=0x45b0e15b  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13441000: uvm_test_top.env.sb [sb] ENTRY #110: EXPECTED chan=2 data=0x48e88e45  ACTUAL chan=2 data=0x458ee848  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13481000: uvm_test_top.env.sb [sb] ENTRY #111: EXPECTED chan=1 data=0x63988b37  ACTUAL chan=1 data=0x378b9863  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13506000: uvm_test_top.env.agent.driver [driver] STIMULUS request #113: chan=0 data=0x3de96e06 idle_clks=11
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13511000: uvm_test_top.env.sb [sb] QUEUED #113: chan=0 data=0x3de96e06 (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13516000: uvm_test_top.env.agent.driver [driver] STIMULUS request #114: chan=0 data=0x1e65943b idle_clks=0
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13521000: uvm_test_top.env.sb [sb] ENTRY #112: EXPECTED chan=1 data=0x47a78a7d  ACTUAL chan=1 data=0x7d8aa747  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13521000: uvm_test_top.env.sb [sb] QUEUED #114: chan=0 data=0x1e65943b (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13556000: uvm_test_top.env.agent.driver [driver] STIMULUS request #115: chan=2 data=0x84f9b64d idle_clks=3
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13561000: uvm_test_top.env.sb [sb] ENTRY #113: EXPECTED chan=0 data=0x3de96e06  ACTUAL chan=0 data=0x066ee93d  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13561000: uvm_test_top.env.sb [sb] QUEUED #115: chan=2 data=0x84f9b64d (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13566000: uvm_test_top.env.agent.driver [driver] STIMULUS request #116: chan=3 data=0xe60faa96 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13571000: uvm_test_top.env.sb [sb] QUEUED #116: chan=3 data=0xe60faa96 (outstanding words before: 2)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13601000: uvm_test_top.env.sb [sb] ENTRY #114: EXPECTED chan=0 data=0x1e65943b  ACTUAL chan=0 data=0x3b94651e  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13641000: uvm_test_top.env.sb [sb] ENTRY #115: EXPECTED chan=2 data=0x84f9b64d  ACTUAL chan=2 data=0x4db6f984  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13646000: uvm_test_top.env.agent.driver [driver] STIMULUS request #117: chan=1 data=0xc256f732 idle_clks=7
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13651000: uvm_test_top.env.sb [sb] QUEUED #117: chan=1 data=0xc256f732 (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13656000: uvm_test_top.env.agent.driver [driver] STIMULUS request #118: chan=3 data=0x270b9b8d idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13661000: uvm_test_top.env.sb [sb] QUEUED #118: chan=3 data=0x270b9b8d (outstanding words before: 2)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13681000: uvm_test_top.env.sb [sb] ENTRY #116: EXPECTED chan=3 data=0xe60faa96  ACTUAL chan=3 data=0x96aa0fe6  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13721000: uvm_test_top.env.sb [sb] ENTRY #117: EXPECTED chan=1 data=0xc256f732  ACTUAL chan=1 data=0x32f756c2  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13761000: uvm_test_top.env.sb [sb] ENTRY #118: EXPECTED chan=3 data=0x270b9b8d  ACTUAL chan=3 data=0x8d9b0b27  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13766000: uvm_test_top.env.agent.driver [driver] STIMULUS request #119: chan=3 data=0x15bca498 idle_clks=10
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13771000: uvm_test_top.env.sb [sb] QUEUED #119: chan=3 data=0x15bca498 (outstanding words before: 0)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13776000: uvm_test_top.env.agent.driver [driver] STIMULUS request #120: chan=3 data=0x71bc0c29 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13781000: uvm_test_top.env.sb [sb] QUEUED #120: chan=3 data=0x71bc0c29 (outstanding words before: 1)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13786000: uvm_test_top.env.agent.driver [driver] STIMULUS request #121: chan=0 data=0x09d523fb idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13791000: uvm_test_top.env.sb [sb] QUEUED #121: chan=0 data=0x09d523fb (outstanding words before: 2)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13796000: uvm_test_top.env.agent.driver [driver] STIMULUS request #122: chan=2 data=0x82203927 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13801000: uvm_test_top.env.sb [sb] QUEUED #122: chan=2 data=0x82203927 (outstanding words before: 3)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13821000: uvm_test_top.env.sb [sb] ENTRY #119: EXPECTED chan=3 data=0x15bca498  ACTUAL chan=3 data=0x98a4bc15  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13856000: uvm_test_top.env.agent.driver [driver] STIMULUS request #123: chan=0 data=0x18cf01db idle_clks=5
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13861000: uvm_test_top.env.sb [sb] ENTRY #120: EXPECTED chan=3 data=0x71bc0c29  ACTUAL chan=3 data=0x290cbc71  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13861000: uvm_test_top.env.sb [sb] QUEUED #123: chan=0 data=0x18cf01db (outstanding words before: 3)
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13866000: uvm_test_top.env.agent.driver [driver] STIMULUS request #124: chan=2 data=0xfb17d6f1 idle_clks=0
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13871000: uvm_test_top.env.sb [sb] QUEUED #124: chan=2 data=0xfb17d6f1 (outstanding words before: 3)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13901000: uvm_test_top.env.sb [sb] ENTRY #121: EXPECTED chan=0 data=0x09d523fb  ACTUAL chan=0 data=0xfb23d509  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13941000: uvm_test_top.env.sb [sb] ENTRY #122: EXPECTED chan=2 data=0x82203927  ACTUAL chan=2 data=0x27392082  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 13981000: uvm_test_top.env.sb [sb] ENTRY #123: EXPECTED chan=0 data=0x18cf01db  ACTUAL chan=0 data=0xdb01cf18  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/mux/tb/agt/mx_driver.sv(39) @ 13986000: uvm_test_top.env.agent.driver [driver] STIMULUS request #125: chan=0 data=0x15c34634 idle_clks=11
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(139) @ 13991000: uvm_test_top.env.sb [sb] QUEUED #125: chan=0 data=0x15c34634 (outstanding words before: 1)
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 14021000: uvm_test_top.env.sb [sb] ENTRY #124: EXPECTED chan=2 data=0xfb17d6f1  ACTUAL chan=2 data=0xf1d617fb  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(110) @ 14061000: uvm_test_top.env.sb [sb] ENTRY #125: EXPECTED chan=0 data=0x15c34634  ACTUAL chan=0 data=0x3446c315  MISMATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 14781000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/mux/tb/chk/mx_sb.sv(154) @ 14781000: uvm_test_top.env.sb [sb] summary: accepted=125 entries=125 matched=9 mismatched=116 flag_errors=0 protocol_errors=0 cg_accept=100.0% cg_level=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  264
+# UVM_WARNING :    0
+# UVM_ERROR :  116
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [driver]   125
+# [sb]   251
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 14781 ns  Iteration: 55  Instance: /top
