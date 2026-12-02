@@ -1,0 +1,185 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=utx_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.utx_tlm_pkg(fast)
+# Loading work.utx_seq_pkg(fast)
+# Loading work.utx_cov_pkg(fast)
+# Loading work.utx_chk_pkg(fast)
+# Loading work.utx_cfg_pkg(fast)
+# Loading work.utx_mon_pkg(fast)
+# Loading work.utx_agent_pkg(fast)
+# Loading work.utx_env_pkg(fast)
+# Loading work.utx_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.utx_if(fast)
+# Loading work.transmitter(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 50308894
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test utx_demo_test...
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 31000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #1: send byte 0x00 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 8321000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #1: decoded byte 0x00
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 8321000: uvm_test_top.env.sb [sb] frame #1: EXPECTED byte=0x00  ACTUAL byte=0x00
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 8321000: uvm_test_top.env.sb [sb] frame #1: MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 9831000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #2: send byte 0xff (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 18121000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #2: decoded byte 0xff
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 18121000: uvm_test_top.env.sb [sb] frame #2: EXPECTED byte=0xff  ACTUAL byte=0xff
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 18121000: uvm_test_top.env.sb [sb] frame #2: MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 18621000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #3: send byte 0x55 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 26911000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #3: decoded byte 0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 26911000: uvm_test_top.env.sb [sb] frame #3: EXPECTED byte=0x55  ACTUAL byte=0xaa
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 26911000: uvm_test_top.env.sb [sb] frame #3: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 27411000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #4: send byte 0xaa (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 35701000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #4: decoded byte 0x55
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 35701000: uvm_test_top.env.sb [sb] frame #4: EXPECTED byte=0xaa  ACTUAL byte=0x55
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 35701000: uvm_test_top.env.sb [sb] frame #4: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 36161000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #5: send byte 0x01 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 44451000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #5: decoded byte 0x80
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 44451000: uvm_test_top.env.sb [sb] frame #5: EXPECTED byte=0x01  ACTUAL byte=0x80
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 44451000: uvm_test_top.env.sb [sb] frame #5: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 44911000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #6: send byte 0x80 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 53201000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #6: decoded byte 0x01
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 53201000: uvm_test_top.env.sb [sb] frame #6: EXPECTED byte=0x80  ACTUAL byte=0x01
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 53201000: uvm_test_top.env.sb [sb] frame #6: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 54501000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #7: send byte 0xf3 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 62791000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #7: decoded byte 0xcf
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 62791000: uvm_test_top.env.sb [sb] frame #7: EXPECTED byte=0xf3  ACTUAL byte=0xcf
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 62791000: uvm_test_top.env.sb [sb] frame #7: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 63331000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #8: send byte 0xb4 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 71621000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #8: decoded byte 0x2d
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 71621000: uvm_test_top.env.sb [sb] frame #8: EXPECTED byte=0xb4  ACTUAL byte=0x2d
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 71621000: uvm_test_top.env.sb [sb] frame #8: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 72121000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #9: send byte 0x0d (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 80411000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #9: decoded byte 0xb0
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 80411000: uvm_test_top.env.sb [sb] frame #9: EXPECTED byte=0x0d  ACTUAL byte=0xb0
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 80411000: uvm_test_top.env.sb [sb] frame #9: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 80861000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #10: send byte 0x34 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 89151000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #10: decoded byte 0x2c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 89151000: uvm_test_top.env.sb [sb] frame #10: EXPECTED byte=0x34  ACTUAL byte=0x2c
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 89151000: uvm_test_top.env.sb [sb] frame #10: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 89601000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #11: send byte 0xa9 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 97891000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #11: decoded byte 0x95
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 97891000: uvm_test_top.env.sb [sb] frame #11: EXPECTED byte=0xa9  ACTUAL byte=0x95
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 97891000: uvm_test_top.env.sb [sb] frame #11: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 98341000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #12: send byte 0x0f (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 106631000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #12: decoded byte 0xf0
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 106631000: uvm_test_top.env.sb [sb] frame #12: EXPECTED byte=0x0f  ACTUAL byte=0xf0
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 106631000: uvm_test_top.env.sb [sb] frame #12: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 107431000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #13: send byte 0x7a (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 115721000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #13: decoded byte 0x5e
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 115721000: uvm_test_top.env.sb [sb] frame #13: EXPECTED byte=0x7a  ACTUAL byte=0x5e
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 115721000: uvm_test_top.env.sb [sb] frame #13: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 116201000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #14: send byte 0xd3 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 124491000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #14: decoded byte 0xcb
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 124491000: uvm_test_top.env.sb [sb] frame #14: EXPECTED byte=0xd3  ACTUAL byte=0xcb
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 124491000: uvm_test_top.env.sb [sb] frame #14: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 124951000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #15: send byte 0x41 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 133241000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #15: decoded byte 0x82
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 133241000: uvm_test_top.env.sb [sb] frame #15: EXPECTED byte=0x41  ACTUAL byte=0x82
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 133241000: uvm_test_top.env.sb [sb] frame #15: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 133731000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #16: send byte 0xfc (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 142021000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #16: decoded byte 0x3f
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 142021000: uvm_test_top.env.sb [sb] frame #16: EXPECTED byte=0xfc  ACTUAL byte=0x3f
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 142021000: uvm_test_top.env.sb [sb] frame #16: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 142471000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #17: send byte 0x63 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 150761000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #17: decoded byte 0xc6
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 150761000: uvm_test_top.env.sb [sb] frame #17: EXPECTED byte=0x63  ACTUAL byte=0xc6
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 150761000: uvm_test_top.env.sb [sb] frame #17: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 151211000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #18: send byte 0x11 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 159501000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #18: decoded byte 0x88
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 159501000: uvm_test_top.env.sb [sb] frame #18: EXPECTED byte=0x11  ACTUAL byte=0x88
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 159501000: uvm_test_top.env.sb [sb] frame #18: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 159981000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #19: send byte 0x39 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 168271000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #19: decoded byte 0x9c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 168271000: uvm_test_top.env.sb [sb] frame #19: EXPECTED byte=0x39  ACTUAL byte=0x9c
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 168271000: uvm_test_top.env.sb [sb] frame #19: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 168761000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #20: send byte 0x1f (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 177051000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #20: decoded byte 0xf8
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 177051000: uvm_test_top.env.sb [sb] frame #20: EXPECTED byte=0x1f  ACTUAL byte=0xf8
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 177051000: uvm_test_top.env.sb [sb] frame #20: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 179411000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #21: send byte 0x31 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 187701000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #21: decoded byte 0x8c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 187701000: uvm_test_top.env.sb [sb] frame #21: EXPECTED byte=0x31  ACTUAL byte=0x8c
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 187701000: uvm_test_top.env.sb [sb] frame #21: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 188151000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #22: send byte 0xee (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 196441000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #22: decoded byte 0x77
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 196441000: uvm_test_top.env.sb [sb] frame #22: EXPECTED byte=0xee  ACTUAL byte=0x77
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 196441000: uvm_test_top.env.sb [sb] frame #22: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 196901000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #23: send byte 0xa5 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 205191000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #23: decoded byte 0xa5
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 205191000: uvm_test_top.env.sb [sb] frame #23: EXPECTED byte=0xa5  ACTUAL byte=0xa5
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 205191000: uvm_test_top.env.sb [sb] frame #23: MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 205641000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #24: send byte 0x1e (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 213931000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #24: decoded byte 0x78
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 213931000: uvm_test_top.env.sb [sb] frame #24: EXPECTED byte=0x1e  ACTUAL byte=0x78
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 213931000: uvm_test_top.env.sb [sb] frame #24: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 215201000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #25: send byte 0x97 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 223491000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #25: decoded byte 0xe9
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 223491000: uvm_test_top.env.sb [sb] frame #25: EXPECTED byte=0x97  ACTUAL byte=0xe9
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 223491000: uvm_test_top.env.sb [sb] frame #25: MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 224111000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #26: send byte 0x55 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 232401000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #26: decoded byte 0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 232401000: uvm_test_top.env.sb [sb] frame #26: EXPECTED byte=0x55  ACTUAL byte=0xaa
+# UVM_ERROR D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(38) @ 232401000: uvm_test_top.env.sb [sb] frame #26: MISMATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 232851000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/cov/utx_cov.sv(58) @ 232851000: uvm_test_top.env.cov [cov] tx_data=100.0% cg_busy=50.0%
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(49) @ 232851000: uvm_test_top.env.sb [sb] summary: frames=26 matched=3 mismatched=23
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   87
+# UVM_WARNING :    0
+# UVM_ERROR :   23
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [cov]     1
+# [driver]    26
+# [monitor]    26
+# [sb]    53
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 232851 ns  Iteration: 53  Instance: /top

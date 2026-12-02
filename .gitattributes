@@ -1,0 +1,7 @@
+# Keep LF for files that run on Linux servers
+*.sh       text eol=lf
+Makefile   text eol=lf
+*.do       text eol=lf
+*.v        text eol=lf
+*.sv       text eol=lf
+*.svh      text eol=lf

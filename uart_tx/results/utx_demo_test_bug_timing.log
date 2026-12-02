@@ -1,0 +1,333 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=utx_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.utx_tlm_pkg(fast)
+# Loading work.utx_seq_pkg(fast)
+# Loading work.utx_cov_pkg(fast)
+# Loading work.utx_chk_pkg(fast)
+# Loading work.utx_cfg_pkg(fast)
+# Loading work.utx_mon_pkg(fast)
+# Loading work.utx_agent_pkg(fast)
+# Loading work.utx_env_pkg(fast)
+# Loading work.utx_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.utx_if(fast)
+# Loading work.transmitter(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1893722558
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test utx_demo_test...
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 71000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #1: send byte 0x00 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 8361000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #1: decoded byte 0x00
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 8361000: uvm_test_top.env.sb [sb] frame #1: EXPECTED byte=0x00  ACTUAL byte=0x00
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 8361000: uvm_test_top.env.sb [sb] frame #1: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 8711 ns Started: 91 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 9951000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #2: send byte 0xff (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 18241000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #2: decoded byte 0xff
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 18241000: uvm_test_top.env.sb [sb] frame #2: EXPECTED byte=0xff  ACTUAL byte=0xff
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 18241000: uvm_test_top.env.sb [sb] frame #2: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 18591 ns Started: 9971 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 18771000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #3: send byte 0x55 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 20531 ns Started: 19671 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 21391 ns Started: 20531 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 22251 ns Started: 21391 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 23111 ns Started: 22251 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 23971 ns Started: 23111 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 24831 ns Started: 23971 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 25691 ns Started: 24831 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 26551 ns Started: 25691 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 27061000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #3: decoded byte 0x55
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 27061000: uvm_test_top.env.sb [sb] frame #3: EXPECTED byte=0x55  ACTUAL byte=0x55
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 27061000: uvm_test_top.env.sb [sb] frame #3: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 27411 ns Started: 18791 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 28681000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #4: send byte 0xaa (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 31301 ns Started: 30441 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 32161 ns Started: 31301 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 33021 ns Started: 32161 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 33881 ns Started: 33021 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 34741 ns Started: 33881 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 35601 ns Started: 34741 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 36971000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #4: decoded byte 0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 36971000: uvm_test_top.env.sb [sb] frame #4: EXPECTED byte=0xaa  ACTUAL byte=0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 36971000: uvm_test_top.env.sb [sb] frame #4: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 37321 ns Started: 28701 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 37361000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #5: send byte 0x01 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 39121 ns Started: 38261 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 45651000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #5: decoded byte 0x01
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 45651000: uvm_test_top.env.sb [sb] frame #5: EXPECTED byte=0x01  ACTUAL byte=0x01
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 45651000: uvm_test_top.env.sb [sb] frame #5: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 46001 ns Started: 37381 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 46321000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #6: send byte 0x80 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 54611000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #6: decoded byte 0x80
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 54611000: uvm_test_top.env.sb [sb] frame #6: EXPECTED byte=0x80  ACTUAL byte=0x80
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 54611000: uvm_test_top.env.sb [sb] frame #6: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 54961 ns Started: 46341 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 54991000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #7: send byte 0xc4 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 58471 ns Started: 57611 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 63281000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #7: decoded byte 0xc4
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 63281000: uvm_test_top.env.sb [sb] frame #7: EXPECTED byte=0xc4  ACTUAL byte=0xc4
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 63281000: uvm_test_top.env.sb [sb] frame #7: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 63631 ns Started: 55011 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 64211000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #8: send byte 0xb2 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 66831 ns Started: 65971 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 71131 ns Started: 70271 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 72501000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #8: decoded byte 0xb2
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 72501000: uvm_test_top.env.sb [sb] frame #8: EXPECTED byte=0xb2  ACTUAL byte=0xb2
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 72501000: uvm_test_top.env.sb [sb] frame #8: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 72851 ns Started: 64231 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 72871000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #9: send byte 0x9e (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 81161000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #9: decoded byte 0x9e
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 81161000: uvm_test_top.env.sb [sb] frame #9: EXPECTED byte=0x9e  ACTUAL byte=0x9e
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 81161000: uvm_test_top.env.sb [sb] frame #9: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 81511 ns Started: 72891 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 81531000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #10: send byte 0xa0 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 87591 ns Started: 86731 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 88451 ns Started: 87591 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 89821000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #10: decoded byte 0xa0
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 89821000: uvm_test_top.env.sb [sb] frame #10: EXPECTED byte=0xa0  ACTUAL byte=0xa0
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 89821000: uvm_test_top.env.sb [sb] frame #10: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 90171 ns Started: 81551 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 90221000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #11: send byte 0x71 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 91981 ns Started: 91121 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 98001 ns Started: 97141 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 98511000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #11: decoded byte 0x71
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 98511000: uvm_test_top.env.sb [sb] frame #11: EXPECTED byte=0x71  ACTUAL byte=0x71
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 98511000: uvm_test_top.env.sb [sb] frame #11: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 98861 ns Started: 90241 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 98881000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #12: send byte 0xaa (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 101501 ns Started: 100641 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 102361 ns Started: 101501 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 103221 ns Started: 102361 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 104081 ns Started: 103221 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 104941 ns Started: 104081 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 105801 ns Started: 104941 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 107171000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #12: decoded byte 0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 107171000: uvm_test_top.env.sb [sb] frame #12: EXPECTED byte=0xaa  ACTUAL byte=0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 107171000: uvm_test_top.env.sb [sb] frame #12: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 107521 ns Started: 98901 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 107591000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #13: send byte 0x65 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 109351 ns Started: 108491 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 110211 ns Started: 109351 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 111071 ns Started: 110211 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 115371 ns Started: 114511 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 115881000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #13: decoded byte 0x65
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 115881000: uvm_test_top.env.sb [sb] frame #13: EXPECTED byte=0x65  ACTUAL byte=0x65
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 115881000: uvm_test_top.env.sb [sb] frame #13: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 116231 ns Started: 107611 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 116251000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #14: send byte 0xcc (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 124541000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #14: decoded byte 0xcc
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 124541000: uvm_test_top.env.sb [sb] frame #14: EXPECTED byte=0xcc  ACTUAL byte=0xcc
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 124541000: uvm_test_top.env.sb [sb] frame #14: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 124891 ns Started: 116271 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 125851000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #15: send byte 0x7c (                              plain)
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 133631 ns Started: 132771 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 134141000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #15: decoded byte 0x7c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 134141000: uvm_test_top.env.sb [sb] frame #15: EXPECTED byte=0x7c  ACTUAL byte=0x7c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 134141000: uvm_test_top.env.sb [sb] frame #15: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 134491 ns Started: 125871 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 135001000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #16: send byte 0x42 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 137621 ns Started: 136761 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 141921 ns Started: 141061 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 142781 ns Started: 141921 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 143291000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #16: decoded byte 0x42
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 143291000: uvm_test_top.env.sb [sb] frame #16: EXPECTED byte=0x42  ACTUAL byte=0x42
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 143291000: uvm_test_top.env.sb [sb] frame #16: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 143641 ns Started: 135021 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 143661000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #17: send byte 0xc2 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 146281 ns Started: 145421 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 151951000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #17: decoded byte 0xc2
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 151951000: uvm_test_top.env.sb [sb] frame #17: EXPECTED byte=0xc2  ACTUAL byte=0xc2
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 151951000: uvm_test_top.env.sb [sb] frame #17: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 152301 ns Started: 143681 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 154261000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #18: send byte 0xc7 (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 162551000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #18: decoded byte 0xc7
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 162551000: uvm_test_top.env.sb [sb] frame #18: EXPECTED byte=0xc7  ACTUAL byte=0xc7
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 162551000: uvm_test_top.env.sb [sb] frame #18: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 162901 ns Started: 154281 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 163031000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #19: send byte 0xec (                              plain)
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 168231 ns Started: 167371 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 171321000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #19: decoded byte 0xec
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 171321000: uvm_test_top.env.sb [sb] frame #19: EXPECTED byte=0xec  ACTUAL byte=0xec
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 171321000: uvm_test_top.env.sb [sb] frame #19: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 171671 ns Started: 163051 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 171691000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #20: send byte 0x11 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 173451 ns Started: 172591 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 176891 ns Started: 176031 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 179981000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #20: decoded byte 0x11
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 179981000: uvm_test_top.env.sb [sb] frame #20: EXPECTED byte=0x11  ACTUAL byte=0x11
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 179981000: uvm_test_top.env.sb [sb] frame #20: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 180331 ns Started: 171711 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 180351000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #21: send byte 0x3b (                              plain)
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 183831 ns Started: 182971 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 188641000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #21: decoded byte 0x3b
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 188641000: uvm_test_top.env.sb [sb] frame #21: EXPECTED byte=0x3b  ACTUAL byte=0x3b
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 188641000: uvm_test_top.env.sb [sb] frame #21: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 188991 ns Started: 180371 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 189121000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #22: send byte 0x1f (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 197411000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #22: decoded byte 0x1f
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 197411000: uvm_test_top.env.sb [sb] frame #22: EXPECTED byte=0x1f  ACTUAL byte=0x1f
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 197411000: uvm_test_top.env.sb [sb] frame #22: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 197761 ns Started: 189141 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 197781000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #23: send byte 0x7c (                              plain)
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 205561 ns Started: 204701 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 206071000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #23: decoded byte 0x7c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 206071000: uvm_test_top.env.sb [sb] frame #23: EXPECTED byte=0x7c  ACTUAL byte=0x7c
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 206071000: uvm_test_top.env.sb [sb] frame #23: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 206421 ns Started: 197801 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 206441000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #24: send byte 0x8e (                              plain)
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 214731000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #24: decoded byte 0x8e
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 214731000: uvm_test_top.env.sb [sb] frame #24: EXPECTED byte=0x8e  ACTUAL byte=0x8e
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 214731000: uvm_test_top.env.sb [sb] frame #24: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 215081 ns Started: 206461 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 217011000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #25: send byte 0x67 (                              plain)
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 224791 ns Started: 223931 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 225301000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #25: decoded byte 0x67
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 225301000: uvm_test_top.env.sb [sb] frame #25: EXPECTED byte=0x67  ACTUAL byte=0x67
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 225301000: uvm_test_top.env.sb [sb] frame #25: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 225651 ns Started: 217031 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/master/utx_driver.sv(39) @ 225671000: uvm_test_top.env.agent.driver [driver] STIMULUS frame #26: send byte 0x75 (                              plain)
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 227431 ns Started: 226571 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 228291 ns Started: 227431 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_HIGH_WIDTH: high run shorter than one bit time
+#    Time: 229151 ns Started: 228291 ns  Scope: top.utx_if0.A_HIGH_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 35
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 230011 ns Started: 229151 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# ** Error: A_LOW_WIDTH: low run shorter than one bit time
+#    Time: 233451 ns Started: 232591 ns  Scope: top.utx_if0.A_LOW_WIDTH File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 31
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/agt/slave/utx_monitor.sv(46) @ 233961000: uvm_test_top.env.monitor [monitor] CAPTURE actual frame #26: decoded byte 0x75
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(32) @ 233961000: uvm_test_top.env.sb [sb] frame #26: EXPECTED byte=0x75  ACTUAL byte=0x75
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(35) @ 233961000: uvm_test_top.env.sb [sb] frame #26: MATCHED
+# ** Error: A_ACTIVE_LEN: o_Tx_Active not high for exactly 10 bit times
+#    Time: 234311 ns Started: 225691 ns  Scope: top.utx_if0.A_ACTIVE_LEN File: D:/CE435/ip-verification/uart_tx/inf/utx_if.sv Line: 45
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 234331000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/cov/utx_cov.sv(58) @ 234331000: uvm_test_top.env.cov [cov] tx_data=100.0% cg_busy=50.0%
+# UVM_INFO D:/CE435/ip-verification/uart_tx/tb/chk/utx_sb.sv(49) @ 234331000: uvm_test_top.env.sb [sb] summary: frames=26 matched=26 mismatched=0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  110
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [cov]     1
+# [driver]    26
+# [monitor]    26
+# [sb]    53
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 234331 ns  Iteration: 53  Instance: /top
