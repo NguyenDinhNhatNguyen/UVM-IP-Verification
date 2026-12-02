@@ -1,0 +1,389 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=spi_demo_test -do sim.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.spi_tlm_pkg(fast)
+# Loading work.spi_seq_pkg(fast)
+# Loading work.spi_cfg_pkg(fast)
+# Loading work.spi_chk_pkg(fast)
+# Loading work.spi_slave_agent_pkg(fast)
+# Loading work.spi_agent_pkg(fast)
+# Loading work.spi_env_pkg(fast)
+# Loading work.spi_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.spi_if(fast)
+# Loading work.spi_top(fast)
+# Loading work.spi_clgen(fast)
+# Loading work.spi_shift(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# Sv_Seed = 585010254
+# do sim.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test spi_demo_test...
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 101000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #1: char_len=8 lsb=0 tx_neg=0 rx_neg=0 divider=5 ss=0x04
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 101000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #1: tx (expected mosi)=0x0000000000000000000000000000003a  miso (slave model)=0x000000000000000000000000000000ba
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 212000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #1: 0x000000000000000000000000000000ba (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(44) @ 252000: uvm_test_top.env.slave_agent.monitor [monitor] ss_pad_o pulsed low without sclk (manual slave select), not a transfer
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 1322000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #1: ss=0xfb sclk rising=8 falling=8
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 1322000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #1 (char_len=8 lsb=0 tx_neg=0 rx_neg=0 divider=5 ss=0x04)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 1322000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #1: EXPECTED mosi=0x0000000000000000000000000000003a  ACTUAL mosi=0x0000000000000000000000000000005d  bits=8 ss_seen=0xfb
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 1322000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #1: MISMATCHED (expected bits=8, got bits=8, expected ss=0xfb)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 1381000: uvm_test_top.env.master_agent.driver [driver] READ xfer #1: Rx=0x000000000000000000000000000000ba
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 1381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #1 (char_len=8 lsb=0 tx_neg=0 rx_neg=0 divider=5 ss=0x04)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 1381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #1: EXPECTED Rx=0x000000000000000000000000000000ba  ACTUAL Rx=0x000000000000000000000000000000ba
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 1381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #1: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 1381000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #2: char_len=1 lsb=1 tx_neg=0 rx_neg=0 divider=6 ss=0x80
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 1381000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #2: tx (expected mosi)=0x00000000000000000000000000000000  miso (slave model)=0x00000000000000000000000000000000
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 1582000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #2: 0x00000000000000000000000000000000 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 1792000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #2: ss=0x7f sclk rising=1 falling=1
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 1792000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #2 (char_len=1 lsb=1 tx_neg=0 rx_neg=0 divider=6 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 1792000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #2: EXPECTED mosi=0x00000000000000000000000000000000  ACTUAL mosi=0x00000000000000000000000000000000  bits=1 ss_seen=0x7f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(53) @ 1792000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #2: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 1861000: uvm_test_top.env.master_agent.driver [driver] READ xfer #2: Rx=0x00000000000000000000000000000000
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 1861000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #2 (char_len=1 lsb=1 tx_neg=0 rx_neg=0 divider=6 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 1861000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #2: EXPECTED Rx=0x00000000000000000000000000000000  ACTUAL Rx=0x00000000000000000000000000000000
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 1861000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #2: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 1861000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #3: char_len=32 lsb=0 tx_neg=1 rx_neg=0 divider=1 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 1861000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #3: tx (expected mosi)=0x000000000000000000000000b533dc39  miso (slave model)=0x000000000000000000000000212caefc
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 2062000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #3: 0x000000000000000000000000212caefc (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 3362000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #3: ss=0xfe sclk rising=32 falling=32
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 3362000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #3 (char_len=32 lsb=0 tx_neg=1 rx_neg=0 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 3362000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #3: EXPECTED mosi=0x000000000000000000000000b533dc39  ACTUAL mosi=0x0000000000000000000000009c3b3484  bits=32 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 3362000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #3: MISMATCHED (expected bits=32, got bits=32, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 3421000: uvm_test_top.env.master_agent.driver [driver] READ xfer #3: Rx=0x000000000000000000000000212caefc
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 3421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #3 (char_len=32 lsb=0 tx_neg=1 rx_neg=0 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 3421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #3: EXPECTED Rx=0x000000000000000000000000212caefc  ACTUAL Rx=0x000000000000000000000000212caefc
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 3421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #3: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 3421000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #4: char_len=33 lsb=1 tx_neg=1 rx_neg=0 divider=7 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 3421000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #4: tx (expected mosi)=0x00000000000000000000000064c86025  miso (slave model)=0x00000000000000000000000030adc314
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 3662000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #4: 0x00000000000000000000000030adc314 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 9022000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #4: ss=0xfe sclk rising=33 falling=33
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 9022000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #4 (char_len=33 lsb=1 tx_neg=1 rx_neg=0 divider=7 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 9022000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #4: EXPECTED mosi=0x00000000000000000000000064c86025  ACTUAL mosi=0x0000000000000000000000005186264c  bits=33 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 9022000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #4: MISMATCHED (expected bits=33, got bits=33, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 9141000: uvm_test_top.env.master_agent.driver [driver] READ xfer #4: Rx=0x00000000000000000000000030adc314
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 9141000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #4 (char_len=33 lsb=1 tx_neg=1 rx_neg=0 divider=7 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 9141000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #4: EXPECTED Rx=0x00000000000000000000000030adc314  ACTUAL Rx=0x00000000000000000000000030adc314
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 9141000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #4: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 9141000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #5: char_len=64 lsb=0 tx_neg=0 rx_neg=1 divider=1 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 9141000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #5: tx (expected mosi)=0x00000000000000001bf0f73149cb13a3  miso (slave model)=0x0000000000000000a52adb15f77e1063
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 9382000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #5: 0x0000000000000000a52adb15f77e1063 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 11962000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #5: ss=0xfe sclk rising=64 falling=64
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 11962000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #5 (char_len=64 lsb=0 tx_neg=0 rx_neg=1 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 11962000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #5: EXPECTED mosi=0x00000000000000001bf0f73149cb13a3  ACTUAL mosi=0x0000000000000000c5c8d392a8db54a5  bits=64 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 11962000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #5: MISMATCHED (expected bits=64, got bits=64, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 12061000: uvm_test_top.env.master_agent.driver [driver] READ xfer #5: Rx=0x0000000000000000a52adb15f77e1063
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 12061000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #5 (char_len=64 lsb=0 tx_neg=0 rx_neg=1 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 12061000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #5: EXPECTED Rx=0x0000000000000000a52adb15f77e1063  ACTUAL Rx=0x0000000000000000a52adb15f77e1063
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 12061000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #5: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 12061000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #6: char_len=128 lsb=1 tx_neg=0 rx_neg=1 divider=7 ss=0x08
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 12061000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #6: tx (expected mosi)=0xa10eed47b7124d82003f7af5074825c6  miso (slave model)=0x851bac332d61fc40596e7c6189657dbc
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 12382000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #6: 0x851bac332d61fc40596e7c6189657dbc (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 32942000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #6: ss=0xf7 sclk rising=128 falling=128
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 32942000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #6 (char_len=128 lsb=1 tx_neg=0 rx_neg=1 divider=7 ss=0x08)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 32942000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #6: EXPECTED mosi=0xa10eed47b7124d82003f7af5074825c6  ACTUAL mosi=0x3dbea691863e769a41b248ede2b77085  bits=128 ss_seen=0xf7
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 32942000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #6: MISMATCHED (expected bits=128, got bits=128, expected ss=0xf7)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 33141000: uvm_test_top.env.master_agent.driver [driver] READ xfer #6: Rx=0x851bac332d61fc40596e7c6189657dbc
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 33141000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #6 (char_len=128 lsb=1 tx_neg=0 rx_neg=1 divider=7 ss=0x08)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 33141000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #6: EXPECTED Rx=0x851bac332d61fc40596e7c6189657dbc  ACTUAL Rx=0x851bac332d61fc40596e7c6189657dbc
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 33141000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #6: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 33141000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #7: char_len=7 lsb=0 tx_neg=1 rx_neg=1 divider=1 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 33141000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #7: tx (expected mosi)=0x00000000000000000000000000000008  miso (slave model)=0x0000000000000000000000000000005a
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 33342000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #7: 0x0000000000000000000000000000005a (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 33642000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #7: ss=0xfe sclk rising=7 falling=7
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 33642000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #7 (char_len=7 lsb=0 tx_neg=1 rx_neg=1 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 33642000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #7: EXPECTED mosi=0x00000000000000000000000000000008  ACTUAL mosi=0x0000000000000000000000000000000d  bits=7 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 33642000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #7: MISMATCHED (expected bits=7, got bits=7, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 33701000: uvm_test_top.env.master_agent.driver [driver] READ xfer #7: Rx=0x0000000000000000000000000000005a
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 33701000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #7 (char_len=7 lsb=0 tx_neg=1 rx_neg=1 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 33701000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #7: EXPECTED Rx=0x0000000000000000000000000000005a  ACTUAL Rx=0x0000000000000000000000000000005a
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 33701000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #7: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 33701000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #8: char_len=127 lsb=1 tx_neg=1 rx_neg=1 divider=3 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 33701000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #8: tx (expected mosi)=0x7592f57892c67e6dfe4f852e561e51be  miso (slave model)=0x5f7dbb54952646e4837cec7228635eaf
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 34022000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #8: 0x5f7dbb54952646e4837cec7228635eaf (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 44222000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #8: ss=0xfe sclk rising=127 falling=127
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 44222000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #8 (char_len=127 lsb=1 tx_neg=1 rx_neg=1 divider=3 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 44222000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #8: EXPECTED mosi=0x7592f57892c67e6dfe4f852e561e51be  ACTUAL mosi=0x7abd630a271b9f60db3f31a48f57a4d7  bits=127 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 44222000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #8: MISMATCHED (expected bits=127, got bits=127, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 44421000: uvm_test_top.env.master_agent.driver [driver] READ xfer #8: Rx=0x5f7dbb54952646e4837cec7228635eaf
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 44421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #8 (char_len=127 lsb=1 tx_neg=1 rx_neg=1 divider=3 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 44421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #8: EXPECTED Rx=0x5f7dbb54952646e4837cec7228635eaf  ACTUAL Rx=0x5f7dbb54952646e4837cec7228635eaf
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 44421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #8: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 44421000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #9: char_len=23 lsb=1 tx_neg=0 rx_neg=0 divider=5 ss=0x02
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 44421000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #9: tx (expected mosi)=0x000000000000000000000000005e3d40  miso (slave model)=0x00000000000000000000000000073423
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 44622000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #9: 0x00000000000000000000000000073423 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 47442000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #9: ss=0xfd sclk rising=23 falling=23
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 47442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #9 (char_len=23 lsb=1 tx_neg=0 rx_neg=0 divider=5 ss=0x02)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 47442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #9: EXPECTED mosi=0x000000000000000000000000005e3d40  ACTUAL mosi=0x00000000000000000000000000621e3d  bits=23 ss_seen=0xfd
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 47442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #9: MISMATCHED (expected bits=23, got bits=23, expected ss=0xfd)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 47501000: uvm_test_top.env.master_agent.driver [driver] READ xfer #9: Rx=0x00000000000000000000000000073423
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 47501000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #9 (char_len=23 lsb=1 tx_neg=0 rx_neg=0 divider=5 ss=0x02)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 47501000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #9: EXPECTED Rx=0x00000000000000000000000000073423  ACTUAL Rx=0x00000000000000000000000000073423
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 47501000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #9: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 47501000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #10: char_len=64 lsb=1 tx_neg=1 rx_neg=1 divider=7 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 47501000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #10: tx (expected mosi)=0x0000000000000000fcf214a8092b5264  miso (slave model)=0x00000000000000004f46f79d21231eb9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 47742000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #10: 0x00000000000000004f46f79d21231eb9 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 58062000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #10: ss=0xfe sclk rising=64 falling=64
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 58062000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #10 (char_len=64 lsb=1 tx_neg=1 rx_neg=1 divider=7 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 58062000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #10: EXPECTED mosi=0x0000000000000000fcf214a8092b5264  ACTUAL mosi=0x00000000000000009d78c48415284f3f  bits=64 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 58062000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #10: MISMATCHED (expected bits=64, got bits=64, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 58181000: uvm_test_top.env.master_agent.driver [driver] READ xfer #10: Rx=0x00000000000000004f46f79d21231eb9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 58181000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #10 (char_len=64 lsb=1 tx_neg=1 rx_neg=1 divider=7 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 58181000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #10: EXPECTED Rx=0x00000000000000004f46f79d21231eb9  ACTUAL Rx=0x00000000000000004f46f79d21231eb9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 58181000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #10: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 58181000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #11: char_len=8 lsb=1 tx_neg=1 rx_neg=1 divider=2 ss=0x80
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 58181000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #11: tx (expected mosi)=0x00000000000000000000000000000030  miso (slave model)=0x00000000000000000000000000000099
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 58382000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #11: 0x00000000000000000000000000000099 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 58892000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #11: ss=0x7f sclk rising=8 falling=8
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 58892000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #11 (char_len=8 lsb=1 tx_neg=1 rx_neg=1 divider=2 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 58892000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #11: EXPECTED mosi=0x00000000000000000000000000000030  ACTUAL mosi=0x0000000000000000000000000000008c  bits=8 ss_seen=0x7f
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 58892000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #11: MISMATCHED (expected bits=8, got bits=8, expected ss=0x7f)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 58981000: uvm_test_top.env.master_agent.driver [driver] READ xfer #11: Rx=0x00000000000000000000000000000099
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 58981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #11 (char_len=8 lsb=1 tx_neg=1 rx_neg=1 divider=2 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 58981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #11: EXPECTED Rx=0x00000000000000000000000000000099  ACTUAL Rx=0x00000000000000000000000000000099
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 58981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #11: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 58981000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #12: char_len=33 lsb=0 tx_neg=1 rx_neg=0 divider=7 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 58981000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #12: tx (expected mosi)=0x00000000000000000000000009a2f118  miso (slave model)=0x00000000000000000000000088eacccd
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 59222000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #12: 0x00000000000000000000000088eacccd (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 64582000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #12: ss=0xfe sclk rising=33 falling=33
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 64582000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #12 (char_len=33 lsb=0 tx_neg=1 rx_neg=0 divider=7 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 64582000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #12: EXPECTED mosi=0x00000000000000000000000009a2f118  ACTUAL mosi=0x000000000000000000000000311eae22  bits=33 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 64582000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #12: MISMATCHED (expected bits=33, got bits=33, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 64701000: uvm_test_top.env.master_agent.driver [driver] READ xfer #12: Rx=0x00000000000000000000000088eacccd
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 64701000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #12 (char_len=33 lsb=0 tx_neg=1 rx_neg=0 divider=7 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 64701000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #12: EXPECTED Rx=0x00000000000000000000000088eacccd  ACTUAL Rx=0x00000000000000000000000088eacccd
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 64701000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #12: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 64701000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #13: char_len=53 lsb=0 tx_neg=1 rx_neg=1 divider=3 ss=0x20
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 64701000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #13: tx (expected mosi)=0x000000000000000000055c37238ae64f  miso (slave model)=0x00000000000000000004497851e13106
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 64942000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #13: 0x00000000000000000004497851e13106 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 69222000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #13: ss=0xdf sclk rising=53 falling=53
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 69222000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #13 (char_len=53 lsb=0 tx_neg=1 rx_neg=1 divider=3 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 69222000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #13: EXPECTED mosi=0x000000000000000000055c37238ae64f  ACTUAL mosi=0x0000000000000000001e4cea3943d244  bits=53 ss_seen=0xdf
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 69222000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #13: MISMATCHED (expected bits=53, got bits=53, expected ss=0xdf)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 69341000: uvm_test_top.env.master_agent.driver [driver] READ xfer #13: Rx=0x00000000000000000004497851e13106
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 69341000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #13 (char_len=53 lsb=0 tx_neg=1 rx_neg=1 divider=3 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 69341000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #13: EXPECTED Rx=0x00000000000000000004497851e13106  ACTUAL Rx=0x00000000000000000004497851e13106
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 69341000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #13: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 69341000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #14: char_len=33 lsb=1 tx_neg=1 rx_neg=0 divider=3 ss=0x10
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 69341000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #14: tx (expected mosi)=0x000000000000000000000000110bf951  miso (slave model)=0x000000000000000000000000c7c2791f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 69582000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #14: 0x000000000000000000000000c7c2791f (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 72262000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #14: ss=0xef sclk rising=33 falling=33
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 72262000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #14 (char_len=33 lsb=1 tx_neg=1 rx_neg=0 divider=3 ss=0x10)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 72262000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #14: EXPECTED mosi=0x000000000000000000000000110bf951  ACTUAL mosi=0x000000000000000000000001f13da110  bits=33 ss_seen=0xef
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 72262000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #14: MISMATCHED (expected bits=33, got bits=33, expected ss=0xef)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 72381000: uvm_test_top.env.master_agent.driver [driver] READ xfer #14: Rx=0x000000000000000000000000c7c2791f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 72381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #14 (char_len=33 lsb=1 tx_neg=1 rx_neg=0 divider=3 ss=0x10)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 72381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #14: EXPECTED Rx=0x000000000000000000000000c7c2791f  ACTUAL Rx=0x000000000000000000000000c7c2791f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 72381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #14: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 72381000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #15: char_len=33 lsb=0 tx_neg=1 rx_neg=0 divider=6 ss=0x10
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 72381000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #15: tx (expected mosi)=0x000000000000000000000000b69fc962  miso (slave model)=0x0000000000000000000000008079afc9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 72622000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #15: 0x0000000000000000000000008079afc9 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 77312000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #15: ss=0xef sclk rising=33 falling=33
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 77312000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #15 (char_len=33 lsb=0 tx_neg=1 rx_neg=0 divider=6 ss=0x10)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 77312000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #15: EXPECTED mosi=0x000000000000000000000000b69fc962  ACTUAL mosi=0x0000000000000000000000008d273c02  bits=33 ss_seen=0xef
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 77312000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #15: MISMATCHED (expected bits=33, got bits=33, expected ss=0xef)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 77421000: uvm_test_top.env.master_agent.driver [driver] READ xfer #15: Rx=0x0000000000000000000000008079afc9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 77421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #15 (char_len=33 lsb=0 tx_neg=1 rx_neg=0 divider=6 ss=0x10)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 77421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #15: EXPECTED Rx=0x0000000000000000000000008079afc9  ACTUAL Rx=0x0000000000000000000000008079afc9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 77421000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #15: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 77421000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #16: char_len=32 lsb=0 tx_neg=0 rx_neg=1 divider=4 ss=0x40
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 77421000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #16: tx (expected mosi)=0x0000000000000000000000009d485d6b  miso (slave model)=0x000000000000000000000000f0c26f28
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 77622000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #16: 0x000000000000000000000000f0c26f28 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 80872000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #16: ss=0xbf sclk rising=32 falling=32
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 80872000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #16 (char_len=32 lsb=0 tx_neg=0 rx_neg=1 divider=4 ss=0x40)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 80872000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #16: EXPECTED mosi=0x0000000000000000000000009d485d6b  ACTUAL mosi=0x000000000000000000000000d6ba430f  bits=32 ss_seen=0xbf
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 80872000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #16: MISMATCHED (expected bits=32, got bits=32, expected ss=0xbf)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 80941000: uvm_test_top.env.master_agent.driver [driver] READ xfer #16: Rx=0x000000000000000000000000f0c26f28
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 80941000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #16 (char_len=32 lsb=0 tx_neg=0 rx_neg=1 divider=4 ss=0x40)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 80941000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #16: EXPECTED Rx=0x000000000000000000000000f0c26f28  ACTUAL Rx=0x000000000000000000000000f0c26f28
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 80941000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #16: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 80941000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #17: char_len=33 lsb=1 tx_neg=0 rx_neg=0 divider=1 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 80941000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #17: tx (expected mosi)=0x000000000000000000000001143875d8  miso (slave model)=0x00000000000000000000000001cacc75
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 81182000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #17: 0x00000000000000000000000001cacc75 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 82522000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #17: ss=0xfe sclk rising=33 falling=33
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 82522000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #17 (char_len=33 lsb=1 tx_neg=0 rx_neg=0 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 82522000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #17: EXPECTED mosi=0x000000000000000000000001143875d8  ACTUAL mosi=0x0000000000000000000000015c663851  bits=33 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 82522000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #17: MISMATCHED (expected bits=33, got bits=33, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 82621000: uvm_test_top.env.master_agent.driver [driver] READ xfer #17: Rx=0x00000000000000000000000001cacc75
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 82621000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #17 (char_len=33 lsb=1 tx_neg=0 rx_neg=0 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 82621000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #17: EXPECTED Rx=0x00000000000000000000000001cacc75  ACTUAL Rx=0x00000000000000000000000001cacc75
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 82621000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #17: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 82621000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #18: char_len=43 lsb=0 tx_neg=1 rx_neg=1 divider=7 ss=0x40
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 82621000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #18: tx (expected mosi)=0x0000000000000000000002de0578f337  miso (slave model)=0x0000000000000000000006e765842b9c
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 82862000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #18: 0x0000000000000000000006e765842b9c (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 89822000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #18: ss=0xbf sclk rising=43 falling=43
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 89822000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #18 (char_len=43 lsb=0 tx_neg=1 rx_neg=1 divider=7 ss=0x40)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 89822000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #18: EXPECTED mosi=0x0000000000000000000002de0578f337  ACTUAL mosi=0x00000000000000000000076678ed373b  bits=43 ss_seen=0xbf
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 89822000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #18: MISMATCHED (expected bits=43, got bits=43, expected ss=0xbf)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 89941000: uvm_test_top.env.master_agent.driver [driver] READ xfer #18: Rx=0x0000000000000000000006e765842b9c
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 89941000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #18 (char_len=43 lsb=0 tx_neg=1 rx_neg=1 divider=7 ss=0x40)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 89941000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #18: EXPECTED Rx=0x0000000000000000000006e765842b9c  ACTUAL Rx=0x0000000000000000000006e765842b9c
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 89941000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #18: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 89941000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #19: char_len=52 lsb=0 tx_neg=1 rx_neg=1 divider=5 ss=0x20
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 89941000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #19: tx (expected mosi)=0x00000000000000000003f0e8918fb2e1  miso (slave model)=0x000000000000000000052748a5465e04
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 90182000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #19: 0x000000000000000000052748a5465e04 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 96482000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #19: ss=0xdf sclk rising=52 falling=52
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 96482000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #19 (char_len=52 lsb=0 tx_neg=1 rx_neg=1 divider=5 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 96482000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #19: EXPECTED mosi=0x00000000000000000003f0e8918fb2e1  ACTUAL mosi=0x0000000000000000000874df18512e4a  bits=52 ss_seen=0xdf
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 96482000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #19: MISMATCHED (expected bits=52, got bits=52, expected ss=0xdf)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 96581000: uvm_test_top.env.master_agent.driver [driver] READ xfer #19: Rx=0x000000000000000000052748a5465e04
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 96581000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #19 (char_len=52 lsb=0 tx_neg=1 rx_neg=1 divider=5 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 96581000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #19: EXPECTED Rx=0x000000000000000000052748a5465e04  ACTUAL Rx=0x000000000000000000052748a5465e04
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 96581000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #19: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 96581000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #20: char_len=18 lsb=0 tx_neg=0 rx_neg=1 divider=2 ss=0x04
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 96581000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #20: tx (expected mosi)=0x0000000000000000000000000003f453  miso (slave model)=0x0000000000000000000000000000311b
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 96782000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #20: 0x0000000000000000000000000000311b (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 97892000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #20: ss=0xfb sclk rising=18 falling=18
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 97892000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #20 (char_len=18 lsb=0 tx_neg=0 rx_neg=1 divider=2 ss=0x04)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 97892000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #20: EXPECTED mosi=0x0000000000000000000000000003f453  ACTUAL mosi=0x00000000000000000000000000032830  bits=18 ss_seen=0xfb
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 97892000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #20: MISMATCHED (expected bits=18, got bits=18, expected ss=0xfb)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 97981000: uvm_test_top.env.master_agent.driver [driver] READ xfer #20: Rx=0x0000000000000000000000000000311b
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 97981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #20 (char_len=18 lsb=0 tx_neg=0 rx_neg=1 divider=2 ss=0x04)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 97981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #20: EXPECTED Rx=0x0000000000000000000000000000311b  ACTUAL Rx=0x0000000000000000000000000000311b
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 97981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #20: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 97981000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #21: char_len=79 lsb=1 tx_neg=0 rx_neg=1 divider=1 ss=0x04
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 97981000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #21: tx (expected mosi)=0x00000000000012c010864593689719b4  miso (slave model)=0x000000000000693bb46f491df5aa1968
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 98262000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #21: 0x000000000000693bb46f491df5aa1968 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 101442000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #21: ss=0xfb sclk rising=79 falling=79
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 101442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #21 (char_len=79 lsb=1 tx_neg=0 rx_neg=1 divider=1 ss=0x04)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 101442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #21: EXPECTED mosi=0x00000000000012c010864593689719b4  ACTUAL mosi=0x0000000000000b4c2ad7dcd1308401a4  bits=79 ss_seen=0xfb
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 101442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #21: MISMATCHED (expected bits=79, got bits=79, expected ss=0xfb)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 101581000: uvm_test_top.env.master_agent.driver [driver] READ xfer #21: Rx=0x000000000000693bb46f491df5aa1968
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 101581000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #21 (char_len=79 lsb=1 tx_neg=0 rx_neg=1 divider=1 ss=0x04)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 101581000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #21: EXPECTED Rx=0x000000000000693bb46f491df5aa1968  ACTUAL Rx=0x000000000000693bb46f491df5aa1968
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 101581000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #21: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 101581000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #22: char_len=64 lsb=1 tx_neg=0 rx_neg=1 divider=4 ss=0x20
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 101581000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #22: tx (expected mosi)=0x00000000000000005f495624ece5f32b  miso (slave model)=0x0000000000000000486fdf3942df66aa
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 101822000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #22: 0x0000000000000000486fdf3942df66aa (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 108272000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #22: ss=0xdf sclk rising=64 falling=64
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 108272000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #22 (char_len=64 lsb=1 tx_neg=0 rx_neg=1 divider=4 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 108272000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #22: EXPECTED mosi=0x00000000000000005f495624ece5f32b  ACTUAL mosi=0x00000000000000005566fb42246a92fa  bits=64 ss_seen=0xdf
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 108272000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #22: MISMATCHED (expected bits=64, got bits=64, expected ss=0xdf)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 108381000: uvm_test_top.env.master_agent.driver [driver] READ xfer #22: Rx=0x0000000000000000486fdf3942df66aa
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 108381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #22 (char_len=64 lsb=1 tx_neg=0 rx_neg=1 divider=4 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 108381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #22: EXPECTED Rx=0x0000000000000000486fdf3942df66aa  ACTUAL Rx=0x0000000000000000486fdf3942df66aa
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 108381000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #22: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 108381000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #23: char_len=19 lsb=0 tx_neg=0 rx_neg=0 divider=7 ss=0x80
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 108381000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #23: tx (expected mosi)=0x0000000000000000000000000007cea1  miso (slave model)=0x0000000000000000000000000002e3a5
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 108582000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #23: 0x0000000000000000000000000002e3a5 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 111702000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #23: ss=0x7f sclk rising=19 falling=19
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 111702000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #23 (char_len=19 lsb=0 tx_neg=0 rx_neg=0 divider=7 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 111702000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #23: EXPECTED mosi=0x0000000000000000000000000007cea1  ACTUAL mosi=0x00000000000000000000000000042a3a  bits=19 ss_seen=0x7f
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 111702000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #23: MISMATCHED (expected bits=19, got bits=19, expected ss=0x7f)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 111781000: uvm_test_top.env.master_agent.driver [driver] READ xfer #23: Rx=0x0000000000000000000000000002e3a5
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 111781000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #23 (char_len=19 lsb=0 tx_neg=0 rx_neg=0 divider=7 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 111781000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #23: EXPECTED Rx=0x0000000000000000000000000002e3a5  ACTUAL Rx=0x0000000000000000000000000002e3a5
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 111781000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #23: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 111781000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #24: char_len=60 lsb=0 tx_neg=0 rx_neg=1 divider=1 ss=0x01
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 111781000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #24: tx (expected mosi)=0x000000000000000007f7b9f9cdd36e79  miso (slave model)=0x000000000000000000ae2d407926f81f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 112022000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #24: 0x000000000000000000ae2d407926f81f (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 114442000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #24: ss=0xfe sclk rising=60 falling=60
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 114442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #24 (char_len=60 lsb=0 tx_neg=0 rx_neg=1 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 114442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #24: EXPECTED mosi=0x000000000000000007f7b9f9cdd36e79  ACTUAL mosi=0x000000000000000009e76cbb202b4750  bits=60 ss_seen=0xfe
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 114442000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #24: MISMATCHED (expected bits=60, got bits=60, expected ss=0xfe)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 114541000: uvm_test_top.env.master_agent.driver [driver] READ xfer #24: Rx=0x000000000000000000ae2d407926f81f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 114541000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #24 (char_len=60 lsb=0 tx_neg=0 rx_neg=1 divider=1 ss=0x01)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 114541000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #24: EXPECTED Rx=0x000000000000000000ae2d407926f81f  ACTUAL Rx=0x000000000000000000ae2d407926f81f
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 114541000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #24: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 114541000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #25: char_len=15 lsb=0 tx_neg=0 rx_neg=0 divider=6 ss=0x10
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 114541000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #25: tx (expected mosi)=0x00000000000000000000000000007786  miso (slave model)=0x00000000000000000000000000006f74
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 114742000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #25: 0x00000000000000000000000000006f74 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 116912000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #25: ss=0xef sclk rising=15 falling=15
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 116912000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #25 (char_len=15 lsb=0 tx_neg=0 rx_neg=0 divider=6 ss=0x10)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 116912000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #25: EXPECTED mosi=0x00000000000000000000000000007786  ACTUAL mosi=0x000000000000000000000000000030fb  bits=15 ss_seen=0xef
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 116912000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #25: MISMATCHED (expected bits=15, got bits=15, expected ss=0xef)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 116981000: uvm_test_top.env.master_agent.driver [driver] READ xfer #25: Rx=0x00000000000000000000000000006f74
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 116981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #25 (char_len=15 lsb=0 tx_neg=0 rx_neg=0 divider=6 ss=0x10)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 116981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #25: EXPECTED Rx=0x00000000000000000000000000006f74  ACTUAL Rx=0x00000000000000000000000000006f74
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 116981000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #25: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 116981000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #26: char_len=3 lsb=1 tx_neg=0 rx_neg=0 divider=6 ss=0x20
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 116981000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #26: tx (expected mosi)=0x00000000000000000000000000000007  miso (slave model)=0x00000000000000000000000000000000
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 117182000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #26: 0x00000000000000000000000000000000 (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 117672000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #26: ss=0xdf sclk rising=3 falling=3
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 117672000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #26 (char_len=3 lsb=1 tx_neg=0 rx_neg=0 divider=6 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 117672000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #26: EXPECTED mosi=0x00000000000000000000000000000007  ACTUAL mosi=0x00000000000000000000000000000003  bits=3 ss_seen=0xdf
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 117672000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #26: MISMATCHED (expected bits=3, got bits=3, expected ss=0xdf)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 117741000: uvm_test_top.env.master_agent.driver [driver] READ xfer #26: Rx=0x00000000000000000000000000000000
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 117741000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #26 (char_len=3 lsb=1 tx_neg=0 rx_neg=0 divider=6 ss=0x20)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 117741000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #26: EXPECTED Rx=0x00000000000000000000000000000000  ACTUAL Rx=0x00000000000000000000000000000000
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 117741000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #26: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 117741000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #27: char_len=22 lsb=0 tx_neg=0 rx_neg=0 divider=3 ss=0x80
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 117741000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #27: tx (expected mosi)=0x00000000000000000000000000028bf7  miso (slave model)=0x000000000000000000000000001d93a9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 117942000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #27: 0x000000000000000000000000001d93a9 (MSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 119742000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #27: ss=0x7f sclk rising=22 falling=22
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 119742000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #27 (char_len=22 lsb=0 tx_neg=0 rx_neg=0 divider=3 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 119742000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #27: EXPECTED mosi=0x00000000000000000000000000028bf7  ACTUAL mosi=0x000000000000000000000000003bf26e  bits=22 ss_seen=0x7f
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 119742000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #27: MISMATCHED (expected bits=22, got bits=22, expected ss=0x7f)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 119821000: uvm_test_top.env.master_agent.driver [driver] READ xfer #27: Rx=0x000000000000000000000000001d93a9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 119821000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #27 (char_len=22 lsb=0 tx_neg=0 rx_neg=0 divider=3 ss=0x80)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 119821000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #27: EXPECTED Rx=0x000000000000000000000000001d93a9  ACTUAL Rx=0x000000000000000000000000001d93a9
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 119821000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #27: MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(82) @ 119821000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #28: char_len=48 lsb=1 tx_neg=0 rx_neg=1 divider=4 ss=0x02
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(84) @ 119821000: uvm_test_top.env.master_agent.driver [driver] STIMULUS xfer #28: tx (expected mosi)=0x000000000000000000005918324eeba8  miso (slave model)=0x00000000000000000000484af7fed98d
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_driver.sv(43) @ 120062000: uvm_test_top.env.slave_agent.driver [driver] DRIVE miso xfer #28: 0x00000000000000000000484af7fed98d (LSB first)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/slave/spi_slave_monitor.sv(49) @ 124912000: uvm_test_top.env.slave_agent.monitor [monitor] CAPTURE actual xfer #28: ss=0xfd sclk rising=48 falling=48
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(48) @ 124912000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #28 (char_len=48 lsb=1 tx_neg=0 rx_neg=1 divider=4 ss=0x02)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(50) @ 124912000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #28: EXPECTED mosi=0x000000000000000000005918324eeba8  ACTUAL mosi=0x00000000000000000000b19b7f4c189a  bits=48 ss_seen=0xfd
+# UVM_ERROR D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(57) @ 124912000: uvm_test_top.env.out_sb [out_sb] OUTBOUND xfer #28: MISMATCHED (expected bits=48, got bits=48, expected ss=0xfd)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/agt/master/spi_driver.sv(108) @ 125021000: uvm_test_top.env.master_agent.driver [driver] READ xfer #28: Rx=0x00000000000000000000484af7fed98d
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(28) @ 125021000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #28 (char_len=48 lsb=1 tx_neg=0 rx_neg=1 divider=4 ss=0x02)
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(29) @ 125021000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #28: EXPECTED Rx=0x00000000000000000000484af7fed98d  ACTUAL Rx=0x00000000000000000000484af7fed98d
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(32) @ 125021000: uvm_test_top.env.in_sb [in_sb] INBOUND xfer #28: MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 125026000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_in_sb.sv(41) @ 125026000: uvm_test_top.env.in_sb [in_sb] INBOUND summary: transfers=28 matched=28 mismatched=0
+# UVM_INFO D:/CE435/ip-verification/spi_master/tb/chk/spi_out_sb.sv(68) @ 125026000: uvm_test_top.env.out_sb [out_sb] OUTBOUND summary: transfers=28 matched=1 mismatched=27
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  288
+# UVM_WARNING :    0
+# UVM_ERROR :   27
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [driver]   112
+# [in_sb]    85
+# [monitor]    29
+# [out_sb]    85
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 125026 ns  Iteration: 53  Instance: /top

@@ -1,0 +1,189 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=uart_err_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.uart_seq_pkg(fast)
+# Loading work.uart_cov_pkg(fast)
+# Loading work.uart_cfg_pkg(fast)
+# Loading work.uart_tlm_pkg(fast)
+# Loading work.uart_chk_pkg(fast)
+# Loading work.uart_slave_agent_pkg(fast)
+# Loading work.uart_agent_pkg(fast)
+# Loading work.uart_env_pkg(fast)
+# Loading work.uart_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.uart_if(fast)
+# Loading work.receiver(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1602188666
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test uart_err_test...
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 2631000: uvm_test_top.env.master_agent.driver [driver] Send data=0x00 idle_bits=3
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 10941000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x00
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 10941000: uvm_test_top.env.sb [sb] Matched data=0x00
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 18471000: uvm_test_top.env.master_agent.driver [driver] Send data=0xff idle_bits=8
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 26781000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xff
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 26781000: uvm_test_top.env.sb [sb] Matched data=0xff
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 36071000: uvm_test_top.env.master_agent.driver [driver] Send data=0x55 idle_bits=10
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 44381000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x55
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 44381000: uvm_test_top.env.sb [sb] Matched data=0x55
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 44871000: uvm_test_top.env.master_agent.driver [driver] Send data=0xaa idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 53181000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 53181000: uvm_test_top.env.sb [sb] Matched data=0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 57191000: uvm_test_top.env.master_agent.driver [driver] Send data=0x01 idle_bits=4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 65501000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x01
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 65501000: uvm_test_top.env.sb [sb] Matched data=0x01
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 72151000: uvm_test_top.env.master_agent.driver [driver] Send data=0x80 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 80461000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x80
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 80461000: uvm_test_top.env.sb [sb] Matched data=0x80
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 89751000: uvm_test_top.env.master_agent.driver [driver] Send data=0x0b idle_bits=10
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 98061000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x0b
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 98061000: uvm_test_top.env.sb [sb] Matched data=0x0b
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 99431000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 10 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 100421000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0x0b)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 102171000: uvm_test_top.env.master_agent.driver [driver] Send data=0x69 idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 110481000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x69
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 110481000: uvm_test_top.env.sb [sb] Matched data=0x69
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 112731000: uvm_test_top.env.master_agent.driver [driver] Send data=0x00 idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(52) @ 112731000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR frame #9: ref=0x00 driven=0x66 mask=0x66
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 121041000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x66
+# UVM_INFO @ 121041000: reporter [MISCMP] Miscompare for req.data: lhs = 'h0 : rhs = 'h66
+# UVM_INFO @ 121041000: reporter [MISCMP] 1 Miscompare(s) for object act_pkt_8@961 vs. req@957
+# UVM_WARNING D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(37) @ 121041000: uvm_test_top.env.sb [sb] Expected MISMATCH (injected) frame #9: ref=0x00 act=0x66
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 127691000: uvm_test_top.env.master_agent.driver [driver] Send data=0xe4 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 136001000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xe4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 136001000: uvm_test_top.env.sb [sb] Matched data=0xe4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 139131000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 28 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 140301000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0xe4)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 142931000: uvm_test_top.env.master_agent.driver [driver] Send data=0x68 idle_bits=3
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 151241000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x68
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 151241000: uvm_test_top.env.sb [sb] Matched data=0x68
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 153491000: uvm_test_top.env.master_agent.driver [driver] Send data=0xc4 idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 161801000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xc4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 161801000: uvm_test_top.env.sb [sb] Matched data=0xc4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 168451000: uvm_test_top.env.master_agent.driver [driver] Send data=0x77 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(52) @ 168451000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR frame #13: ref=0x77 driven=0x12 mask=0x65
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 176761000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x12
+# UVM_INFO @ 176761000: reporter [MISCMP] Miscompare for req.data: lhs = 'h77 : rhs = 'h12
+# UVM_INFO @ 176761000: reporter [MISCMP] 1 Miscompare(s) for object act_pkt_12@997 vs. req@993
+# UVM_WARNING D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(37) @ 176761000: uvm_test_top.env.sb [sb] Expected MISMATCH (injected) frame #13: ref=0x77 act=0x12
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 177251000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 10 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 178231000: uvm_test_top.env.master_agent.driver [driver] Send data=0xda idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 178241000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0x12)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 186541000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xda
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 186541000: uvm_test_top.env.sb [sb] Matched data=0xda
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 194951000: uvm_test_top.env.master_agent.driver [driver] Send data=0x4f idle_bits=9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 203261000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x4f
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 203261000: uvm_test_top.env.sb [sb] Matched data=0x4f
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 205511000: uvm_test_top.env.master_agent.driver [driver] Send data=0xbf idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 213821000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xbf
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 213821000: uvm_test_top.env.sb [sb] Matched data=0xbf
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 216951000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 36 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 218201000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0xbf)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 219071000: uvm_test_top.env.master_agent.driver [driver] Send data=0x78 idle_bits=1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(52) @ 219071000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR frame #17: ref=0x78 driven=0xb0 mask=0xc8
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 227381000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xb0
+# UVM_INFO @ 227381000: reporter [MISCMP] Miscompare for req.data: lhs = 'h78 : rhs = 'hb0
+# UVM_INFO @ 227381000: reporter [MISCMP] 1 Miscompare(s) for object act_pkt_16@1037 vs. req@1033
+# UVM_WARNING D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(37) @ 227381000: uvm_test_top.env.sb [sb] Expected MISMATCH (injected) frame #17: ref=0x78 act=0xb0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 234031000: uvm_test_top.env.master_agent.driver [driver] Send data=0x90 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 242341000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x90
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 242341000: uvm_test_top.env.sb [sb] Matched data=0x90
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 247231000: uvm_test_top.env.master_agent.driver [driver] Send data=0x5c idle_bits=5
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 255541000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x5c
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 255541000: uvm_test_top.env.sb [sb] Matched data=0x5c
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 258671000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 10 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 259661000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0x5c)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 268451000: uvm_test_top.env.master_agent.driver [driver] Send data=0x93 idle_bits=10
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 276761000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x93
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 276761000: uvm_test_top.env.sb [sb] Matched data=0x93
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 278131000: uvm_test_top.env.master_agent.driver [driver] Send data=0x63 idle_bits=1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(52) @ 278131000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR frame #21: ref=0x63 driven=0x85 mask=0xe6
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 286441000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x85
+# UVM_INFO @ 286441000: reporter [MISCMP] Miscompare for req.data: lhs = 'h63 : rhs = 'h85
+# UVM_INFO @ 286441000: reporter [MISCMP] 1 Miscompare(s) for object act_pkt_20@1073 vs. req@1069
+# UVM_WARNING D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(37) @ 286441000: uvm_test_top.env.sb [sb] Expected MISMATCH (injected) frame #21: ref=0x63 act=0x85
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 290451000: uvm_test_top.env.master_agent.driver [driver] Send data=0xda idle_bits=4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 298761000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xda
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 298761000: uvm_test_top.env.sb [sb] Matched data=0xda
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 299251000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 30 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 300441000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0xda)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 302191000: uvm_test_top.env.master_agent.driver [driver] Send data=0xd9 idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 310501000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xd9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 310501000: uvm_test_top.env.sb [sb] Matched data=0xd9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 317151000: uvm_test_top.env.master_agent.driver [driver] Send data=0xb5 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 325461000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xb5
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 325461000: uvm_test_top.env.sb [sb] Matched data=0xb5
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 329471000: uvm_test_top.env.master_agent.driver [driver] Send data=0x6f idle_bits=4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(52) @ 329471000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR frame #25: ref=0x6f driven=0x13 mask=0x7c
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 337781000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x13
+# UVM_INFO @ 337781000: reporter [MISCMP] Miscompare for req.data: lhs = 'h6f : rhs = 'h13
+# UVM_INFO @ 337781000: reporter [MISCMP] 1 Miscompare(s) for object act_pkt_24@1109 vs. req@1105
+# UVM_WARNING D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(37) @ 337781000: uvm_test_top.env.sb [sb] Expected MISMATCH (injected) frame #25: ref=0x6f act=0x13
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(43) @ 341791000: uvm_test_top.env.master_agent.driver [driver] INJECT ERROR: false start glitch 14 clk
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 342811000: uvm_test_top.env.master_agent.driver [driver] Send data=0xb5 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(53) @ 342821000: uvm_test_top.env.slave_agent.monitor [monitor] Glitch ignored by DUT, o_data unchanged (0x13)
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 351121000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xb5
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 351121000: uvm_test_top.env.sb [sb] Matched data=0xb5
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 351631000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/cov/uart_cov.sv(66) @ 351631000: uvm_test_top.env.cov [cov] rx_data=100.0% cg_err=100.0%
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(56) @ 351631000: uvm_test_top.env.sb [sb] n_act=26 matched=21 mismatched=5 injected=5
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  108
+# UVM_WARNING :    5
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [MISCMP]    10
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [cov]     1
+# [driver]    38
+# [monitor]    33
+# [sb]    27
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 351631 ns  Iteration: 53  Instance: /top

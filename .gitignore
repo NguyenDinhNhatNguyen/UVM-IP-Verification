@@ -1,0 +1,21 @@
+# simulator output
+work/
+transcript
+*.wlf
+*.ucdb
+design.*
+xrun.*
+xcelium.d/
+cov_work/
+imc.*
+mdv.log
+vsim.wlf
+modelsim.ini
+compile.log
+run.log
+
+# packaging and local files
+*.zip
+*.log.tmp
+Thumbs.db
+.DS_Store

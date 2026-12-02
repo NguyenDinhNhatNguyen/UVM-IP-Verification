@@ -1,0 +1,159 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=uart_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.uart_seq_pkg(fast)
+# Loading work.uart_cov_pkg(fast)
+# Loading work.uart_cfg_pkg(fast)
+# Loading work.uart_tlm_pkg(fast)
+# Loading work.uart_chk_pkg(fast)
+# Loading work.uart_slave_agent_pkg(fast)
+# Loading work.uart_agent_pkg(fast)
+# Loading work.uart_env_pkg(fast)
+# Loading work.uart_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.uart_if(fast)
+# Loading work.receiver(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1585353186
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test uart_demo_test...
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 2631000: uvm_test_top.env.master_agent.driver [driver] Send data=0x00 idle_bits=3
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 10941000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x00
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 10941000: uvm_test_top.env.sb [sb] Matched data=0x00
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 14071000: uvm_test_top.env.master_agent.driver [driver] Send data=0xff idle_bits=3
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 22381000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xff
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 22381000: uvm_test_top.env.sb [sb] Matched data=0xff
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 22871000: uvm_test_top.env.master_agent.driver [driver] Send data=0x55 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 31181000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x55
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 31181000: uvm_test_top.env.sb [sb] Matched data=0x55
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 31671000: uvm_test_top.env.master_agent.driver [driver] Send data=0xaa idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 39981000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 39981000: uvm_test_top.env.sb [sb] Matched data=0xaa
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 48391000: uvm_test_top.env.master_agent.driver [driver] Send data=0x01 idle_bits=9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 56701000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x01
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 56701000: uvm_test_top.env.sb [sb] Matched data=0x01
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 57191000: uvm_test_top.env.master_agent.driver [driver] Send data=0x80 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 65501000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x80
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 65501000: uvm_test_top.env.sb [sb] Matched data=0x80
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 65991000: uvm_test_top.env.master_agent.driver [driver] Send data=0x24 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 74301000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x24
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 74301000: uvm_test_top.env.sb [sb] Matched data=0x24
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 74791000: uvm_test_top.env.master_agent.driver [driver] Send data=0x6a idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 83101000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x6a
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 83101000: uvm_test_top.env.sb [sb] Matched data=0x6a
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 85351000: uvm_test_top.env.master_agent.driver [driver] Send data=0x8b idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 93661000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x8b
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 93661000: uvm_test_top.env.sb [sb] Matched data=0x8b
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 102951000: uvm_test_top.env.master_agent.driver [driver] Send data=0xd0 idle_bits=10
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 111261000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xd0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 111261000: uvm_test_top.env.sb [sb] Matched data=0xd0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 111751000: uvm_test_top.env.master_agent.driver [driver] Send data=0x39 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 120061000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x39
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 120061000: uvm_test_top.env.sb [sb] Matched data=0x39
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 128471000: uvm_test_top.env.master_agent.driver [driver] Send data=0x77 idle_bits=9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 136781000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x77
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 136781000: uvm_test_top.env.sb [sb] Matched data=0x77
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 138151000: uvm_test_top.env.master_agent.driver [driver] Send data=0xb7 idle_bits=1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 146461000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xb7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 146461000: uvm_test_top.env.sb [sb] Matched data=0xb7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 153111000: uvm_test_top.env.master_agent.driver [driver] Send data=0xb2 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 161421000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xb2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 161421000: uvm_test_top.env.sb [sb] Matched data=0xb2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 165431000: uvm_test_top.env.master_agent.driver [driver] Send data=0x0a idle_bits=4
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 173741000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x0a
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 173741000: uvm_test_top.env.sb [sb] Matched data=0x0a
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 175111000: uvm_test_top.env.master_agent.driver [driver] Send data=0xb0 idle_bits=1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 183421000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xb0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 183421000: uvm_test_top.env.sb [sb] Matched data=0xb0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 190071000: uvm_test_top.env.master_agent.driver [driver] Send data=0xd3 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 198381000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xd3
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 198381000: uvm_test_top.env.sb [sb] Matched data=0xd3
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 200631000: uvm_test_top.env.master_agent.driver [driver] Send data=0xc1 idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 208941000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xc1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 208941000: uvm_test_top.env.sb [sb] Matched data=0xc1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 210311000: uvm_test_top.env.master_agent.driver [driver] Send data=0x62 idle_bits=1
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 218621000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x62
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 218621000: uvm_test_top.env.sb [sb] Matched data=0x62
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 225271000: uvm_test_top.env.master_agent.driver [driver] Send data=0x63 idle_bits=7
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 233581000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x63
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 233581000: uvm_test_top.env.sb [sb] Matched data=0x63
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 241111000: uvm_test_top.env.master_agent.driver [driver] Send data=0x76 idle_bits=8
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 249421000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x76
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 249421000: uvm_test_top.env.sb [sb] Matched data=0x76
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 257831000: uvm_test_top.env.master_agent.driver [driver] Send data=0x62 idle_bits=9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 266141000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x62
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 266141000: uvm_test_top.env.sb [sb] Matched data=0x62
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 266631000: uvm_test_top.env.master_agent.driver [driver] Send data=0x30 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 274941000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x30
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 274941000: uvm_test_top.env.sb [sb] Matched data=0x30
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 275431000: uvm_test_top.env.master_agent.driver [driver] Send data=0x98 idle_bits=0
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 283741000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x98
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 283741000: uvm_test_top.env.sb [sb] Matched data=0x98
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 285991000: uvm_test_top.env.master_agent.driver [driver] Send data=0x37 idle_bits=2
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 294301000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0x37
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 294301000: uvm_test_top.env.sb [sb] Matched data=0x37
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/master/uart_driver.sv(49) @ 302711000: uvm_test_top.env.master_agent.driver [driver] Send data=0xec idle_bits=9
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/agt/slave/uart_slave_monitor.sv(30) @ 311021000: uvm_test_top.env.slave_agent.monitor [monitor] Captured o_data=0xec
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(41) @ 311021000: uvm_test_top.env.sb [sb] Matched data=0xec
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 311531000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/cov/uart_cov.sv(66) @ 311531000: uvm_test_top.env.cov [cov] rx_data=100.0% cg_err=0.0%
+# UVM_INFO D:/CE435/ip-verification/uart_rx/tb/chk/sb.sv(56) @ 311531000: uvm_test_top.env.sb [sb] n_act=26 matched=26 mismatched=0 injected=0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   84
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [cov]     1
+# [driver]    26
+# [monitor]    26
+# [sb]    27
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 311531 ns  Iteration: 53  Instance: /top
