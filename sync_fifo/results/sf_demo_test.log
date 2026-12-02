@@ -1,0 +1,568 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=sf_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.sf_tlm_pkg(fast)
+# Loading work.sf_seq_pkg(fast)
+# Loading work.sf_cov_pkg(fast)
+# Loading work.sf_cfg_pkg(fast)
+# Loading work.sf_chk_pkg(fast)
+# Loading work.sf_agent_pkg(fast)
+# Loading work.sf_env_pkg(fast)
+# Loading work.sf_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.fifo_if(fast)
+# Loading work.sync_fifo(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 283199870
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test sf_demo_test...
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 131000: uvm_test_top.env.sb [sb] WRITE #1: data=0x00 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 141000: uvm_test_top.env.sb [sb] WRITE #2: data=0xff stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 151000: uvm_test_top.env.sb [sb] WRITE #3: data=0x82 stored, model level 3
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 161000: uvm_test_top.env.sb [sb] WRITE #4: data=0xa1 stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 171000: uvm_test_top.env.sb [sb] WRITE #5: data=0xa6 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 181000: uvm_test_top.env.sb [sb] WRITE #6: data=0x4a stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 191000: uvm_test_top.env.sb [sb] WRITE #7: data=0x34 stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 201000: uvm_test_top.env.sb [sb] WRITE #8: data=0x2c stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 211000: uvm_test_top.env.sb [sb] WRITE #9: data=0xea stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 221000: uvm_test_top.env.sb [sb] WRITE #10: data=0xfd stored, model level 10
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 231000: uvm_test_top.env.sb [sb] WRITE #11: data=0xc5 stored, model level 11
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 241000: uvm_test_top.env.sb [sb] WRITE #12: data=0x79 stored, model level 12
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 251000: uvm_test_top.env.sb [sb] WRITE #13: data=0xab stored, model level 13
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 261000: uvm_test_top.env.sb [sb] WRITE #14: data=0xfe stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 271000: uvm_test_top.env.sb [sb] WRITE #15: data=0x37 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 281000: uvm_test_top.env.sb [sb] WRITE #16: data=0x7c stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 291000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe3, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 301000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x7d, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 311000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe7, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 321000: uvm_test_top.env.sb [sb] READ #1: EXPECTED data=0x00  ACTUAL data=0x00  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 321000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe6, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 331000: uvm_test_top.env.sb [sb] WRITE #17: data=0x9b stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 341000: uvm_test_top.env.sb [sb] READ #2: EXPECTED data=0xff  ACTUAL data=0xff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 351000: uvm_test_top.env.sb [sb] READ #3: EXPECTED data=0x82  ACTUAL data=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 361000: uvm_test_top.env.sb [sb] READ #4: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 371000: uvm_test_top.env.sb [sb] READ #5: EXPECTED data=0xa6  ACTUAL data=0xa6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 381000: uvm_test_top.env.sb [sb] READ #6: EXPECTED data=0x4a  ACTUAL data=0x4a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 391000: uvm_test_top.env.sb [sb] READ #7: EXPECTED data=0x34  ACTUAL data=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 401000: uvm_test_top.env.sb [sb] READ #8: EXPECTED data=0x2c  ACTUAL data=0x2c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 411000: uvm_test_top.env.sb [sb] READ #9: EXPECTED data=0xea  ACTUAL data=0xea  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 421000: uvm_test_top.env.sb [sb] READ #10: EXPECTED data=0xfd  ACTUAL data=0xfd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 431000: uvm_test_top.env.sb [sb] READ #11: EXPECTED data=0xc5  ACTUAL data=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 441000: uvm_test_top.env.sb [sb] READ #12: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 451000: uvm_test_top.env.sb [sb] READ #13: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 461000: uvm_test_top.env.sb [sb] READ #14: EXPECTED data=0xfe  ACTUAL data=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 471000: uvm_test_top.env.sb [sb] READ #15: EXPECTED data=0x37  ACTUAL data=0x37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 481000: uvm_test_top.env.sb [sb] READ #16: EXPECTED data=0x7c  ACTUAL data=0x7c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 491000: uvm_test_top.env.sb [sb] READ #17: EXPECTED data=0x9b  ACTUAL data=0x9b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 501000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 511000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 521000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 531000: uvm_test_top.env.sb [sb] WRITE #18: data=0x15 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 531000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 541000: uvm_test_top.env.sb [sb] WRITE #19: data=0xe6 stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 551000: uvm_test_top.env.sb [sb] WRITE #20: data=0xed stored, model level 3
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 561000: uvm_test_top.env.sb [sb] WRITE #21: data=0xb3 stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 571000: uvm_test_top.env.sb [sb] WRITE #22: data=0x17 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 581000: uvm_test_top.env.sb [sb] WRITE #23: data=0xfe stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 591000: uvm_test_top.env.sb [sb] WRITE #24: data=0xfe stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 601000: uvm_test_top.env.sb [sb] WRITE #25: data=0x02 stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 611000: uvm_test_top.env.sb [sb] WRITE #26: data=0xf8 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 621000: uvm_test_top.env.sb [sb] READ #18: EXPECTED data=0x15  ACTUAL data=0x15  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 621000: uvm_test_top.env.sb [sb] WRITE #27: data=0xf0 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 631000: uvm_test_top.env.sb [sb] READ #19: EXPECTED data=0xe6  ACTUAL data=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 631000: uvm_test_top.env.sb [sb] WRITE #28: data=0xde stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 641000: uvm_test_top.env.sb [sb] READ #20: EXPECTED data=0xed  ACTUAL data=0xed  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 641000: uvm_test_top.env.sb [sb] WRITE #29: data=0xb0 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 651000: uvm_test_top.env.sb [sb] READ #21: EXPECTED data=0xb3  ACTUAL data=0xb3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 651000: uvm_test_top.env.sb [sb] WRITE #30: data=0x5e stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 661000: uvm_test_top.env.sb [sb] READ #22: EXPECTED data=0x17  ACTUAL data=0x17  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 661000: uvm_test_top.env.sb [sb] WRITE #31: data=0x20 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 671000: uvm_test_top.env.sb [sb] READ #23: EXPECTED data=0xfe  ACTUAL data=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 671000: uvm_test_top.env.sb [sb] WRITE #32: data=0xde stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 681000: uvm_test_top.env.sb [sb] READ #24: EXPECTED data=0xfe  ACTUAL data=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 681000: uvm_test_top.env.sb [sb] WRITE #33: data=0x76 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 691000: uvm_test_top.env.sb [sb] READ #25: EXPECTED data=0x02  ACTUAL data=0x02  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 691000: uvm_test_top.env.sb [sb] WRITE #34: data=0xf4 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 701000: uvm_test_top.env.sb [sb] READ #26: EXPECTED data=0xf8  ACTUAL data=0xf8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 701000: uvm_test_top.env.sb [sb] WRITE #35: data=0xec stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 711000: uvm_test_top.env.sb [sb] READ #27: EXPECTED data=0xf0  ACTUAL data=0xf0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 711000: uvm_test_top.env.sb [sb] WRITE #36: data=0x29 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 721000: uvm_test_top.env.sb [sb] READ #28: EXPECTED data=0xde  ACTUAL data=0xde  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 721000: uvm_test_top.env.sb [sb] WRITE #37: data=0xa8 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 731000: uvm_test_top.env.sb [sb] READ #29: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 731000: uvm_test_top.env.sb [sb] WRITE #38: data=0x1f stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 741000: uvm_test_top.env.sb [sb] READ #30: EXPECTED data=0x5e  ACTUAL data=0x5e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 741000: uvm_test_top.env.sb [sb] WRITE #39: data=0x9a stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 751000: uvm_test_top.env.sb [sb] READ #31: EXPECTED data=0x20  ACTUAL data=0x20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 751000: uvm_test_top.env.sb [sb] WRITE #40: data=0xa4 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 761000: uvm_test_top.env.sb [sb] READ #32: EXPECTED data=0xde  ACTUAL data=0xde  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 761000: uvm_test_top.env.sb [sb] WRITE #41: data=0x37 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 771000: uvm_test_top.env.sb [sb] READ #33: EXPECTED data=0x76  ACTUAL data=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 771000: uvm_test_top.env.sb [sb] WRITE #42: data=0x3d stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 781000: uvm_test_top.env.sb [sb] READ #34: EXPECTED data=0xf4  ACTUAL data=0xf4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 781000: uvm_test_top.env.sb [sb] WRITE #43: data=0xf3 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 791000: uvm_test_top.env.sb [sb] READ #35: EXPECTED data=0xec  ACTUAL data=0xec  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 791000: uvm_test_top.env.sb [sb] WRITE #44: data=0x72 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 801000: uvm_test_top.env.sb [sb] READ #36: EXPECTED data=0x29  ACTUAL data=0x29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 801000: uvm_test_top.env.sb [sb] WRITE #45: data=0x16 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 811000: uvm_test_top.env.sb [sb] READ #37: EXPECTED data=0xa8  ACTUAL data=0xa8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 811000: uvm_test_top.env.sb [sb] WRITE #46: data=0x1f stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 821000: uvm_test_top.env.sb [sb] READ #38: EXPECTED data=0x1f  ACTUAL data=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 821000: uvm_test_top.env.sb [sb] WRITE #47: data=0xcb stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 831000: uvm_test_top.env.sb [sb] READ #39: EXPECTED data=0x9a  ACTUAL data=0x9a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 831000: uvm_test_top.env.sb [sb] WRITE #48: data=0xc4 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 841000: uvm_test_top.env.sb [sb] READ #40: EXPECTED data=0xa4  ACTUAL data=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 841000: uvm_test_top.env.sb [sb] WRITE #49: data=0x61 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 851000: uvm_test_top.env.sb [sb] READ #41: EXPECTED data=0x37  ACTUAL data=0x37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 851000: uvm_test_top.env.sb [sb] WRITE #50: data=0x31 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 861000: uvm_test_top.env.sb [sb] READ #42: EXPECTED data=0x3d  ACTUAL data=0x3d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 861000: uvm_test_top.env.sb [sb] WRITE #51: data=0xed stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 871000: uvm_test_top.env.sb [sb] READ #43: EXPECTED data=0xf3  ACTUAL data=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 871000: uvm_test_top.env.sb [sb] WRITE #52: data=0xa1 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 881000: uvm_test_top.env.sb [sb] READ #44: EXPECTED data=0x72  ACTUAL data=0x72  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 881000: uvm_test_top.env.sb [sb] WRITE #53: data=0x2e stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 891000: uvm_test_top.env.sb [sb] READ #45: EXPECTED data=0x16  ACTUAL data=0x16  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 891000: uvm_test_top.env.sb [sb] WRITE #54: data=0x41 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 901000: uvm_test_top.env.sb [sb] READ #46: EXPECTED data=0x1f  ACTUAL data=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 901000: uvm_test_top.env.sb [sb] WRITE #55: data=0x06 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 911000: uvm_test_top.env.sb [sb] READ #47: EXPECTED data=0xcb  ACTUAL data=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 911000: uvm_test_top.env.sb [sb] WRITE #56: data=0x9f stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 921000: uvm_test_top.env.sb [sb] READ #48: EXPECTED data=0xc4  ACTUAL data=0xc4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 921000: uvm_test_top.env.sb [sb] WRITE #57: data=0xe4 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 931000: uvm_test_top.env.sb [sb] READ #49: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 931000: uvm_test_top.env.sb [sb] WRITE #58: data=0x51 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 941000: uvm_test_top.env.sb [sb] READ #50: EXPECTED data=0x31  ACTUAL data=0x31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 941000: uvm_test_top.env.sb [sb] WRITE #59: data=0x1a stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 951000: uvm_test_top.env.sb [sb] READ #51: EXPECTED data=0xed  ACTUAL data=0xed  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 951000: uvm_test_top.env.sb [sb] WRITE #60: data=0x63 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 961000: uvm_test_top.env.sb [sb] READ #52: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 961000: uvm_test_top.env.sb [sb] WRITE #61: data=0x97 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 971000: uvm_test_top.env.sb [sb] READ #53: EXPECTED data=0x2e  ACTUAL data=0x2e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 971000: uvm_test_top.env.sb [sb] WRITE #62: data=0x90 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 981000: uvm_test_top.env.sb [sb] READ #54: EXPECTED data=0x41  ACTUAL data=0x41  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 981000: uvm_test_top.env.sb [sb] WRITE #63: data=0x34 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 991000: uvm_test_top.env.sb [sb] READ #55: EXPECTED data=0x06  ACTUAL data=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 991000: uvm_test_top.env.sb [sb] WRITE #64: data=0xf1 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1001000: uvm_test_top.env.sb [sb] READ #56: EXPECTED data=0x9f  ACTUAL data=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1001000: uvm_test_top.env.sb [sb] WRITE #65: data=0x15 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1011000: uvm_test_top.env.sb [sb] READ #57: EXPECTED data=0xe4  ACTUAL data=0xe4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1011000: uvm_test_top.env.sb [sb] WRITE #66: data=0xf3 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1021000: uvm_test_top.env.sb [sb] READ #58: EXPECTED data=0x51  ACTUAL data=0x51  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1021000: uvm_test_top.env.sb [sb] WRITE #67: data=0x0f stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1031000: uvm_test_top.env.sb [sb] READ #59: EXPECTED data=0x1a  ACTUAL data=0x1a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1031000: uvm_test_top.env.sb [sb] WRITE #68: data=0x44 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1041000: uvm_test_top.env.sb [sb] READ #60: EXPECTED data=0x63  ACTUAL data=0x63  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1041000: uvm_test_top.env.sb [sb] WRITE #69: data=0x3b stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1051000: uvm_test_top.env.sb [sb] READ #61: EXPECTED data=0x97  ACTUAL data=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1051000: uvm_test_top.env.sb [sb] WRITE #70: data=0x3a stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1061000: uvm_test_top.env.sb [sb] READ #62: EXPECTED data=0x90  ACTUAL data=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1061000: uvm_test_top.env.sb [sb] WRITE #71: data=0xc2 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1071000: uvm_test_top.env.sb [sb] READ #63: EXPECTED data=0x34  ACTUAL data=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1071000: uvm_test_top.env.sb [sb] WRITE #72: data=0xf1 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1081000: uvm_test_top.env.sb [sb] READ #64: EXPECTED data=0xf1  ACTUAL data=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1081000: uvm_test_top.env.sb [sb] WRITE #73: data=0x25 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1091000: uvm_test_top.env.sb [sb] READ #65: EXPECTED data=0x15  ACTUAL data=0x15  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1091000: uvm_test_top.env.sb [sb] WRITE #74: data=0xba stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1101000: uvm_test_top.env.sb [sb] WRITE #75: data=0xc1 stored, model level 10
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1111000: uvm_test_top.env.sb [sb] WRITE #76: data=0xc2 stored, model level 11
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1121000: uvm_test_top.env.sb [sb] WRITE #77: data=0x6c stored, model level 12
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1141000: uvm_test_top.env.sb [sb] READ #66: EXPECTED data=0xf3  ACTUAL data=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1141000: uvm_test_top.env.sb [sb] WRITE #78: data=0x62 stored, model level 12
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1151000: uvm_test_top.env.sb [sb] READ #67: EXPECTED data=0x0f  ACTUAL data=0x0f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1151000: uvm_test_top.env.sb [sb] WRITE #79: data=0x10 stored, model level 12
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1161000: uvm_test_top.env.sb [sb] WRITE #80: data=0xe3 stored, model level 13
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1181000: uvm_test_top.env.sb [sb] WRITE #81: data=0xad stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1191000: uvm_test_top.env.sb [sb] READ #68: EXPECTED data=0x44  ACTUAL data=0x44  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1201000: uvm_test_top.env.sb [sb] WRITE #82: data=0x23 stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1211000: uvm_test_top.env.sb [sb] READ #69: EXPECTED data=0x3b  ACTUAL data=0x3b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1211000: uvm_test_top.env.sb [sb] WRITE #83: data=0x81 stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1221000: uvm_test_top.env.sb [sb] WRITE #84: data=0xf3 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1241000: uvm_test_top.env.sb [sb] WRITE #85: data=0xb0 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1251000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe6, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1261000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x4c, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1271000: uvm_test_top.env.sb [sb] READ #70: EXPECTED data=0x3a  ACTUAL data=0x3a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1271000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x53, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1291000: uvm_test_top.env.sb [sb] WRITE #86: data=0xe4 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1301000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x3b, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1311000: uvm_test_top.env.sb [sb] READ #71: EXPECTED data=0xc2  ACTUAL data=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1321000: uvm_test_top.env.sb [sb] WRITE #87: data=0xf3 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1331000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe5, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1341000: uvm_test_top.env.sb [sb] READ #72: EXPECTED data=0xf1  ACTUAL data=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1341000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x14, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1351000: uvm_test_top.env.sb [sb] READ #73: EXPECTED data=0x25  ACTUAL data=0x25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1361000: uvm_test_top.env.sb [sb] WRITE #88: data=0x87 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1371000: uvm_test_top.env.sb [sb] READ #74: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1371000: uvm_test_top.env.sb [sb] WRITE #89: data=0xca stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1381000: uvm_test_top.env.sb [sb] WRITE #90: data=0x04 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1391000: uvm_test_top.env.sb [sb] READ #75: EXPECTED data=0xc1  ACTUAL data=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1391000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x5f, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1401000: uvm_test_top.env.sb [sb] WRITE #91: data=0x40 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1421000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x68, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1431000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x02, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1441000: uvm_test_top.env.sb [sb] READ #76: EXPECTED data=0xc2  ACTUAL data=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1441000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xca, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1451000: uvm_test_top.env.sb [sb] READ #77: EXPECTED data=0x6c  ACTUAL data=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1471000: uvm_test_top.env.sb [sb] WRITE #92: data=0xe6 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1481000: uvm_test_top.env.sb [sb] READ #78: EXPECTED data=0x62  ACTUAL data=0x62  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1491000: uvm_test_top.env.sb [sb] READ #79: EXPECTED data=0x10  ACTUAL data=0x10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1491000: uvm_test_top.env.sb [sb] WRITE #93: data=0x5d stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1501000: uvm_test_top.env.sb [sb] WRITE #94: data=0xa1 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1531000: uvm_test_top.env.sb [sb] READ #80: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1531000: uvm_test_top.env.sb [sb] WRITE #95: data=0x43 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1541000: uvm_test_top.env.sb [sb] READ #81: EXPECTED data=0xad  ACTUAL data=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1541000: uvm_test_top.env.sb [sb] WRITE #96: data=0xcb stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1551000: uvm_test_top.env.sb [sb] WRITE #97: data=0xd6 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1561000: uvm_test_top.env.sb [sb] READ #82: EXPECTED data=0x23  ACTUAL data=0x23  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1561000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe1, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1571000: uvm_test_top.env.sb [sb] WRITE #98: data=0xfc stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1581000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xfc, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1591000: uvm_test_top.env.sb [sb] READ #83: EXPECTED data=0x81  ACTUAL data=0x81  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1601000: uvm_test_top.env.sb [sb] READ #84: EXPECTED data=0xf3  ACTUAL data=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1611000: uvm_test_top.env.sb [sb] READ #85: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1611000: uvm_test_top.env.sb [sb] WRITE #99: data=0xfd stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1631000: uvm_test_top.env.sb [sb] WRITE #100: data=0xca stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1641000: uvm_test_top.env.sb [sb] WRITE #101: data=0x6b stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1651000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xc7, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1661000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xa0, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1671000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x2c, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1681000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xdc, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1691000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x91, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1711000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x8d, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1721000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x1f, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1731000: uvm_test_top.env.sb [sb] READ #86: EXPECTED data=0xe4  ACTUAL data=0xe4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1731000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xb0, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1741000: uvm_test_top.env.sb [sb] WRITE #102: data=0x61 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1751000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xcb, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1771000: uvm_test_top.env.sb [sb] READ #87: EXPECTED data=0xf3  ACTUAL data=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1771000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xbc, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1781000: uvm_test_top.env.sb [sb] READ #88: EXPECTED data=0x87  ACTUAL data=0x87  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1791000: uvm_test_top.env.sb [sb] READ #89: EXPECTED data=0xca  ACTUAL data=0xca  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1791000: uvm_test_top.env.sb [sb] WRITE #103: data=0x2c stored, model level 14
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1801000: uvm_test_top.env.sb [sb] WRITE #104: data=0x29 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1811000: uvm_test_top.env.sb [sb] WRITE #105: data=0x9f stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1821000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x54, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1831000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xa7, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1841000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xe1, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1851000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xb3, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1861000: uvm_test_top.env.sb [sb] READ #90: EXPECTED data=0x04  ACTUAL data=0x04  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1861000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xd0, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1881000: uvm_test_top.env.sb [sb] READ #91: EXPECTED data=0x40  ACTUAL data=0x40  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1881000: uvm_test_top.env.sb [sb] WRITE #106: data=0x5b stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1891000: uvm_test_top.env.sb [sb] WRITE #107: data=0x58 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1901000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x84, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1911000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x37, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1921000: uvm_test_top.env.sb [sb] READ #92: EXPECTED data=0xe6  ACTUAL data=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1931000: uvm_test_top.env.sb [sb] WRITE #108: data=0xda stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1951000: uvm_test_top.env.sb [sb] READ #93: EXPECTED data=0x5d  ACTUAL data=0x5d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 1951000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x23, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1981000: uvm_test_top.env.sb [sb] READ #94: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 1981000: uvm_test_top.env.sb [sb] WRITE #109: data=0xd6 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 1991000: uvm_test_top.env.sb [sb] READ #95: EXPECTED data=0x43  ACTUAL data=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2001000: uvm_test_top.env.sb [sb] WRITE #110: data=0x85 stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2021000: uvm_test_top.env.sb [sb] WRITE #111: data=0x42 stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2031000: uvm_test_top.env.sb [sb] READ #96: EXPECTED data=0xcb  ACTUAL data=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2041000: uvm_test_top.env.sb [sb] WRITE #112: data=0x2b stored, model level 16
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 2051000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0x3a, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2061000: uvm_test_top.env.sb [sb] READ #97: EXPECTED data=0xd6  ACTUAL data=0xd6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(68) @ 2061000: uvm_test_top.env.sb [sb] WRITE DROPPED (FIFO full): data=0xf7, overflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2081000: uvm_test_top.env.sb [sb] READ #98: EXPECTED data=0xfc  ACTUAL data=0xfc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2081000: uvm_test_top.env.sb [sb] WRITE #113: data=0x8d stored, model level 15
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2091000: uvm_test_top.env.sb [sb] READ #99: EXPECTED data=0xfd  ACTUAL data=0xfd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2101000: uvm_test_top.env.sb [sb] READ #100: EXPECTED data=0xca  ACTUAL data=0xca  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2111000: uvm_test_top.env.sb [sb] READ #101: EXPECTED data=0x6b  ACTUAL data=0x6b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2121000: uvm_test_top.env.sb [sb] READ #102: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2131000: uvm_test_top.env.sb [sb] READ #103: EXPECTED data=0x2c  ACTUAL data=0x2c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2131000: uvm_test_top.env.sb [sb] WRITE #114: data=0xe6 stored, model level 11
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2141000: uvm_test_top.env.sb [sb] READ #104: EXPECTED data=0x29  ACTUAL data=0x29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2151000: uvm_test_top.env.sb [sb] READ #105: EXPECTED data=0x9f  ACTUAL data=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2161000: uvm_test_top.env.sb [sb] WRITE #115: data=0xa6 stored, model level 10
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2171000: uvm_test_top.env.sb [sb] WRITE #116: data=0x06 stored, model level 11
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2181000: uvm_test_top.env.sb [sb] READ #106: EXPECTED data=0x5b  ACTUAL data=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2181000: uvm_test_top.env.sb [sb] WRITE #117: data=0x1b stored, model level 11
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2191000: uvm_test_top.env.sb [sb] WRITE #118: data=0x7d stored, model level 12
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2211000: uvm_test_top.env.sb [sb] READ #107: EXPECTED data=0x58  ACTUAL data=0x58  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2221000: uvm_test_top.env.sb [sb] READ #108: EXPECTED data=0xda  ACTUAL data=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2221000: uvm_test_top.env.sb [sb] WRITE #119: data=0xe8 stored, model level 11
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2241000: uvm_test_top.env.sb [sb] READ #109: EXPECTED data=0xd6  ACTUAL data=0xd6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2251000: uvm_test_top.env.sb [sb] READ #110: EXPECTED data=0x85  ACTUAL data=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2251000: uvm_test_top.env.sb [sb] WRITE #120: data=0x43 stored, model level 10
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2271000: uvm_test_top.env.sb [sb] READ #111: EXPECTED data=0x42  ACTUAL data=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2271000: uvm_test_top.env.sb [sb] WRITE #121: data=0x1b stored, model level 10
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2281000: uvm_test_top.env.sb [sb] READ #112: EXPECTED data=0x2b  ACTUAL data=0x2b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2291000: uvm_test_top.env.sb [sb] READ #113: EXPECTED data=0x8d  ACTUAL data=0x8d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2311000: uvm_test_top.env.sb [sb] READ #114: EXPECTED data=0xe6  ACTUAL data=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2311000: uvm_test_top.env.sb [sb] WRITE #122: data=0xbc stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2331000: uvm_test_top.env.sb [sb] READ #115: EXPECTED data=0xa6  ACTUAL data=0xa6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2341000: uvm_test_top.env.sb [sb] READ #116: EXPECTED data=0x06  ACTUAL data=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2351000: uvm_test_top.env.sb [sb] READ #117: EXPECTED data=0x1b  ACTUAL data=0x1b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2351000: uvm_test_top.env.sb [sb] WRITE #123: data=0x4e stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2361000: uvm_test_top.env.sb [sb] READ #118: EXPECTED data=0x7d  ACTUAL data=0x7d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2371000: uvm_test_top.env.sb [sb] READ #119: EXPECTED data=0xe8  ACTUAL data=0xe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2371000: uvm_test_top.env.sb [sb] WRITE #124: data=0x1f stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2381000: uvm_test_top.env.sb [sb] READ #120: EXPECTED data=0x43  ACTUAL data=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2391000: uvm_test_top.env.sb [sb] READ #121: EXPECTED data=0x1b  ACTUAL data=0x1b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2411000: uvm_test_top.env.sb [sb] READ #122: EXPECTED data=0xbc  ACTUAL data=0xbc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2411000: uvm_test_top.env.sb [sb] WRITE #125: data=0xc6 stored, model level 3
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2421000: uvm_test_top.env.sb [sb] WRITE #126: data=0x8e stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2441000: uvm_test_top.env.sb [sb] READ #123: EXPECTED data=0x4e  ACTUAL data=0x4e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2451000: uvm_test_top.env.sb [sb] READ #124: EXPECTED data=0x1f  ACTUAL data=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2451000: uvm_test_top.env.sb [sb] WRITE #127: data=0x60 stored, model level 3
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2461000: uvm_test_top.env.sb [sb] READ #125: EXPECTED data=0xc6  ACTUAL data=0xc6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2481000: uvm_test_top.env.sb [sb] READ #126: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2501000: uvm_test_top.env.sb [sb] READ #127: EXPECTED data=0x60  ACTUAL data=0x60  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2521000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2531000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2551000: uvm_test_top.env.sb [sb] WRITE #128: data=0xe8 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2551000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2561000: uvm_test_top.env.sb [sb] READ #128: EXPECTED data=0xe8  ACTUAL data=0xe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2571000: uvm_test_top.env.sb [sb] WRITE #129: data=0xe1 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2571000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2581000: uvm_test_top.env.sb [sb] WRITE #130: data=0x6f stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2591000: uvm_test_top.env.sb [sb] READ #129: EXPECTED data=0xe1  ACTUAL data=0xe1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2601000: uvm_test_top.env.sb [sb] READ #130: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2611000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2621000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2641000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2651000: uvm_test_top.env.sb [sb] WRITE #131: data=0x9b stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2651000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2671000: uvm_test_top.env.sb [sb] READ #131: EXPECTED data=0x9b  ACTUAL data=0x9b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2681000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2691000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2701000: uvm_test_top.env.sb [sb] WRITE #132: data=0x2e stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2701000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2711000: uvm_test_top.env.sb [sb] READ #132: EXPECTED data=0x2e  ACTUAL data=0x2e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2711000: uvm_test_top.env.sb [sb] WRITE #133: data=0xae stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2721000: uvm_test_top.env.sb [sb] READ #133: EXPECTED data=0xae  ACTUAL data=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2731000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2741000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2751000: uvm_test_top.env.sb [sb] WRITE #134: data=0x42 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2751000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2761000: uvm_test_top.env.sb [sb] READ #134: EXPECTED data=0x42  ACTUAL data=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2771000: uvm_test_top.env.sb [sb] WRITE #135: data=0x18 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2771000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2781000: uvm_test_top.env.sb [sb] READ #135: EXPECTED data=0x18  ACTUAL data=0x18  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2781000: uvm_test_top.env.sb [sb] WRITE #136: data=0x5b stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2791000: uvm_test_top.env.sb [sb] READ #136: EXPECTED data=0x5b  ACTUAL data=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2791000: uvm_test_top.env.sb [sb] WRITE #137: data=0xfc stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2801000: uvm_test_top.env.sb [sb] READ #137: EXPECTED data=0xfc  ACTUAL data=0xfc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2811000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2821000: uvm_test_top.env.sb [sb] WRITE #138: data=0x0b stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2831000: uvm_test_top.env.sb [sb] READ #138: EXPECTED data=0x0b  ACTUAL data=0x0b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2831000: uvm_test_top.env.sb [sb] WRITE #139: data=0x6f stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2841000: uvm_test_top.env.sb [sb] READ #139: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2841000: uvm_test_top.env.sb [sb] WRITE #140: data=0x22 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2851000: uvm_test_top.env.sb [sb] WRITE #141: data=0xe3 stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2861000: uvm_test_top.env.sb [sb] READ #140: EXPECTED data=0x22  ACTUAL data=0x22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2861000: uvm_test_top.env.sb [sb] WRITE #142: data=0x64 stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2871000: uvm_test_top.env.sb [sb] READ #141: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2871000: uvm_test_top.env.sb [sb] WRITE #143: data=0x6c stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2881000: uvm_test_top.env.sb [sb] READ #142: EXPECTED data=0x64  ACTUAL data=0x64  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2881000: uvm_test_top.env.sb [sb] WRITE #144: data=0xa8 stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2891000: uvm_test_top.env.sb [sb] READ #143: EXPECTED data=0x6c  ACTUAL data=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2901000: uvm_test_top.env.sb [sb] READ #144: EXPECTED data=0xa8  ACTUAL data=0xa8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2901000: uvm_test_top.env.sb [sb] WRITE #145: data=0x45 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2911000: uvm_test_top.env.sb [sb] READ #145: EXPECTED data=0x45  ACTUAL data=0x45  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2921000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2931000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2941000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2951000: uvm_test_top.env.sb [sb] WRITE #146: data=0x38 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2961000: uvm_test_top.env.sb [sb] READ #146: EXPECTED data=0x38  ACTUAL data=0x38  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2961000: uvm_test_top.env.sb [sb] WRITE #147: data=0x03 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 2971000: uvm_test_top.env.sb [sb] READ #147: EXPECTED data=0x03  ACTUAL data=0x03  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2981000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 2991000: uvm_test_top.env.sb [sb] WRITE #148: data=0x42 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 2991000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3011000: uvm_test_top.env.sb [sb] READ #148: EXPECTED data=0x42  ACTUAL data=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3011000: uvm_test_top.env.sb [sb] WRITE #149: data=0xde stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3021000: uvm_test_top.env.sb [sb] READ #149: EXPECTED data=0xde  ACTUAL data=0xde  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3031000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3041000: uvm_test_top.env.sb [sb] WRITE #150: data=0x87 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3061000: uvm_test_top.env.sb [sb] READ #150: EXPECTED data=0x87  ACTUAL data=0x87  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3071000: uvm_test_top.env.sb [sb] WRITE #151: data=0xcb stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3071000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3091000: uvm_test_top.env.sb [sb] READ #151: EXPECTED data=0xcb  ACTUAL data=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3131000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3151000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3161000: uvm_test_top.env.sb [sb] WRITE #152: data=0x11 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3181000: uvm_test_top.env.sb [sb] READ #152: EXPECTED data=0x11  ACTUAL data=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3181000: uvm_test_top.env.sb [sb] WRITE #153: data=0xb6 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3191000: uvm_test_top.env.sb [sb] READ #153: EXPECTED data=0xb6  ACTUAL data=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3221000: uvm_test_top.env.sb [sb] WRITE #154: data=0x29 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3231000: uvm_test_top.env.sb [sb] READ #154: EXPECTED data=0x29  ACTUAL data=0x29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3261000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3271000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3281000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3291000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3301000: uvm_test_top.env.sb [sb] WRITE #155: data=0x22 stored, model level 1
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 3301000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3321000: uvm_test_top.env.sb [sb] WRITE #156: data=0x75 stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3331000: uvm_test_top.env.sb [sb] READ #155: EXPECTED data=0x22  ACTUAL data=0x22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3331000: uvm_test_top.env.sb [sb] WRITE #157: data=0x31 stored, model level 2
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3341000: uvm_test_top.env.sb [sb] WRITE #158: data=0xfa stored, model level 3
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3351000: uvm_test_top.env.sb [sb] WRITE #159: data=0x9e stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3361000: uvm_test_top.env.sb [sb] WRITE #160: data=0x4d stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3371000: uvm_test_top.env.sb [sb] WRITE #161: data=0x7a stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3381000: uvm_test_top.env.sb [sb] READ #156: EXPECTED data=0x75  ACTUAL data=0x75  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3381000: uvm_test_top.env.sb [sb] WRITE #162: data=0x54 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3391000: uvm_test_top.env.sb [sb] WRITE #163: data=0x05 stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3401000: uvm_test_top.env.sb [sb] READ #157: EXPECTED data=0x31  ACTUAL data=0x31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3401000: uvm_test_top.env.sb [sb] WRITE #164: data=0x3a stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3411000: uvm_test_top.env.sb [sb] WRITE #165: data=0xca stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3421000: uvm_test_top.env.sb [sb] READ #158: EXPECTED data=0xfa  ACTUAL data=0xfa  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3421000: uvm_test_top.env.sb [sb] WRITE #166: data=0x33 stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3451000: uvm_test_top.env.sb [sb] READ #159: EXPECTED data=0x9e  ACTUAL data=0x9e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3461000: uvm_test_top.env.sb [sb] READ #160: EXPECTED data=0x4d  ACTUAL data=0x4d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3471000: uvm_test_top.env.sb [sb] READ #161: EXPECTED data=0x7a  ACTUAL data=0x7a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3481000: uvm_test_top.env.sb [sb] READ #162: EXPECTED data=0x54  ACTUAL data=0x54  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3481000: uvm_test_top.env.sb [sb] WRITE #167: data=0x22 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3491000: uvm_test_top.env.sb [sb] WRITE #168: data=0x28 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3501000: uvm_test_top.env.sb [sb] READ #163: EXPECTED data=0x05  ACTUAL data=0x05  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3501000: uvm_test_top.env.sb [sb] WRITE #169: data=0x9d stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3511000: uvm_test_top.env.sb [sb] READ #164: EXPECTED data=0x3a  ACTUAL data=0x3a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3521000: uvm_test_top.env.sb [sb] READ #165: EXPECTED data=0xca  ACTUAL data=0xca  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3521000: uvm_test_top.env.sb [sb] WRITE #170: data=0xe5 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3531000: uvm_test_top.env.sb [sb] WRITE #171: data=0x10 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3541000: uvm_test_top.env.sb [sb] READ #166: EXPECTED data=0x33  ACTUAL data=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3541000: uvm_test_top.env.sb [sb] WRITE #172: data=0x4f stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3551000: uvm_test_top.env.sb [sb] READ #167: EXPECTED data=0x22  ACTUAL data=0x22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3551000: uvm_test_top.env.sb [sb] WRITE #173: data=0x78 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3561000: uvm_test_top.env.sb [sb] READ #168: EXPECTED data=0x28  ACTUAL data=0x28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3571000: uvm_test_top.env.sb [sb] READ #169: EXPECTED data=0x9d  ACTUAL data=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3591000: uvm_test_top.env.sb [sb] WRITE #174: data=0x2d stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3601000: uvm_test_top.env.sb [sb] READ #170: EXPECTED data=0xe5  ACTUAL data=0xe5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3601000: uvm_test_top.env.sb [sb] WRITE #175: data=0xc6 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3611000: uvm_test_top.env.sb [sb] READ #171: EXPECTED data=0x10  ACTUAL data=0x10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3631000: uvm_test_top.env.sb [sb] READ #172: EXPECTED data=0x4f  ACTUAL data=0x4f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3631000: uvm_test_top.env.sb [sb] WRITE #176: data=0xbc stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3641000: uvm_test_top.env.sb [sb] READ #173: EXPECTED data=0x78  ACTUAL data=0x78  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3671000: uvm_test_top.env.sb [sb] WRITE #177: data=0x35 stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3681000: uvm_test_top.env.sb [sb] READ #174: EXPECTED data=0x2d  ACTUAL data=0x2d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3681000: uvm_test_top.env.sb [sb] WRITE #178: data=0xf6 stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3691000: uvm_test_top.env.sb [sb] READ #175: EXPECTED data=0xc6  ACTUAL data=0xc6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3691000: uvm_test_top.env.sb [sb] WRITE #179: data=0x61 stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3701000: uvm_test_top.env.sb [sb] READ #176: EXPECTED data=0xbc  ACTUAL data=0xbc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3701000: uvm_test_top.env.sb [sb] WRITE #180: data=0x0d stored, model level 4
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3711000: uvm_test_top.env.sb [sb] WRITE #181: data=0x82 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3721000: uvm_test_top.env.sb [sb] WRITE #182: data=0x13 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3731000: uvm_test_top.env.sb [sb] READ #177: EXPECTED data=0x35  ACTUAL data=0x35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3731000: uvm_test_top.env.sb [sb] WRITE #183: data=0x3c stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3741000: uvm_test_top.env.sb [sb] READ #178: EXPECTED data=0xf6  ACTUAL data=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3741000: uvm_test_top.env.sb [sb] WRITE #184: data=0x68 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3751000: uvm_test_top.env.sb [sb] READ #179: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3751000: uvm_test_top.env.sb [sb] WRITE #185: data=0x19 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3761000: uvm_test_top.env.sb [sb] READ #180: EXPECTED data=0x0d  ACTUAL data=0x0d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3761000: uvm_test_top.env.sb [sb] WRITE #186: data=0x5b stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3771000: uvm_test_top.env.sb [sb] READ #181: EXPECTED data=0x82  ACTUAL data=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3781000: uvm_test_top.env.sb [sb] READ #182: EXPECTED data=0x13  ACTUAL data=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3791000: uvm_test_top.env.sb [sb] WRITE #187: data=0x42 stored, model level 5
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3811000: uvm_test_top.env.sb [sb] WRITE #188: data=0x46 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3821000: uvm_test_top.env.sb [sb] WRITE #189: data=0x02 stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3841000: uvm_test_top.env.sb [sb] READ #183: EXPECTED data=0x3c  ACTUAL data=0x3c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3841000: uvm_test_top.env.sb [sb] WRITE #190: data=0x47 stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3851000: uvm_test_top.env.sb [sb] READ #184: EXPECTED data=0x68  ACTUAL data=0x68  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3861000: uvm_test_top.env.sb [sb] WRITE #191: data=0x4e stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3891000: uvm_test_top.env.sb [sb] READ #185: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3911000: uvm_test_top.env.sb [sb] READ #186: EXPECTED data=0x5b  ACTUAL data=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3911000: uvm_test_top.env.sb [sb] WRITE #192: data=0x3f stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3921000: uvm_test_top.env.sb [sb] READ #187: EXPECTED data=0x42  ACTUAL data=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3921000: uvm_test_top.env.sb [sb] WRITE #193: data=0x61 stored, model level 6
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3931000: uvm_test_top.env.sb [sb] WRITE #194: data=0x0e stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3941000: uvm_test_top.env.sb [sb] READ #188: EXPECTED data=0x46  ACTUAL data=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3941000: uvm_test_top.env.sb [sb] WRITE #195: data=0x61 stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3951000: uvm_test_top.env.sb [sb] READ #189: EXPECTED data=0x02  ACTUAL data=0x02  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3951000: uvm_test_top.env.sb [sb] WRITE #196: data=0xf8 stored, model level 7
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3961000: uvm_test_top.env.sb [sb] WRITE #197: data=0x98 stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3971000: uvm_test_top.env.sb [sb] READ #190: EXPECTED data=0x47  ACTUAL data=0x47  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 3981000: uvm_test_top.env.sb [sb] WRITE #198: data=0x0d stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 3991000: uvm_test_top.env.sb [sb] READ #191: EXPECTED data=0x4e  ACTUAL data=0x4e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4001000: uvm_test_top.env.sb [sb] WRITE #199: data=0xc6 stored, model level 8
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4011000: uvm_test_top.env.sb [sb] WRITE #200: data=0x65 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4021000: uvm_test_top.env.sb [sb] READ #192: EXPECTED data=0x3f  ACTUAL data=0x3f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4021000: uvm_test_top.env.sb [sb] WRITE #201: data=0xf1 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4031000: uvm_test_top.env.sb [sb] READ #193: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4031000: uvm_test_top.env.sb [sb] WRITE #202: data=0x3c stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4041000: uvm_test_top.env.sb [sb] READ #194: EXPECTED data=0x0e  ACTUAL data=0x0e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4051000: uvm_test_top.env.sb [sb] WRITE #203: data=0xb2 stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4061000: uvm_test_top.env.sb [sb] READ #195: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4061000: uvm_test_top.env.sb [sb] WRITE #204: data=0x8a stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4071000: uvm_test_top.env.sb [sb] READ #196: EXPECTED data=0xf8  ACTUAL data=0xf8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4071000: uvm_test_top.env.sb [sb] WRITE #205: data=0x0c stored, model level 9
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(64) @ 4091000: uvm_test_top.env.sb [sb] WRITE #206: data=0x4b stored, model level 10
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4101000: uvm_test_top.env.sb [sb] READ #197: EXPECTED data=0x98  ACTUAL data=0x98  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4111000: uvm_test_top.env.sb [sb] READ #198: EXPECTED data=0x0d  ACTUAL data=0x0d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4121000: uvm_test_top.env.sb [sb] READ #199: EXPECTED data=0xc6  ACTUAL data=0xc6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4131000: uvm_test_top.env.sb [sb] READ #200: EXPECTED data=0x65  ACTUAL data=0x65  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4141000: uvm_test_top.env.sb [sb] READ #201: EXPECTED data=0xf1  ACTUAL data=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4151000: uvm_test_top.env.sb [sb] READ #202: EXPECTED data=0x3c  ACTUAL data=0x3c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4161000: uvm_test_top.env.sb [sb] READ #203: EXPECTED data=0xb2  ACTUAL data=0xb2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4171000: uvm_test_top.env.sb [sb] READ #204: EXPECTED data=0x8a  ACTUAL data=0x8a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4181000: uvm_test_top.env.sb [sb] READ #205: EXPECTED data=0x0c  ACTUAL data=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(55) @ 4191000: uvm_test_top.env.sb [sb] READ #206: EXPECTED data=0x4b  ACTUAL data=0x4b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4201000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4211000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4221000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4231000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4241000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4251000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4261000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(72) @ 4271000: uvm_test_top.env.sb [sb] READ IGNORED (FIFO empty): underflow pulse expected next clock
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 4381000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/cov/sf_cov.sv(54) @ 4381000: uvm_test_top.env.cov [cov] cg_fifo=100.0%
+# UVM_INFO D:/CE435/ip-verification/sync_fifo/tb/chk/sf_sb.sv(85) @ 4381000: uvm_test_top.env.sb [sb] summary: writes=206 reads=206 read_matched=206 read_mismatched=0 dropped_writes=36 ignored_reads=42 flag_errors=0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  496
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [cov]     1
+# [sb]   491
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 4381 ns  Iteration: 55  Instance: /top
