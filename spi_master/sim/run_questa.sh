@@ -27,3 +27,4 @@ vopt +acc top -o vopt_top > /dev/null 2>&1
 vsim -c -sv_seed "${SEED:-random}" vopt_top -do sim.do "+UVM_TESTNAME=$TEST" "$@" 2>&1 | tee run.log
 echo "---- summary ($TEST)"
 grep -E "summary|UVM_(WARNING|ERROR|FATAL) :|\*\* Error" run.log | sed 's|.*\] ||'
+echo "simulator errors (assertion failures): $(grep -c "^# \*\* Error" run.log)"

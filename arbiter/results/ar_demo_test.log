@@ -1,0 +1,900 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ar_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ar_cfg_pkg(fast)
+# Loading work.ar_tlm_pkg(fast)
+# Loading work.ar_seq_pkg(fast)
+# Loading work.ar_chk_pkg(fast)
+# Loading work.ar_agent_pkg(fast)
+# Loading work.ar_env_pkg(fast)
+# Loading work.ar_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.arb_if(fast)
+# Loading work.arbiter(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1377267662
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ar_demo_test...
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 141000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 151000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 161000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 171000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 181000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 191000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 201000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 211000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 221000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 231000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 241000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 251000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 261000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 271000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 281000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 291000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 301000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 311000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 321000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 331000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 341000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 341000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 361000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 371000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 371000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 391000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 401000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 401000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 421000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 431000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 431000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 451000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 461000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 461000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 481000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 491000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 501000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 511000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 521000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 531000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 541000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 551000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 561000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 561000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 581000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 591000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 601000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 611000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 621000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 631000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 641000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 651000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 661000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 661000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 681000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 691000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 701000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 711000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 721000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 731000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 741000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 751000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 761000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 761000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 781000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 791000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 801000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 811000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 821000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 831000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 841000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 851000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 861000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 861000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 881000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 891000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 901000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 911000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 921000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 931000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 941000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 951000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 961000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 961000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 981000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 991000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1001000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1011000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1021000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1031000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1041000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1051000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1061000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1061000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1081000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1091000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1101000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1111000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1121000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1131000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1141000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1151000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1161000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1161000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1181000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1191000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1201000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1211000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1221000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1231000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1241000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1251000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1261000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1261000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1281000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1291000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1301000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1311000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1321000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1331000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1341000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1351000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1361000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1361000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1381000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1391000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1401000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1411000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1421000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1431000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1441000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1451000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1461000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1461000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1481000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1491000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1501000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1511000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1521000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1531000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1541000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1551000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1561000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1561000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1581000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1591000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1601000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1611000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1621000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1631000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1641000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1651000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1661000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1661000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1681000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1691000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1701000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1711000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1721000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1731000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1741000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1751000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1761000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1761000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1781000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1791000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1801000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1811000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1821000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1831000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1841000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1851000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1861000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1861000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1881000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1891000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1901000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1911000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1921000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1931000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1941000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1951000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1961000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1961000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1981000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 1991000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 1991000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2001000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2011000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2011000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2021000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2031000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2031000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2041000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2051000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2051000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2061000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2071000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2071000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2081000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2091000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2091000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2101000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2111000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2111000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2121000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2131000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2131000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2141000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2151000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2151000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2161000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2161000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2171000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2171000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2181000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2181000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2191000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2191000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2201000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2201000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2211000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2211000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2221000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2221000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2231000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2231000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2241000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2251000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2261000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2261000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2271000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2271000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2281000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2281000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2291000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2291000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2301000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2301000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2311000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2311000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2321000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2321000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2331000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2331000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2341000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2341000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2351000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2351000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2361000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2361000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2371000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2371000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2381000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2381000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2391000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2391000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2401000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2401000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2411000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2411000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2421000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2431000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2431000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2441000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2441000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2451000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2451000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2461000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2461000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2471000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2481000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2481000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2491000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2491000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2501000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2501000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2511000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2511000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2521000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2521000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2531000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2531000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2541000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2551000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2551000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2561000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2561000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2571000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2571000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2581000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2581000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2591000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2591000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2601000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2601000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2611000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2611000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2621000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2621000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2631000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2641000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2651000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2661000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2661000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2671000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2671000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2681000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2681000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2691000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2691000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2701000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2701000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2711000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2711000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2721000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2721000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2731000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2731000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2741000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2741000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2751000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2761000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2761000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2771000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2781000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2781000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2791000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2791000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2801000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2801000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2811000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2811000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2821000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2831000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2831000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2861000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2871000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2871000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2891000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2901000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2901000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2911000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2911000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2921000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2931000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2931000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2941000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2941000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2951000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2951000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2961000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2961000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2971000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2971000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2981000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 2991000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 2991000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3001000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3011000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3021000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3021000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3031000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3041000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3041000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3051000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3061000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3061000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3081000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3091000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3091000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3101000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3101000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3111000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3111000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3121000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3131000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3131000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3151000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3161000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3161000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3171000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3171000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3181000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3191000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3191000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3201000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3211000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3211000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3221000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3221000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3231000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3231000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3241000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3241000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3261000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3271000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3271000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3281000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3291000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3291000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3301000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3301000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3311000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3311000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3321000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3321000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3331000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3331000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3351000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3361000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3361000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3371000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3371000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3381000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3391000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3391000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3401000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3401000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3411000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3421000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3421000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3431000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3431000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3441000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3441000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3451000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3451000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3461000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3461000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3471000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3481000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3481000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3491000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3491000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3501000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3511000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3511000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3521000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3521000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3531000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3531000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3541000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3541000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3551000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3561000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3561000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3571000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3571000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3581000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3581000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3591000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3601000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3601000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3611000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3621000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3621000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3631000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3641000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3641000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3651000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3651000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3671000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3681000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3681000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3701000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3711000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3711000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3731000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3741000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3741000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3751000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3761000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3761000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3771000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3771000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3781000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3781000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3791000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3801000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3801000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3811000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3811000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3821000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3821000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3831000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3831000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3841000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3841000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3851000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3861000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3861000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3871000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3881000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3881000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3891000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3891000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3901000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3901000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3911000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3911000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3921000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3921000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3931000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3931000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3941000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3941000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3951000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3951000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3961000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3971000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3971000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3981000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 3981000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 3991000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4001000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4001000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4011000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4011000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4021000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4021000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4031000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4031000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4041000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4041000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4051000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4051000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4061000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4061000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4071000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4071000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4081000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4081000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4091000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4091000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4101000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4101000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4111000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4111000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4121000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4131000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4131000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4141000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4141000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4151000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4151000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4161000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4171000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4171000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4181000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4181000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4191000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4201000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4201000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4211000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4211000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4221000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4221000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4231000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4231000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4241000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4241000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4251000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4261000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4271000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4271000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4281000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4281000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4291000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4291000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4301000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4301000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4311000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4311000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4321000: uvm_test_top.env.sb [sb] REQUEST req=1001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4321000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4331000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4331000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4341000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4341000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4351000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4351000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4361000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4371000: uvm_test_top.env.sb [sb] REQUEST req=0011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4371000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4381000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4381000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4391000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4401000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4401000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4411000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4411000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4421000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4431000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4431000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4441000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4441000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4451000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4451000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4461000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4471000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4471000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4481000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4481000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4491000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4491000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4501000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4511000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4511000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4521000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4531000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4531000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4541000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4551000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4551000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4561000: uvm_test_top.env.sb [sb] REQUEST req=0001
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4561000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4571000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4571000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4581000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4581000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4591000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4591000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4601000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4611000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4611000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4621000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4631000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4631000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4641000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4641000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4651000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4651000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4661000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4661000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4671000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4681000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4691000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4691000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4701000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4711000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4711000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4721000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4721000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4731000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4731000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4741000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4741000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4751000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4751000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4761000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4761000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4771000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4781000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4791000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4791000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4801000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4801000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4811000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4811000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4821000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4821000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4831000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4831000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4841000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4841000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4851000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4851000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4861000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4861000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4871000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4871000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4881000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4881000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4891000: uvm_test_top.env.sb [sb] REQUEST req=0101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4891000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4901000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4901000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4911000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4921000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4931000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4931000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4941000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4941000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4951000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4961000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4961000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4971000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4971000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4981000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4981000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 4991000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 4991000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5001000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5001000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5011000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5011000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5021000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5021000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5031000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5041000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5051000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5051000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5061000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5061000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5071000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5071000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5081000: uvm_test_top.env.sb [sb] REQUEST req=0100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5081000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5091000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5091000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5101000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5101000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5111000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5121000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5121000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5131000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5131000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5141000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5141000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5151000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5151000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5161000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5161000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5171000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5171000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5181000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5181000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5191000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5191000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5201000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5201000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5211000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5211000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5221000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5221000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5231000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5231000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5241000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5251000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5261000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5271000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5281000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5291000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5301000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5311000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5311000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5321000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5321000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5331000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5331000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5341000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5351000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5361000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5371000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5371000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5381000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5381000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5391000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5401000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5401000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5411000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5411000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5421000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5421000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5431000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5431000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5441000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5451000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5451000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5461000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5461000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5471000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5471000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5481000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5481000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5491000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5491000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5501000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5511000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5511000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5521000: uvm_test_top.env.sb [sb] REQUEST req=1100
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5521000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5531000: uvm_test_top.env.sb [sb] REQUEST req=0110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5531000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5541000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5541000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5551000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5551000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5561000: uvm_test_top.env.sb [sb] REQUEST req=0010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5561000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5571000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5571000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5581000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5581000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5591000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5601000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5611000: uvm_test_top.env.sb [sb] REQUEST req=0111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5611000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5621000: uvm_test_top.env.sb [sb] REQUEST req=1101
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5621000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5631000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5631000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5641000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5641000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0001  ACTUAL grant=0001  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5651000: uvm_test_top.env.sb [sb] REQUEST req=1011
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5651000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5661000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5661000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5671000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5671000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5681000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5681000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5691000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5691000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5701000: uvm_test_top.env.sb [sb] REQUEST req=1111
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5701000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5711000: uvm_test_top.env.sb [sb] REQUEST req=1110
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5711000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0100  ACTUAL grant=0100  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5721000: uvm_test_top.env.sb [sb] REQUEST req=1010
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5721000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5731000: uvm_test_top.env.sb [sb] REQUEST req=1000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5731000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=0010  ACTUAL grant=0010  MATCHED
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(43) @ 5741000: uvm_test_top.env.sb [sb] REQUEST req=0000
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(49) @ 5741000: uvm_test_top.env.sb [sb] GRANT: EXPECTED grant=1000  ACTUAL grant=1000  MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 5881000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/arbiter/tb/chk/ar_sb.sv(90) @ 5881000: uvm_test_top.env.sb [sb] summary: grants=467 matched=467 mismatched=0 starvation_errors=0 cg_arb=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  830
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   826
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 5881 ns  Iteration: 55  Instance: /top

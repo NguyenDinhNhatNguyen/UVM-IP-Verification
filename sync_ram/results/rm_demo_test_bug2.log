@@ -1,0 +1,666 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=rm_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.rm_cfg_pkg(fast)
+# Loading work.rm_tlm_pkg(fast)
+# Loading work.rm_seq_pkg(fast)
+# Loading work.rm_chk_pkg(fast)
+# Loading work.rm_agent_pkg(fast)
+# Loading work.rm_env_pkg(fast)
+# Loading work.rm_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.ram_if(fast)
+# Loading work.sync_ram(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1601687538
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test rm_demo_test...
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 81000: uvm_test_top.env.sb [sb] WRITE #1 addr=0 data=0x00                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 91000: uvm_test_top.env.sb [sb] WRITE #2 addr=1 data=0x0a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 101000: uvm_test_top.env.sb [sb] WRITE #3 addr=2 data=0x11                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 111000: uvm_test_top.env.sb [sb] WRITE #4 addr=3 data=0x18                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 121000: uvm_test_top.env.sb [sb] WRITE #5 addr=4 data=0x1f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 131000: uvm_test_top.env.sb [sb] WRITE #6 addr=5 data=0x26                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 141000: uvm_test_top.env.sb [sb] WRITE #7 addr=6 data=0x2d                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 151000: uvm_test_top.env.sb [sb] WRITE #8 addr=7 data=0x34                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 161000: uvm_test_top.env.sb [sb] WRITE #9 addr=8 data=0x3b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 171000: uvm_test_top.env.sb [sb] WRITE #10 addr=9 data=0x42                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 181000: uvm_test_top.env.sb [sb] WRITE #11 addr=10 data=0x49                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 191000: uvm_test_top.env.sb [sb] WRITE #12 addr=11 data=0x50                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 201000: uvm_test_top.env.sb [sb] WRITE #13 addr=12 data=0x57                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 211000: uvm_test_top.env.sb [sb] WRITE #14 addr=13 data=0x5e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 221000: uvm_test_top.env.sb [sb] WRITE #15 addr=14 data=0x65                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 231000: uvm_test_top.env.sb [sb] WRITE #16 addr=15 data=0x6c                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 241000: uvm_test_top.env.sb [sb] WRITE #17 addr=16 data=0x73                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 251000: uvm_test_top.env.sb [sb] WRITE #18 addr=17 data=0x7a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 261000: uvm_test_top.env.sb [sb] WRITE #19 addr=18 data=0x81                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 271000: uvm_test_top.env.sb [sb] WRITE #20 addr=19 data=0x88                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 281000: uvm_test_top.env.sb [sb] WRITE #21 addr=20 data=0x8f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 291000: uvm_test_top.env.sb [sb] WRITE #22 addr=21 data=0x96                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 301000: uvm_test_top.env.sb [sb] WRITE #23 addr=22 data=0x9d                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 311000: uvm_test_top.env.sb [sb] WRITE #24 addr=23 data=0xa4                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 321000: uvm_test_top.env.sb [sb] WRITE #25 addr=24 data=0xab                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 331000: uvm_test_top.env.sb [sb] WRITE #26 addr=25 data=0xb2                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 341000: uvm_test_top.env.sb [sb] WRITE #27 addr=26 data=0xb9                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 351000: uvm_test_top.env.sb [sb] WRITE #28 addr=27 data=0xc0                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 361000: uvm_test_top.env.sb [sb] WRITE #29 addr=28 data=0xc7                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 371000: uvm_test_top.env.sb [sb] WRITE #30 addr=29 data=0xce                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 381000: uvm_test_top.env.sb [sb] WRITE #31 addr=30 data=0xd5                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 391000: uvm_test_top.env.sb [sb] WRITE #32 addr=31 data=0xff                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 431000: uvm_test_top.env.sb [sb] READ #1 addr=0: EXPECTED data=0x00  ACTUAL data=0x00  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 441000: uvm_test_top.env.sb [sb] READ #2 addr=1: EXPECTED data=0x0a  ACTUAL data=0x0a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 451000: uvm_test_top.env.sb [sb] READ #3 addr=2: EXPECTED data=0x11  ACTUAL data=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 461000: uvm_test_top.env.sb [sb] READ #4 addr=3: EXPECTED data=0x18  ACTUAL data=0x18  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 471000: uvm_test_top.env.sb [sb] READ #5 addr=4: EXPECTED data=0x1f  ACTUAL data=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 481000: uvm_test_top.env.sb [sb] READ #6 addr=5: EXPECTED data=0x26  ACTUAL data=0x26  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 491000: uvm_test_top.env.sb [sb] READ #7 addr=6: EXPECTED data=0x2d  ACTUAL data=0x2d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 501000: uvm_test_top.env.sb [sb] READ #8 addr=7: EXPECTED data=0x34  ACTUAL data=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 511000: uvm_test_top.env.sb [sb] READ #9 addr=8: EXPECTED data=0x3b  ACTUAL data=0x3b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 521000: uvm_test_top.env.sb [sb] READ #10 addr=9: EXPECTED data=0x42  ACTUAL data=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 531000: uvm_test_top.env.sb [sb] READ #11 addr=10: EXPECTED data=0x49  ACTUAL data=0x49  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 541000: uvm_test_top.env.sb [sb] READ #12 addr=11: EXPECTED data=0x50  ACTUAL data=0x50  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 551000: uvm_test_top.env.sb [sb] READ #13 addr=12: EXPECTED data=0x57  ACTUAL data=0x57  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 561000: uvm_test_top.env.sb [sb] READ #14 addr=13: EXPECTED data=0x5e  ACTUAL data=0x5e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 571000: uvm_test_top.env.sb [sb] READ #15 addr=14: EXPECTED data=0x65  ACTUAL data=0x65  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 581000: uvm_test_top.env.sb [sb] READ #16 addr=15: EXPECTED data=0x6c  ACTUAL data=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 591000: uvm_test_top.env.sb [sb] READ #17 addr=16: EXPECTED data=0x73  ACTUAL data=0x73  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 601000: uvm_test_top.env.sb [sb] READ #18 addr=17: EXPECTED data=0x7a  ACTUAL data=0x7a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 611000: uvm_test_top.env.sb [sb] READ #19 addr=18: EXPECTED data=0x81  ACTUAL data=0x81  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 621000: uvm_test_top.env.sb [sb] READ #20 addr=19: EXPECTED data=0x88  ACTUAL data=0x88  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 631000: uvm_test_top.env.sb [sb] READ #21 addr=20: EXPECTED data=0x8f  ACTUAL data=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 641000: uvm_test_top.env.sb [sb] READ #22 addr=21: EXPECTED data=0x96  ACTUAL data=0x96  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 651000: uvm_test_top.env.sb [sb] READ #23 addr=22: EXPECTED data=0x9d  ACTUAL data=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 661000: uvm_test_top.env.sb [sb] READ #24 addr=23: EXPECTED data=0xa4  ACTUAL data=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 671000: uvm_test_top.env.sb [sb] READ #25 addr=24: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 681000: uvm_test_top.env.sb [sb] READ #26 addr=25: EXPECTED data=0xb2  ACTUAL data=0xb2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 691000: uvm_test_top.env.sb [sb] READ #27 addr=26: EXPECTED data=0xb9  ACTUAL data=0xb9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 701000: uvm_test_top.env.sb [sb] READ #28 addr=27: EXPECTED data=0xc0  ACTUAL data=0xc0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 711000: uvm_test_top.env.sb [sb] READ #29 addr=28: EXPECTED data=0xc7  ACTUAL data=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 721000: uvm_test_top.env.sb [sb] READ #30 addr=29: EXPECTED data=0xce  ACTUAL data=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 731000: uvm_test_top.env.sb [sb] READ #31 addr=30: EXPECTED data=0xd5  ACTUAL data=0xd5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 741000: uvm_test_top.env.sb [sb] READ #32 addr=31: EXPECTED data=0xff  ACTUAL data=0xff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 771000: uvm_test_top.env.sb [sb] WRITE #33 addr=0 data=0xa5 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 781000: uvm_test_top.env.sb [sb] READ #33 addr=0: EXPECTED data=0x00  ACTUAL data=0xa5  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 791000: uvm_test_top.env.sb [sb] READ #34 addr=0: EXPECTED data=0xa5  ACTUAL data=0xa5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 791000: uvm_test_top.env.sb [sb] WRITE #34 addr=1 data=0xa4 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 801000: uvm_test_top.env.sb [sb] READ #35 addr=1: EXPECTED data=0x0a  ACTUAL data=0xa4  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 811000: uvm_test_top.env.sb [sb] READ #36 addr=1: EXPECTED data=0xa4  ACTUAL data=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 811000: uvm_test_top.env.sb [sb] WRITE #35 addr=2 data=0xa7 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 821000: uvm_test_top.env.sb [sb] READ #37 addr=2: EXPECTED data=0x11  ACTUAL data=0xa7  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 831000: uvm_test_top.env.sb [sb] READ #38 addr=2: EXPECTED data=0xa7  ACTUAL data=0xa7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 831000: uvm_test_top.env.sb [sb] WRITE #36 addr=3 data=0xa6 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 841000: uvm_test_top.env.sb [sb] READ #39 addr=3: EXPECTED data=0x18  ACTUAL data=0xa6  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 851000: uvm_test_top.env.sb [sb] READ #40 addr=3: EXPECTED data=0xa6  ACTUAL data=0xa6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 851000: uvm_test_top.env.sb [sb] WRITE #37 addr=4 data=0xa1 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 861000: uvm_test_top.env.sb [sb] READ #41 addr=4: EXPECTED data=0x1f  ACTUAL data=0xa1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 871000: uvm_test_top.env.sb [sb] READ #42 addr=4: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 871000: uvm_test_top.env.sb [sb] WRITE #38 addr=5 data=0xa0 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 881000: uvm_test_top.env.sb [sb] READ #43 addr=5: EXPECTED data=0x26  ACTUAL data=0xa0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 891000: uvm_test_top.env.sb [sb] READ #44 addr=5: EXPECTED data=0xa0  ACTUAL data=0xa0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 891000: uvm_test_top.env.sb [sb] WRITE #39 addr=6 data=0xa3 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 901000: uvm_test_top.env.sb [sb] READ #45 addr=6: EXPECTED data=0x2d  ACTUAL data=0xa3  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 911000: uvm_test_top.env.sb [sb] READ #46 addr=6: EXPECTED data=0xa3  ACTUAL data=0xa3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 911000: uvm_test_top.env.sb [sb] WRITE #40 addr=7 data=0xa2 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 921000: uvm_test_top.env.sb [sb] READ #47 addr=7: EXPECTED data=0x34  ACTUAL data=0xa2  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 931000: uvm_test_top.env.sb [sb] READ #48 addr=7: EXPECTED data=0xa2  ACTUAL data=0xa2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 931000: uvm_test_top.env.sb [sb] WRITE #41 addr=8 data=0xad (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 941000: uvm_test_top.env.sb [sb] READ #49 addr=8: EXPECTED data=0x3b  ACTUAL data=0xad  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 951000: uvm_test_top.env.sb [sb] READ #50 addr=8: EXPECTED data=0xad  ACTUAL data=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 951000: uvm_test_top.env.sb [sb] WRITE #42 addr=9 data=0xac (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 961000: uvm_test_top.env.sb [sb] READ #51 addr=9: EXPECTED data=0x42  ACTUAL data=0xac  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 971000: uvm_test_top.env.sb [sb] READ #52 addr=9: EXPECTED data=0xac  ACTUAL data=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 971000: uvm_test_top.env.sb [sb] WRITE #43 addr=10 data=0xaf (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 981000: uvm_test_top.env.sb [sb] READ #53 addr=10: EXPECTED data=0x49  ACTUAL data=0xaf  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 991000: uvm_test_top.env.sb [sb] READ #54 addr=10: EXPECTED data=0xaf  ACTUAL data=0xaf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 991000: uvm_test_top.env.sb [sb] WRITE #44 addr=11 data=0xae (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1001000: uvm_test_top.env.sb [sb] READ #55 addr=11: EXPECTED data=0x50  ACTUAL data=0xae  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1011000: uvm_test_top.env.sb [sb] READ #56 addr=11: EXPECTED data=0xae  ACTUAL data=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1011000: uvm_test_top.env.sb [sb] WRITE #45 addr=12 data=0xa9 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1021000: uvm_test_top.env.sb [sb] READ #57 addr=12: EXPECTED data=0x57  ACTUAL data=0xa9  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1031000: uvm_test_top.env.sb [sb] READ #58 addr=12: EXPECTED data=0xa9  ACTUAL data=0xa9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1031000: uvm_test_top.env.sb [sb] WRITE #46 addr=13 data=0xa8 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1041000: uvm_test_top.env.sb [sb] READ #59 addr=13: EXPECTED data=0x5e  ACTUAL data=0xa8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1051000: uvm_test_top.env.sb [sb] READ #60 addr=13: EXPECTED data=0xa8  ACTUAL data=0xa8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1051000: uvm_test_top.env.sb [sb] WRITE #47 addr=14 data=0xab (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1061000: uvm_test_top.env.sb [sb] READ #61 addr=14: EXPECTED data=0x65  ACTUAL data=0xab  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1071000: uvm_test_top.env.sb [sb] READ #62 addr=14: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1071000: uvm_test_top.env.sb [sb] WRITE #48 addr=15 data=0xaa (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1081000: uvm_test_top.env.sb [sb] READ #63 addr=15: EXPECTED data=0x6c  ACTUAL data=0xaa  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1091000: uvm_test_top.env.sb [sb] READ #64 addr=15: EXPECTED data=0xaa  ACTUAL data=0xaa  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1091000: uvm_test_top.env.sb [sb] WRITE #49 addr=16 data=0xb5 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1101000: uvm_test_top.env.sb [sb] READ #65 addr=16: EXPECTED data=0x73  ACTUAL data=0xb5  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1111000: uvm_test_top.env.sb [sb] READ #66 addr=16: EXPECTED data=0xb5  ACTUAL data=0xb5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1111000: uvm_test_top.env.sb [sb] WRITE #50 addr=17 data=0xb4 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1121000: uvm_test_top.env.sb [sb] READ #67 addr=17: EXPECTED data=0x7a  ACTUAL data=0xb4  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1131000: uvm_test_top.env.sb [sb] READ #68 addr=17: EXPECTED data=0xb4  ACTUAL data=0xb4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1131000: uvm_test_top.env.sb [sb] WRITE #51 addr=18 data=0xb7 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1141000: uvm_test_top.env.sb [sb] READ #69 addr=18: EXPECTED data=0x81  ACTUAL data=0xb7  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1151000: uvm_test_top.env.sb [sb] READ #70 addr=18: EXPECTED data=0xb7  ACTUAL data=0xb7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1151000: uvm_test_top.env.sb [sb] WRITE #52 addr=19 data=0xb6 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1161000: uvm_test_top.env.sb [sb] READ #71 addr=19: EXPECTED data=0x88  ACTUAL data=0xb6  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1171000: uvm_test_top.env.sb [sb] READ #72 addr=19: EXPECTED data=0xb6  ACTUAL data=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1171000: uvm_test_top.env.sb [sb] WRITE #53 addr=20 data=0xb1 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1181000: uvm_test_top.env.sb [sb] READ #73 addr=20: EXPECTED data=0x8f  ACTUAL data=0xb1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1191000: uvm_test_top.env.sb [sb] READ #74 addr=20: EXPECTED data=0xb1  ACTUAL data=0xb1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1191000: uvm_test_top.env.sb [sb] WRITE #54 addr=21 data=0xb0 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1201000: uvm_test_top.env.sb [sb] READ #75 addr=21: EXPECTED data=0x96  ACTUAL data=0xb0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1211000: uvm_test_top.env.sb [sb] READ #76 addr=21: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1211000: uvm_test_top.env.sb [sb] WRITE #55 addr=22 data=0xb3 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1221000: uvm_test_top.env.sb [sb] READ #77 addr=22: EXPECTED data=0x9d  ACTUAL data=0xb3  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1231000: uvm_test_top.env.sb [sb] READ #78 addr=22: EXPECTED data=0xb3  ACTUAL data=0xb3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1231000: uvm_test_top.env.sb [sb] WRITE #56 addr=23 data=0xb2 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1241000: uvm_test_top.env.sb [sb] READ #79 addr=23: EXPECTED data=0xa4  ACTUAL data=0xb2  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1251000: uvm_test_top.env.sb [sb] READ #80 addr=23: EXPECTED data=0xb2  ACTUAL data=0xb2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1251000: uvm_test_top.env.sb [sb] WRITE #57 addr=24 data=0xbd (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1261000: uvm_test_top.env.sb [sb] READ #81 addr=24: EXPECTED data=0xab  ACTUAL data=0xbd  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1271000: uvm_test_top.env.sb [sb] READ #82 addr=24: EXPECTED data=0xbd  ACTUAL data=0xbd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1271000: uvm_test_top.env.sb [sb] WRITE #58 addr=25 data=0xbc (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1281000: uvm_test_top.env.sb [sb] READ #83 addr=25: EXPECTED data=0xb2  ACTUAL data=0xbc  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1291000: uvm_test_top.env.sb [sb] READ #84 addr=25: EXPECTED data=0xbc  ACTUAL data=0xbc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1291000: uvm_test_top.env.sb [sb] WRITE #59 addr=26 data=0xbf (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1301000: uvm_test_top.env.sb [sb] READ #85 addr=26: EXPECTED data=0xb9  ACTUAL data=0xbf  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1311000: uvm_test_top.env.sb [sb] READ #86 addr=26: EXPECTED data=0xbf  ACTUAL data=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1311000: uvm_test_top.env.sb [sb] WRITE #60 addr=27 data=0xbe (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1321000: uvm_test_top.env.sb [sb] READ #87 addr=27: EXPECTED data=0xc0  ACTUAL data=0xbe  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1331000: uvm_test_top.env.sb [sb] READ #88 addr=27: EXPECTED data=0xbe  ACTUAL data=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1331000: uvm_test_top.env.sb [sb] WRITE #61 addr=28 data=0xb9 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1341000: uvm_test_top.env.sb [sb] READ #89 addr=28: EXPECTED data=0xc7  ACTUAL data=0xb9  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1351000: uvm_test_top.env.sb [sb] READ #90 addr=28: EXPECTED data=0xb9  ACTUAL data=0xb9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1351000: uvm_test_top.env.sb [sb] WRITE #62 addr=29 data=0xb8 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1361000: uvm_test_top.env.sb [sb] READ #91 addr=29: EXPECTED data=0xce  ACTUAL data=0xb8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1371000: uvm_test_top.env.sb [sb] READ #92 addr=29: EXPECTED data=0xb8  ACTUAL data=0xb8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1371000: uvm_test_top.env.sb [sb] WRITE #63 addr=30 data=0xbb (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1381000: uvm_test_top.env.sb [sb] READ #93 addr=30: EXPECTED data=0xd5  ACTUAL data=0xbb  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1391000: uvm_test_top.env.sb [sb] READ #94 addr=30: EXPECTED data=0xbb  ACTUAL data=0xbb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1391000: uvm_test_top.env.sb [sb] WRITE #64 addr=31 data=0xba (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 1401000: uvm_test_top.env.sb [sb] READ #95 addr=31: EXPECTED data=0xff  ACTUAL data=0xba  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1411000: uvm_test_top.env.sb [sb] READ #96 addr=31: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1441000: uvm_test_top.env.sb [sb] WRITE #65 addr=0 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1461000: uvm_test_top.env.sb [sb] READ #97 addr=31: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1471000: uvm_test_top.env.sb [sb] READ #98 addr=0: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1481000: uvm_test_top.env.sb [sb] READ #99 addr=1: EXPECTED data=0xa4  ACTUAL data=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1481000: uvm_test_top.env.sb [sb] WRITE #66 addr=5 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1501000: uvm_test_top.env.sb [sb] READ #100 addr=4: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1511000: uvm_test_top.env.sb [sb] READ #101 addr=5: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1521000: uvm_test_top.env.sb [sb] READ #102 addr=6: EXPECTED data=0xa3  ACTUAL data=0xa3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1521000: uvm_test_top.env.sb [sb] WRITE #67 addr=10 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1541000: uvm_test_top.env.sb [sb] READ #103 addr=9: EXPECTED data=0xac  ACTUAL data=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1551000: uvm_test_top.env.sb [sb] READ #104 addr=10: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1561000: uvm_test_top.env.sb [sb] READ #105 addr=11: EXPECTED data=0xae  ACTUAL data=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1561000: uvm_test_top.env.sb [sb] WRITE #68 addr=15 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1581000: uvm_test_top.env.sb [sb] READ #106 addr=14: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1591000: uvm_test_top.env.sb [sb] READ #107 addr=15: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1601000: uvm_test_top.env.sb [sb] READ #108 addr=16: EXPECTED data=0xb5  ACTUAL data=0xb5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1601000: uvm_test_top.env.sb [sb] WRITE #69 addr=20 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1621000: uvm_test_top.env.sb [sb] READ #109 addr=19: EXPECTED data=0xb6  ACTUAL data=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1631000: uvm_test_top.env.sb [sb] READ #110 addr=20: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1641000: uvm_test_top.env.sb [sb] READ #111 addr=21: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1641000: uvm_test_top.env.sb [sb] WRITE #70 addr=25 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1661000: uvm_test_top.env.sb [sb] READ #112 addr=24: EXPECTED data=0xbd  ACTUAL data=0xbd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1671000: uvm_test_top.env.sb [sb] READ #113 addr=25: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1681000: uvm_test_top.env.sb [sb] READ #114 addr=26: EXPECTED data=0xbf  ACTUAL data=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1681000: uvm_test_top.env.sb [sb] WRITE #71 addr=30 data=0xc3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1701000: uvm_test_top.env.sb [sb] READ #115 addr=29: EXPECTED data=0xb8  ACTUAL data=0xb8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1711000: uvm_test_top.env.sb [sb] READ #116 addr=30: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1721000: uvm_test_top.env.sb [sb] READ #117 addr=31: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1761000: uvm_test_top.env.sb [sb] READ #118 addr=0: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1771000: uvm_test_top.env.sb [sb] READ #119 addr=4: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1791000: uvm_test_top.env.sb [sb] READ #120 addr=8: EXPECTED data=0xad  ACTUAL data=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1821000: uvm_test_top.env.sb [sb] READ #121 addr=12: EXPECTED data=0xa9  ACTUAL data=0xa9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1831000: uvm_test_top.env.sb [sb] READ #122 addr=16: EXPECTED data=0xb5  ACTUAL data=0xb5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1851000: uvm_test_top.env.sb [sb] READ #123 addr=20: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1881000: uvm_test_top.env.sb [sb] READ #124 addr=24: EXPECTED data=0xbd  ACTUAL data=0xbd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1891000: uvm_test_top.env.sb [sb] READ #125 addr=28: EXPECTED data=0xb9  ACTUAL data=0xb9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1911000: uvm_test_top.env.sb [sb] WRITE #72 addr=0 data=0x19                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1921000: uvm_test_top.env.sb [sb] READ #126 addr=8: EXPECTED data=0xad  ACTUAL data=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1941000: uvm_test_top.env.sb [sb] READ #127 addr=11: EXPECTED data=0xae  ACTUAL data=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1951000: uvm_test_top.env.sb [sb] READ #128 addr=21: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1961000: uvm_test_top.env.sb [sb] READ #129 addr=12: EXPECTED data=0xa9  ACTUAL data=0xa9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 1961000: uvm_test_top.env.sb [sb] WRITE #73 addr=2 data=0xc0                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 1991000: uvm_test_top.env.sb [sb] READ #130 addr=25: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2001000: uvm_test_top.env.sb [sb] WRITE #74 addr=11 data=0x0d                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2011000: uvm_test_top.env.sb [sb] WRITE #75 addr=15 data=0x8e (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2021000: uvm_test_top.env.sb [sb] READ #131 addr=15: EXPECTED data=0xc3  ACTUAL data=0x8e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2031000: uvm_test_top.env.sb [sb] WRITE #76 addr=16 data=0x59                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2041000: uvm_test_top.env.sb [sb] READ #132 addr=12: EXPECTED data=0xa9  ACTUAL data=0xa9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2041000: uvm_test_top.env.sb [sb] WRITE #77 addr=25 data=0x24                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2051000: uvm_test_top.env.sb [sb] WRITE #78 addr=4 data=0x9e (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2061000: uvm_test_top.env.sb [sb] READ #133 addr=4: EXPECTED data=0xa1  ACTUAL data=0x9e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2071000: uvm_test_top.env.sb [sb] WRITE #79 addr=24 data=0x46 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2081000: uvm_test_top.env.sb [sb] READ #134 addr=24: EXPECTED data=0xbd  ACTUAL data=0x46  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2081000: uvm_test_top.env.sb [sb] WRITE #80 addr=23 data=0xc8                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2091000: uvm_test_top.env.sb [sb] WRITE #81 addr=6 data=0x05 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2101000: uvm_test_top.env.sb [sb] READ #135 addr=6: EXPECTED data=0xa3  ACTUAL data=0x05  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2101000: uvm_test_top.env.sb [sb] WRITE #82 addr=4 data=0xb1                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2111000: uvm_test_top.env.sb [sb] READ #136 addr=21: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2111000: uvm_test_top.env.sb [sb] WRITE #83 addr=2 data=0x1a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2131000: uvm_test_top.env.sb [sb] READ #137 addr=5: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2141000: uvm_test_top.env.sb [sb] READ #138 addr=2: EXPECTED data=0x1a  ACTUAL data=0x1a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2151000: uvm_test_top.env.sb [sb] READ #139 addr=24: EXPECTED data=0x46  ACTUAL data=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2151000: uvm_test_top.env.sb [sb] WRITE #84 addr=22 data=0xd6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2181000: uvm_test_top.env.sb [sb] READ #140 addr=4: EXPECTED data=0xb1  ACTUAL data=0xb1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2191000: uvm_test_top.env.sb [sb] WRITE #85 addr=5 data=0xf1                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2201000: uvm_test_top.env.sb [sb] READ #141 addr=19: EXPECTED data=0xb6  ACTUAL data=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2201000: uvm_test_top.env.sb [sb] WRITE #86 addr=25 data=0xcd                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2211000: uvm_test_top.env.sb [sb] READ #142 addr=14: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2221000: uvm_test_top.env.sb [sb] READ #143 addr=31: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2221000: uvm_test_top.env.sb [sb] WRITE #87 addr=6 data=0x2a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2231000: uvm_test_top.env.sb [sb] READ #144 addr=23: EXPECTED data=0xc8  ACTUAL data=0xc8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2231000: uvm_test_top.env.sb [sb] WRITE #88 addr=6 data=0x68 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2241000: uvm_test_top.env.sb [sb] READ #145 addr=6: EXPECTED data=0x2a  ACTUAL data=0x68  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2261000: uvm_test_top.env.sb [sb] READ #146 addr=22: EXPECTED data=0xd6  ACTUAL data=0xd6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2261000: uvm_test_top.env.sb [sb] WRITE #89 addr=3 data=0x77                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2271000: uvm_test_top.env.sb [sb] WRITE #90 addr=9 data=0x79                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2281000: uvm_test_top.env.sb [sb] READ #147 addr=11: EXPECTED data=0x0d  ACTUAL data=0x0d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2291000: uvm_test_top.env.sb [sb] WRITE #91 addr=2 data=0x35                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2301000: uvm_test_top.env.sb [sb] READ #148 addr=21: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2311000: uvm_test_top.env.sb [sb] READ #149 addr=13: EXPECTED data=0xa8  ACTUAL data=0xa8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2321000: uvm_test_top.env.sb [sb] READ #150 addr=21: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2321000: uvm_test_top.env.sb [sb] WRITE #92 addr=19 data=0x54 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2331000: uvm_test_top.env.sb [sb] READ #151 addr=19: EXPECTED data=0xb6  ACTUAL data=0x54  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2341000: uvm_test_top.env.sb [sb] READ #152 addr=10: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2351000: uvm_test_top.env.sb [sb] READ #153 addr=27: EXPECTED data=0xbe  ACTUAL data=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2361000: uvm_test_top.env.sb [sb] READ #154 addr=22: EXPECTED data=0xd6  ACTUAL data=0xd6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2361000: uvm_test_top.env.sb [sb] WRITE #93 addr=13 data=0x63                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2371000: uvm_test_top.env.sb [sb] READ #155 addr=6: EXPECTED data=0x68  ACTUAL data=0x68  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2381000: uvm_test_top.env.sb [sb] WRITE #94 addr=30 data=0x01 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2391000: uvm_test_top.env.sb [sb] READ #156 addr=30: EXPECTED data=0xc3  ACTUAL data=0x01  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2401000: uvm_test_top.env.sb [sb] READ #157 addr=20: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2411000: uvm_test_top.env.sb [sb] READ #158 addr=24: EXPECTED data=0x46  ACTUAL data=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2421000: uvm_test_top.env.sb [sb] WRITE #95 addr=12 data=0x0b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2441000: uvm_test_top.env.sb [sb] READ #159 addr=31: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2441000: uvm_test_top.env.sb [sb] WRITE #96 addr=19 data=0xd3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2451000: uvm_test_top.env.sb [sb] WRITE #97 addr=22 data=0xab (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2461000: uvm_test_top.env.sb [sb] READ #160 addr=22: EXPECTED data=0xd6  ACTUAL data=0xab  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2461000: uvm_test_top.env.sb [sb] WRITE #98 addr=8 data=0xd6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2471000: uvm_test_top.env.sb [sb] READ #161 addr=14: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2471000: uvm_test_top.env.sb [sb] WRITE #99 addr=4 data=0x1d                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2481000: uvm_test_top.env.sb [sb] READ #162 addr=31: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2481000: uvm_test_top.env.sb [sb] WRITE #100 addr=4 data=0x43 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2491000: uvm_test_top.env.sb [sb] READ #163 addr=4: EXPECTED data=0x1d  ACTUAL data=0x43  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2491000: uvm_test_top.env.sb [sb] WRITE #101 addr=1 data=0xd4 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2501000: uvm_test_top.env.sb [sb] READ #164 addr=1: EXPECTED data=0xa4  ACTUAL data=0xd4  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2501000: uvm_test_top.env.sb [sb] WRITE #102 addr=15 data=0xc6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2511000: uvm_test_top.env.sb [sb] READ #165 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2511000: uvm_test_top.env.sb [sb] WRITE #103 addr=18 data=0xb1                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2521000: uvm_test_top.env.sb [sb] WRITE #104 addr=27 data=0xba                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2531000: uvm_test_top.env.sb [sb] READ #166 addr=10: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2531000: uvm_test_top.env.sb [sb] WRITE #105 addr=24 data=0x4c (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2541000: uvm_test_top.env.sb [sb] READ #167 addr=24: EXPECTED data=0x46  ACTUAL data=0x4c  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2551000: uvm_test_top.env.sb [sb] READ #168 addr=17: EXPECTED data=0xb4  ACTUAL data=0xb4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2561000: uvm_test_top.env.sb [sb] READ #169 addr=2: EXPECTED data=0x35  ACTUAL data=0x35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2581000: uvm_test_top.env.sb [sb] WRITE #106 addr=7 data=0x62                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2611000: uvm_test_top.env.sb [sb] WRITE #107 addr=27 data=0x3b (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2621000: uvm_test_top.env.sb [sb] READ #170 addr=27: EXPECTED data=0xba  ACTUAL data=0x3b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2621000: uvm_test_top.env.sb [sb] WRITE #108 addr=30 data=0xc9                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2641000: uvm_test_top.env.sb [sb] READ #171 addr=19: EXPECTED data=0xd3  ACTUAL data=0xd3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2651000: uvm_test_top.env.sb [sb] WRITE #109 addr=8 data=0x2c (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2661000: uvm_test_top.env.sb [sb] READ #172 addr=8: EXPECTED data=0xd6  ACTUAL data=0x2c  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2661000: uvm_test_top.env.sb [sb] WRITE #110 addr=6 data=0xdc (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2671000: uvm_test_top.env.sb [sb] READ #173 addr=6: EXPECTED data=0x68  ACTUAL data=0xdc  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2671000: uvm_test_top.env.sb [sb] WRITE #111 addr=1 data=0xf6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2691000: uvm_test_top.env.sb [sb] WRITE #112 addr=1 data=0xf6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2721000: uvm_test_top.env.sb [sb] READ #174 addr=5: EXPECTED data=0xf1  ACTUAL data=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2741000: uvm_test_top.env.sb [sb] WRITE #113 addr=19 data=0x7b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2751000: uvm_test_top.env.sb [sb] WRITE #114 addr=7 data=0x7a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2761000: uvm_test_top.env.sb [sb] READ #175 addr=25: EXPECTED data=0xcd  ACTUAL data=0xcd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2761000: uvm_test_top.env.sb [sb] WRITE #115 addr=12 data=0x13                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2791000: uvm_test_top.env.sb [sb] READ #176 addr=10: EXPECTED data=0xc3  ACTUAL data=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2791000: uvm_test_top.env.sb [sb] WRITE #116 addr=14 data=0xc4                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2801000: uvm_test_top.env.sb [sb] WRITE #117 addr=3 data=0x91 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2811000: uvm_test_top.env.sb [sb] READ #177 addr=3: EXPECTED data=0x77  ACTUAL data=0x91  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2821000: uvm_test_top.env.sb [sb] WRITE #118 addr=8 data=0xf2 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2831000: uvm_test_top.env.sb [sb] READ #178 addr=8: EXPECTED data=0x2c  ACTUAL data=0xf2  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2831000: uvm_test_top.env.sb [sb] WRITE #119 addr=18 data=0x42                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2851000: uvm_test_top.env.sb [sb] WRITE #120 addr=8 data=0x77 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2861000: uvm_test_top.env.sb [sb] READ #179 addr=8: EXPECTED data=0xf2  ACTUAL data=0x77  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2871000: uvm_test_top.env.sb [sb] READ #180 addr=15: EXPECTED data=0xc6  ACTUAL data=0xc6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2871000: uvm_test_top.env.sb [sb] WRITE #121 addr=29 data=0x7e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2881000: uvm_test_top.env.sb [sb] WRITE #122 addr=27 data=0x16                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2911000: uvm_test_top.env.sb [sb] READ #181 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2931000: uvm_test_top.env.sb [sb] WRITE #123 addr=27 data=0xec                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2941000: uvm_test_top.env.sb [sb] READ #182 addr=14: EXPECTED data=0xc4  ACTUAL data=0xc4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2941000: uvm_test_top.env.sb [sb] WRITE #124 addr=8 data=0x06 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 2951000: uvm_test_top.env.sb [sb] READ #183 addr=8: EXPECTED data=0x77  ACTUAL data=0x06  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2971000: uvm_test_top.env.sb [sb] READ #184 addr=25: EXPECTED data=0xcd  ACTUAL data=0xcd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2971000: uvm_test_top.env.sb [sb] WRITE #125 addr=18 data=0x43                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 2981000: uvm_test_top.env.sb [sb] WRITE #126 addr=29 data=0xec                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 2991000: uvm_test_top.env.sb [sb] READ #185 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3001000: uvm_test_top.env.sb [sb] READ #186 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3011000: uvm_test_top.env.sb [sb] WRITE #127 addr=3 data=0x9d                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3031000: uvm_test_top.env.sb [sb] READ #187 addr=25: EXPECTED data=0xcd  ACTUAL data=0xcd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3031000: uvm_test_top.env.sb [sb] WRITE #128 addr=1 data=0x5a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3041000: uvm_test_top.env.sb [sb] READ #188 addr=16: EXPECTED data=0x59  ACTUAL data=0x59  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3051000: uvm_test_top.env.sb [sb] WRITE #129 addr=10 data=0x79                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3061000: uvm_test_top.env.sb [sb] READ #189 addr=14: EXPECTED data=0xc4  ACTUAL data=0xc4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3061000: uvm_test_top.env.sb [sb] WRITE #130 addr=26 data=0x3a (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3071000: uvm_test_top.env.sb [sb] READ #190 addr=26: EXPECTED data=0xbf  ACTUAL data=0x3a  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3071000: uvm_test_top.env.sb [sb] WRITE #131 addr=22 data=0x09 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3081000: uvm_test_top.env.sb [sb] READ #191 addr=22: EXPECTED data=0xab  ACTUAL data=0x09  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3101000: uvm_test_top.env.sb [sb] WRITE #132 addr=4 data=0x3b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3111000: uvm_test_top.env.sb [sb] READ #192 addr=29: EXPECTED data=0xec  ACTUAL data=0xec  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3111000: uvm_test_top.env.sb [sb] WRITE #133 addr=27 data=0x1f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3121000: uvm_test_top.env.sb [sb] WRITE #134 addr=29 data=0xed (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3131000: uvm_test_top.env.sb [sb] READ #193 addr=29: EXPECTED data=0xec  ACTUAL data=0xed  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3141000: uvm_test_top.env.sb [sb] READ #194 addr=6: EXPECTED data=0xdc  ACTUAL data=0xdc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3141000: uvm_test_top.env.sb [sb] WRITE #135 addr=11 data=0x6f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3151000: uvm_test_top.env.sb [sb] WRITE #136 addr=20 data=0x95                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3181000: uvm_test_top.env.sb [sb] WRITE #137 addr=13 data=0x6f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3191000: uvm_test_top.env.sb [sb] WRITE #138 addr=11 data=0xc9                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3201000: uvm_test_top.env.sb [sb] WRITE #139 addr=6 data=0x2a (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3211000: uvm_test_top.env.sb [sb] READ #195 addr=6: EXPECTED data=0xdc  ACTUAL data=0x2a  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3211000: uvm_test_top.env.sb [sb] WRITE #140 addr=12 data=0x52                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3221000: uvm_test_top.env.sb [sb] WRITE #141 addr=16 data=0x41                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3231000: uvm_test_top.env.sb [sb] WRITE #142 addr=23 data=0x49                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3251000: uvm_test_top.env.sb [sb] WRITE #143 addr=23 data=0x85 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3261000: uvm_test_top.env.sb [sb] READ #196 addr=23: EXPECTED data=0x49  ACTUAL data=0x85  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3271000: uvm_test_top.env.sb [sb] READ #197 addr=10: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3271000: uvm_test_top.env.sb [sb] WRITE #144 addr=5 data=0xd7                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3281000: uvm_test_top.env.sb [sb] WRITE #145 addr=22 data=0x99 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3291000: uvm_test_top.env.sb [sb] READ #198 addr=22: EXPECTED data=0x09  ACTUAL data=0x99  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3301000: uvm_test_top.env.sb [sb] WRITE #146 addr=12 data=0xed                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3311000: uvm_test_top.env.sb [sb] READ #199 addr=14: EXPECTED data=0xc4  ACTUAL data=0xc4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3321000: uvm_test_top.env.sb [sb] READ #200 addr=20: EXPECTED data=0x95  ACTUAL data=0x95  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3321000: uvm_test_top.env.sb [sb] WRITE #147 addr=17 data=0xe5                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3341000: uvm_test_top.env.sb [sb] READ #201 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3351000: uvm_test_top.env.sb [sb] READ #202 addr=16: EXPECTED data=0x41  ACTUAL data=0x41  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3351000: uvm_test_top.env.sb [sb] WRITE #148 addr=4 data=0x05                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3361000: uvm_test_top.env.sb [sb] READ #203 addr=10: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3371000: uvm_test_top.env.sb [sb] WRITE #149 addr=16 data=0x5a (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3381000: uvm_test_top.env.sb [sb] READ #204 addr=16: EXPECTED data=0x41  ACTUAL data=0x5a  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3401000: uvm_test_top.env.sb [sb] READ #205 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3411000: uvm_test_top.env.sb [sb] WRITE #150 addr=27 data=0x86 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3421000: uvm_test_top.env.sb [sb] READ #206 addr=27: EXPECTED data=0x1f  ACTUAL data=0x86  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3431000: uvm_test_top.env.sb [sb] WRITE #151 addr=17 data=0x62 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3441000: uvm_test_top.env.sb [sb] READ #207 addr=17: EXPECTED data=0xe5  ACTUAL data=0x62  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3441000: uvm_test_top.env.sb [sb] WRITE #152 addr=21 data=0x42                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3451000: uvm_test_top.env.sb [sb] WRITE #153 addr=31 data=0xe8                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3461000: uvm_test_top.env.sb [sb] WRITE #154 addr=21 data=0x2a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3471000: uvm_test_top.env.sb [sb] READ #208 addr=8: EXPECTED data=0x06  ACTUAL data=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3471000: uvm_test_top.env.sb [sb] WRITE #155 addr=17 data=0x0f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3491000: uvm_test_top.env.sb [sb] READ #209 addr=21: EXPECTED data=0x2a  ACTUAL data=0x2a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3501000: uvm_test_top.env.sb [sb] WRITE #156 addr=28 data=0x77                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3511000: uvm_test_top.env.sb [sb] READ #210 addr=2: EXPECTED data=0x35  ACTUAL data=0x35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3521000: uvm_test_top.env.sb [sb] READ #211 addr=7: EXPECTED data=0x7a  ACTUAL data=0x7a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3521000: uvm_test_top.env.sb [sb] WRITE #157 addr=17 data=0x1b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3541000: uvm_test_top.env.sb [sb] WRITE #158 addr=17 data=0xc0                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3551000: uvm_test_top.env.sb [sb] WRITE #159 addr=24 data=0xde                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3561000: uvm_test_top.env.sb [sb] READ #212 addr=3: EXPECTED data=0x9d  ACTUAL data=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3561000: uvm_test_top.env.sb [sb] WRITE #160 addr=1 data=0x6f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3581000: uvm_test_top.env.sb [sb] WRITE #161 addr=18 data=0x98                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3591000: uvm_test_top.env.sb [sb] READ #213 addr=0: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3591000: uvm_test_top.env.sb [sb] WRITE #162 addr=4 data=0x8e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3601000: uvm_test_top.env.sb [sb] WRITE #163 addr=0 data=0xc1                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3611000: uvm_test_top.env.sb [sb] WRITE #164 addr=15 data=0x3e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3621000: uvm_test_top.env.sb [sb] WRITE #165 addr=23 data=0xab (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3631000: uvm_test_top.env.sb [sb] READ #214 addr=23: EXPECTED data=0x85  ACTUAL data=0xab  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3651000: uvm_test_top.env.sb [sb] READ #215 addr=17: EXPECTED data=0xc0  ACTUAL data=0xc0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3671000: uvm_test_top.env.sb [sb] READ #216 addr=13: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3681000: uvm_test_top.env.sb [sb] READ #217 addr=5: EXPECTED data=0xd7  ACTUAL data=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3701000: uvm_test_top.env.sb [sb] READ #218 addr=13: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3711000: uvm_test_top.env.sb [sb] WRITE #166 addr=3 data=0xd0 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3721000: uvm_test_top.env.sb [sb] READ #219 addr=3: EXPECTED data=0x9d  ACTUAL data=0xd0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3731000: uvm_test_top.env.sb [sb] READ #220 addr=15: EXPECTED data=0x3e  ACTUAL data=0x3e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3731000: uvm_test_top.env.sb [sb] WRITE #167 addr=17 data=0x13                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3741000: uvm_test_top.env.sb [sb] READ #221 addr=21: EXPECTED data=0x2a  ACTUAL data=0x2a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3741000: uvm_test_top.env.sb [sb] WRITE #168 addr=19 data=0x3e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3751000: uvm_test_top.env.sb [sb] WRITE #169 addr=29 data=0x71                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3771000: uvm_test_top.env.sb [sb] READ #222 addr=13: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3781000: uvm_test_top.env.sb [sb] READ #223 addr=0: EXPECTED data=0xc1  ACTUAL data=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3781000: uvm_test_top.env.sb [sb] WRITE #170 addr=12 data=0xda                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3791000: uvm_test_top.env.sb [sb] WRITE #171 addr=6 data=0x09                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3811000: uvm_test_top.env.sb [sb] WRITE #172 addr=21 data=0x8c                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3841000: uvm_test_top.env.sb [sb] WRITE #173 addr=2 data=0x28                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3861000: uvm_test_top.env.sb [sb] READ #224 addr=8: EXPECTED data=0x06  ACTUAL data=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3861000: uvm_test_top.env.sb [sb] WRITE #174 addr=3 data=0x37 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 3871000: uvm_test_top.env.sb [sb] READ #225 addr=3: EXPECTED data=0xd0  ACTUAL data=0x37  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3871000: uvm_test_top.env.sb [sb] WRITE #175 addr=20 data=0xd1                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3891000: uvm_test_top.env.sb [sb] READ #226 addr=4: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3901000: uvm_test_top.env.sb [sb] WRITE #176 addr=1 data=0xee                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3911000: uvm_test_top.env.sb [sb] WRITE #177 addr=5 data=0x61                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3931000: uvm_test_top.env.sb [sb] READ #227 addr=11: EXPECTED data=0xc9  ACTUAL data=0xc9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3941000: uvm_test_top.env.sb [sb] READ #228 addr=20: EXPECTED data=0xd1  ACTUAL data=0xd1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3951000: uvm_test_top.env.sb [sb] WRITE #178 addr=14 data=0x7a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 3981000: uvm_test_top.env.sb [sb] READ #229 addr=22: EXPECTED data=0x99  ACTUAL data=0x99  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3981000: uvm_test_top.env.sb [sb] WRITE #179 addr=10 data=0x00                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 3991000: uvm_test_top.env.sb [sb] WRITE #180 addr=20 data=0xd2                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4001000: uvm_test_top.env.sb [sb] READ #230 addr=29: EXPECTED data=0x71  ACTUAL data=0x71  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4011000: uvm_test_top.env.sb [sb] READ #231 addr=31: EXPECTED data=0xe8  ACTUAL data=0xe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4011000: uvm_test_top.env.sb [sb] WRITE #181 addr=31 data=0xfe (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4021000: uvm_test_top.env.sb [sb] READ #232 addr=31: EXPECTED data=0xe8  ACTUAL data=0xfe  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4031000: uvm_test_top.env.sb [sb] WRITE #182 addr=23 data=0x01                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4041000: uvm_test_top.env.sb [sb] WRITE #183 addr=19 data=0xe3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4051000: uvm_test_top.env.sb [sb] READ #233 addr=25: EXPECTED data=0xcd  ACTUAL data=0xcd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4061000: uvm_test_top.env.sb [sb] WRITE #184 addr=25 data=0xbd                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4081000: uvm_test_top.env.sb [sb] WRITE #185 addr=6 data=0x68                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4101000: uvm_test_top.env.sb [sb] READ #234 addr=19: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4111000: uvm_test_top.env.sb [sb] READ #235 addr=13: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4111000: uvm_test_top.env.sb [sb] WRITE #186 addr=20 data=0xc7                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4131000: uvm_test_top.env.sb [sb] READ #236 addr=5: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4141000: uvm_test_top.env.sb [sb] READ #237 addr=16: EXPECTED data=0x5a  ACTUAL data=0x5a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4141000: uvm_test_top.env.sb [sb] WRITE #187 addr=1 data=0x01                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4151000: uvm_test_top.env.sb [sb] WRITE #188 addr=1 data=0x07                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4181000: uvm_test_top.env.sb [sb] READ #238 addr=0: EXPECTED data=0xc1  ACTUAL data=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4191000: uvm_test_top.env.sb [sb] READ #239 addr=15: EXPECTED data=0x3e  ACTUAL data=0x3e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4191000: uvm_test_top.env.sb [sb] WRITE #189 addr=15 data=0x97                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4211000: uvm_test_top.env.sb [sb] WRITE #190 addr=8 data=0x3b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4221000: uvm_test_top.env.sb [sb] WRITE #191 addr=25 data=0x2e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4231000: uvm_test_top.env.sb [sb] WRITE #192 addr=31 data=0xbd (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4241000: uvm_test_top.env.sb [sb] READ #240 addr=31: EXPECTED data=0xfe  ACTUAL data=0xbd  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4241000: uvm_test_top.env.sb [sb] WRITE #193 addr=7 data=0xf5                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4251000: uvm_test_top.env.sb [sb] READ #241 addr=19: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4251000: uvm_test_top.env.sb [sb] WRITE #194 addr=30 data=0x80                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4261000: uvm_test_top.env.sb [sb] WRITE #195 addr=15 data=0x61 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4271000: uvm_test_top.env.sb [sb] READ #242 addr=15: EXPECTED data=0x97  ACTUAL data=0x61  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4281000: uvm_test_top.env.sb [sb] READ #243 addr=4: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4281000: uvm_test_top.env.sb [sb] WRITE #196 addr=17 data=0x70                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4301000: uvm_test_top.env.sb [sb] READ #244 addr=12: EXPECTED data=0xda  ACTUAL data=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4301000: uvm_test_top.env.sb [sb] WRITE #197 addr=6 data=0x90                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4321000: uvm_test_top.env.sb [sb] WRITE #198 addr=16 data=0x20                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4331000: uvm_test_top.env.sb [sb] WRITE #199 addr=29 data=0x66                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4351000: uvm_test_top.env.sb [sb] READ #245 addr=2: EXPECTED data=0x28  ACTUAL data=0x28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4361000: uvm_test_top.env.sb [sb] READ #246 addr=16: EXPECTED data=0x20  ACTUAL data=0x20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4361000: uvm_test_top.env.sb [sb] WRITE #200 addr=8 data=0x20                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4381000: uvm_test_top.env.sb [sb] READ #247 addr=19: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4391000: uvm_test_top.env.sb [sb] READ #248 addr=12: EXPECTED data=0xda  ACTUAL data=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4391000: uvm_test_top.env.sb [sb] WRITE #201 addr=10 data=0x7a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4401000: uvm_test_top.env.sb [sb] WRITE #202 addr=0 data=0x66                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4421000: uvm_test_top.env.sb [sb] WRITE #203 addr=10 data=0x22 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4431000: uvm_test_top.env.sb [sb] READ #249 addr=10: EXPECTED data=0x7a  ACTUAL data=0x22  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4431000: uvm_test_top.env.sb [sb] WRITE #204 addr=19 data=0x2e                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4451000: uvm_test_top.env.sb [sb] WRITE #205 addr=18 data=0x24                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4461000: uvm_test_top.env.sb [sb] WRITE #206 addr=15 data=0x19                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4471000: uvm_test_top.env.sb [sb] READ #250 addr=10: EXPECTED data=0x22  ACTUAL data=0x22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4481000: uvm_test_top.env.sb [sb] WRITE #207 addr=3 data=0xc5                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4491000: uvm_test_top.env.sb [sb] READ #251 addr=9: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4491000: uvm_test_top.env.sb [sb] WRITE #208 addr=8 data=0xf3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4521000: uvm_test_top.env.sb [sb] READ #252 addr=2: EXPECTED data=0x28  ACTUAL data=0x28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4521000: uvm_test_top.env.sb [sb] WRITE #209 addr=13 data=0x60                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4531000: uvm_test_top.env.sb [sb] WRITE #210 addr=10 data=0x33 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4541000: uvm_test_top.env.sb [sb] READ #253 addr=10: EXPECTED data=0x22  ACTUAL data=0x33  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4551000: uvm_test_top.env.sb [sb] READ #254 addr=15: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4561000: uvm_test_top.env.sb [sb] READ #255 addr=3: EXPECTED data=0xc5  ACTUAL data=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4571000: uvm_test_top.env.sb [sb] WRITE #211 addr=21 data=0x7f (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4581000: uvm_test_top.env.sb [sb] READ #256 addr=21: EXPECTED data=0x8c  ACTUAL data=0x7f  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4591000: uvm_test_top.env.sb [sb] READ #257 addr=9: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4591000: uvm_test_top.env.sb [sb] WRITE #212 addr=24 data=0xed                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4601000: uvm_test_top.env.sb [sb] READ #258 addr=15: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4621000: uvm_test_top.env.sb [sb] READ #259 addr=10: EXPECTED data=0x33  ACTUAL data=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4651000: uvm_test_top.env.sb [sb] READ #260 addr=6: EXPECTED data=0x90  ACTUAL data=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4661000: uvm_test_top.env.sb [sb] WRITE #213 addr=5 data=0xc8                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4671000: uvm_test_top.env.sb [sb] WRITE #214 addr=20 data=0x78                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4701000: uvm_test_top.env.sb [sb] READ #261 addr=6: EXPECTED data=0x90  ACTUAL data=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4701000: uvm_test_top.env.sb [sb] WRITE #215 addr=22 data=0xe9 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4711000: uvm_test_top.env.sb [sb] READ #262 addr=22: EXPECTED data=0x99  ACTUAL data=0xe9  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4761000: uvm_test_top.env.sb [sb] READ #263 addr=10: EXPECTED data=0x33  ACTUAL data=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4771000: uvm_test_top.env.sb [sb] WRITE #216 addr=11 data=0x77 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4781000: uvm_test_top.env.sb [sb] READ #264 addr=11: EXPECTED data=0xc9  ACTUAL data=0x77  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4791000: uvm_test_top.env.sb [sb] READ #265 addr=3: EXPECTED data=0xc5  ACTUAL data=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4811000: uvm_test_top.env.sb [sb] READ #266 addr=17: EXPECTED data=0x70  ACTUAL data=0x70  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4811000: uvm_test_top.env.sb [sb] WRITE #217 addr=31 data=0x32                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4821000: uvm_test_top.env.sb [sb] READ #267 addr=4: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4841000: uvm_test_top.env.sb [sb] WRITE #218 addr=28 data=0xf2                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4861000: uvm_test_top.env.sb [sb] READ #268 addr=12: EXPECTED data=0xda  ACTUAL data=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4861000: uvm_test_top.env.sb [sb] WRITE #219 addr=24 data=0x09                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4871000: uvm_test_top.env.sb [sb] READ #269 addr=15: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4891000: uvm_test_top.env.sb [sb] WRITE #220 addr=28 data=0x59                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4901000: uvm_test_top.env.sb [sb] WRITE #221 addr=31 data=0x20                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4911000: uvm_test_top.env.sb [sb] WRITE #222 addr=17 data=0xb3                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4921000: uvm_test_top.env.sb [sb] WRITE #223 addr=1 data=0x2b (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4931000: uvm_test_top.env.sb [sb] READ #270 addr=1: EXPECTED data=0x07  ACTUAL data=0x2b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4931000: uvm_test_top.env.sb [sb] WRITE #224 addr=23 data=0x0c                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4951000: uvm_test_top.env.sb [sb] READ #271 addr=20: EXPECTED data=0x78  ACTUAL data=0x78  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 4961000: uvm_test_top.env.sb [sb] READ #272 addr=22: EXPECTED data=0xe9  ACTUAL data=0xe9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4961000: uvm_test_top.env.sb [sb] WRITE #225 addr=6 data=0xe8 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 4971000: uvm_test_top.env.sb [sb] READ #273 addr=6: EXPECTED data=0x90  ACTUAL data=0xe8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 4971000: uvm_test_top.env.sb [sb] WRITE #226 addr=19 data=0x93                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5001000: uvm_test_top.env.sb [sb] WRITE #227 addr=19 data=0xfd                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5011000: uvm_test_top.env.sb [sb] READ #274 addr=9: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5021000: uvm_test_top.env.sb [sb] READ #275 addr=12: EXPECTED data=0xda  ACTUAL data=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5021000: uvm_test_top.env.sb [sb] WRITE #228 addr=26 data=0xd9 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5031000: uvm_test_top.env.sb [sb] READ #276 addr=26: EXPECTED data=0x3a  ACTUAL data=0xd9  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5031000: uvm_test_top.env.sb [sb] WRITE #229 addr=7 data=0x93                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5051000: uvm_test_top.env.sb [sb] READ #277 addr=1: EXPECTED data=0x2b  ACTUAL data=0x2b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5101000: uvm_test_top.env.sb [sb] READ #278 addr=3: EXPECTED data=0xc5  ACTUAL data=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5111000: uvm_test_top.env.sb [sb] WRITE #230 addr=26 data=0xc9                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5121000: uvm_test_top.env.sb [sb] WRITE #231 addr=12 data=0x65                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5131000: uvm_test_top.env.sb [sb] READ #279 addr=23: EXPECTED data=0x0c  ACTUAL data=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5141000: uvm_test_top.env.sb [sb] READ #280 addr=4: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5141000: uvm_test_top.env.sb [sb] WRITE #232 addr=2 data=0xb1                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5151000: uvm_test_top.env.sb [sb] WRITE #233 addr=31 data=0x4e (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5161000: uvm_test_top.env.sb [sb] READ #281 addr=31: EXPECTED data=0x20  ACTUAL data=0x4e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5171000: uvm_test_top.env.sb [sb] READ #282 addr=29: EXPECTED data=0x66  ACTUAL data=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5181000: uvm_test_top.env.sb [sb] READ #283 addr=5: EXPECTED data=0xc8  ACTUAL data=0xc8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5201000: uvm_test_top.env.sb [sb] WRITE #234 addr=26 data=0xb7                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5211000: uvm_test_top.env.sb [sb] WRITE #235 addr=17 data=0xf6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5231000: uvm_test_top.env.sb [sb] READ #284 addr=29: EXPECTED data=0x66  ACTUAL data=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5241000: uvm_test_top.env.sb [sb] READ #285 addr=25: EXPECTED data=0x2e  ACTUAL data=0x2e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5241000: uvm_test_top.env.sb [sb] WRITE #236 addr=29 data=0x64 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5251000: uvm_test_top.env.sb [sb] READ #286 addr=29: EXPECTED data=0x66  ACTUAL data=0x64  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5271000: uvm_test_top.env.sb [sb] READ #287 addr=24: EXPECTED data=0x09  ACTUAL data=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5281000: uvm_test_top.env.sb [sb] WRITE #237 addr=30 data=0xfe                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5291000: uvm_test_top.env.sb [sb] READ #288 addr=16: EXPECTED data=0x20  ACTUAL data=0x20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5301000: uvm_test_top.env.sb [sb] READ #289 addr=27: EXPECTED data=0x86  ACTUAL data=0x86  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5321000: uvm_test_top.env.sb [sb] WRITE #238 addr=2 data=0xaf (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5331000: uvm_test_top.env.sb [sb] READ #290 addr=2: EXPECTED data=0xb1  ACTUAL data=0xaf  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5341000: uvm_test_top.env.sb [sb] READ #291 addr=10: EXPECTED data=0x33  ACTUAL data=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5351000: uvm_test_top.env.sb [sb] READ #292 addr=16: EXPECTED data=0x20  ACTUAL data=0x20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5351000: uvm_test_top.env.sb [sb] WRITE #239 addr=28 data=0xf9                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5391000: uvm_test_top.env.sb [sb] WRITE #240 addr=17 data=0x0a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5401000: uvm_test_top.env.sb [sb] READ #293 addr=15: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5401000: uvm_test_top.env.sb [sb] WRITE #241 addr=6 data=0x69                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5411000: uvm_test_top.env.sb [sb] WRITE #242 addr=4 data=0x4b (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5421000: uvm_test_top.env.sb [sb] READ #294 addr=4: EXPECTED data=0x8e  ACTUAL data=0x4b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5431000: uvm_test_top.env.sb [sb] READ #295 addr=27: EXPECTED data=0x86  ACTUAL data=0x86  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5441000: uvm_test_top.env.sb [sb] READ #296 addr=30: EXPECTED data=0xfe  ACTUAL data=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5441000: uvm_test_top.env.sb [sb] WRITE #243 addr=23 data=0x38 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5451000: uvm_test_top.env.sb [sb] READ #297 addr=23: EXPECTED data=0x0c  ACTUAL data=0x38  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5461000: uvm_test_top.env.sb [sb] READ #298 addr=31: EXPECTED data=0x4e  ACTUAL data=0x4e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5461000: uvm_test_top.env.sb [sb] WRITE #244 addr=20 data=0x97 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5471000: uvm_test_top.env.sb [sb] READ #299 addr=20: EXPECTED data=0x78  ACTUAL data=0x97  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5481000: uvm_test_top.env.sb [sb] READ #300 addr=22: EXPECTED data=0xe9  ACTUAL data=0xe9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5491000: uvm_test_top.env.sb [sb] READ #301 addr=20: EXPECTED data=0x97  ACTUAL data=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5491000: uvm_test_top.env.sb [sb] WRITE #245 addr=7 data=0xe0                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5511000: uvm_test_top.env.sb [sb] READ #302 addr=18: EXPECTED data=0x24  ACTUAL data=0x24  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5511000: uvm_test_top.env.sb [sb] WRITE #246 addr=10 data=0x05                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5521000: uvm_test_top.env.sb [sb] READ #303 addr=24: EXPECTED data=0x09  ACTUAL data=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5531000: uvm_test_top.env.sb [sb] READ #304 addr=4: EXPECTED data=0x4b  ACTUAL data=0x4b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5541000: uvm_test_top.env.sb [sb] READ #305 addr=27: EXPECTED data=0x86  ACTUAL data=0x86  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5551000: uvm_test_top.env.sb [sb] WRITE #247 addr=12 data=0xd1 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5561000: uvm_test_top.env.sb [sb] READ #306 addr=12: EXPECTED data=0x65  ACTUAL data=0xd1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5561000: uvm_test_top.env.sb [sb] WRITE #248 addr=27 data=0xde                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5571000: uvm_test_top.env.sb [sb] WRITE #249 addr=27 data=0x29 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5581000: uvm_test_top.env.sb [sb] READ #307 addr=27: EXPECTED data=0xde  ACTUAL data=0x29  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5591000: uvm_test_top.env.sb [sb] READ #308 addr=17: EXPECTED data=0x0a  ACTUAL data=0x0a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5601000: uvm_test_top.env.sb [sb] READ #309 addr=29: EXPECTED data=0x64  ACTUAL data=0x64  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5601000: uvm_test_top.env.sb [sb] WRITE #250 addr=31 data=0x09 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5611000: uvm_test_top.env.sb [sb] READ #310 addr=31: EXPECTED data=0x4e  ACTUAL data=0x09  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5611000: uvm_test_top.env.sb [sb] WRITE #251 addr=31 data=0x2b                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5621000: uvm_test_top.env.sb [sb] WRITE #252 addr=1 data=0xb3 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5631000: uvm_test_top.env.sb [sb] READ #311 addr=1: EXPECTED data=0x2b  ACTUAL data=0xb3  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5641000: uvm_test_top.env.sb [sb] READ #312 addr=28: EXPECTED data=0xf9  ACTUAL data=0xf9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5641000: uvm_test_top.env.sb [sb] WRITE #253 addr=13 data=0x56                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5651000: uvm_test_top.env.sb [sb] READ #313 addr=15: EXPECTED data=0x19  ACTUAL data=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5661000: uvm_test_top.env.sb [sb] WRITE #254 addr=26 data=0x3a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5671000: uvm_test_top.env.sb [sb] WRITE #255 addr=21 data=0xe4                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5681000: uvm_test_top.env.sb [sb] READ #314 addr=0: EXPECTED data=0x66  ACTUAL data=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5711000: uvm_test_top.env.sb [sb] WRITE #256 addr=19 data=0xc8 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5721000: uvm_test_top.env.sb [sb] READ #315 addr=19: EXPECTED data=0xfd  ACTUAL data=0xc8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5731000: uvm_test_top.env.sb [sb] READ #316 addr=28: EXPECTED data=0xf9  ACTUAL data=0xf9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5741000: uvm_test_top.env.sb [sb] READ #317 addr=7: EXPECTED data=0xe0  ACTUAL data=0xe0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(57) @ 5761000: uvm_test_top.env.sb [sb] READ #318 addr=28: EXPECTED data=0xf9  ACTUAL data=0xf9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5761000: uvm_test_top.env.sb [sb] WRITE #257 addr=30 data=0x16 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5771000: uvm_test_top.env.sb [sb] READ #319 addr=30: EXPECTED data=0xfe  ACTUAL data=0x16  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5771000: uvm_test_top.env.sb [sb] WRITE #258 addr=1 data=0x1e (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5781000: uvm_test_top.env.sb [sb] READ #320 addr=1: EXPECTED data=0xb3  ACTUAL data=0x1e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5791000: uvm_test_top.env.sb [sb] WRITE #259 addr=28 data=0x1b (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5801000: uvm_test_top.env.sb [sb] READ #321 addr=28: EXPECTED data=0xf9  ACTUAL data=0x1b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5801000: uvm_test_top.env.sb [sb] WRITE #260 addr=28 data=0x6a                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5811000: uvm_test_top.env.sb [sb] WRITE #261 addr=18 data=0xd6                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5821000: uvm_test_top.env.sb [sb] WRITE #262 addr=26 data=0x5f (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5831000: uvm_test_top.env.sb [sb] READ #322 addr=26: EXPECTED data=0x3a  ACTUAL data=0x5f  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5841000: uvm_test_top.env.sb [sb] WRITE #263 addr=29 data=0xf0                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5851000: uvm_test_top.env.sb [sb] WRITE #264 addr=27 data=0x4f                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5871000: uvm_test_top.env.sb [sb] WRITE #265 addr=24 data=0xac (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5881000: uvm_test_top.env.sb [sb] READ #323 addr=24: EXPECTED data=0x09  ACTUAL data=0xac  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5881000: uvm_test_top.env.sb [sb] WRITE #266 addr=31 data=0x20                                                              
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(72) @ 5891000: uvm_test_top.env.sb [sb] WRITE #267 addr=9 data=0x41 (same address is read in this clock, it returns the old data)
+# UVM_ERROR D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(60) @ 5901000: uvm_test_top.env.sb [sb] READ #324 addr=9: EXPECTED data=0x79  ACTUAL data=0x41  MISMATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 6041000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/sync_ram/tb/chk/rm_sb.sv(86) @ 6041000: uvm_test_top.env.sb [sb] summary: writes=267 reads=324 matched=234 mismatched=90 unchecked=0 cg_ram=100.0% cg_wr=100.0% cg_rd=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  506
+# UVM_WARNING :    0
+# UVM_ERROR :   90
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   592
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 6041 ns  Iteration: 55  Instance: /top

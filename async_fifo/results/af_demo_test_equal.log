@@ -1,0 +1,734 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=af_demo_test +WR_PERIOD=10 +RD_PERIOD=10 +RD_OFFSET=3 -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.af_cfg_pkg(fast)
+# Loading work.af_tlm_pkg(fast)
+# Loading work.af_seq_pkg(fast)
+# Loading work.af_chk_pkg(fast)
+# Loading work.af_agent_pkg(fast)
+# Loading work.af_env_pkg(fast)
+# Loading work.af_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.afifo_if(fast)
+# Loading work.async_fifo(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1264129170
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test af_demo_test...
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 145000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 145000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=40 prob=0%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 165000: uvm_test_top.env.sb [sb] WRITE #1: data=0xfc accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 175000: uvm_test_top.env.sb [sb] WRITE #2: data=0x5f accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 185000: uvm_test_top.env.sb [sb] WRITE #3: data=0xd9 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 195000: uvm_test_top.env.sb [sb] WRITE #4: data=0x67 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 205000: uvm_test_top.env.sb [sb] WRITE #5: data=0x30 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 215000: uvm_test_top.env.sb [sb] WRITE #6: data=0x48 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 225000: uvm_test_top.env.sb [sb] WRITE #7: data=0xec accepted, FIFO holds 7 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 235000: uvm_test_top.env.sb [sb] WRITE #8: data=0x8f accepted, FIFO holds 8 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 245000: uvm_test_top.env.sb [sb] WRITE #9: data=0x04 accepted, FIFO holds 9 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 255000: uvm_test_top.env.sb [sb] WRITE #10: data=0x1f accepted, FIFO holds 10 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 265000: uvm_test_top.env.sb [sb] WRITE #11: data=0x09 accepted, FIFO holds 11 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 275000: uvm_test_top.env.sb [sb] WRITE #12: data=0xce accepted, FIFO holds 12 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 285000: uvm_test_top.env.sb [sb] WRITE #13: data=0x8c accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 295000: uvm_test_top.env.sb [sb] WRITE #14: data=0x90 accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 305000: uvm_test_top.env.sb [sb] WRITE #15: data=0xef accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 315000: uvm_test_top.env.sb [sb] WRITE #16: data=0x35 accepted, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 325000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb9, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 335000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x92, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 345000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x54, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 355000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xda, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 365000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbe, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 375000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x02, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 385000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x68, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 395000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3c, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 405000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x6c, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 415000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x35, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 425000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x45, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 435000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa2, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 445000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3d, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 455000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x47, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 465000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x61, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 475000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf9, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 485000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb8, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 495000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x79, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 505000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x6c, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 515000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa6, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 525000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb3, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 535000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xac, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 538000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 545000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8a, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 555000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x54, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 558000: uvm_test_top.env.sb [sb] READ  #1: EXPECTED data=0xfc  ACTUAL data=0xfc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 565000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5d, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 568000: uvm_test_top.env.sb [sb] READ  #2: EXPECTED data=0x5f  ACTUAL data=0x5f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 575000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3a, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 578000: uvm_test_top.env.sb [sb] READ  #3: EXPECTED data=0xd9  ACTUAL data=0xd9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 585000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x31, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 588000: uvm_test_top.env.sb [sb] READ  #4: EXPECTED data=0x67  ACTUAL data=0x67  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 595000: uvm_test_top.env.sb [sb] WRITE #17: data=0xba accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 598000: uvm_test_top.env.sb [sb] READ  #5: EXPECTED data=0x30  ACTUAL data=0x30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 605000: uvm_test_top.env.sb [sb] WRITE #18: data=0xfe accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 608000: uvm_test_top.env.sb [sb] READ  #6: EXPECTED data=0x48  ACTUAL data=0x48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 615000: uvm_test_top.env.sb [sb] WRITE #19: data=0xc8 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 618000: uvm_test_top.env.sb [sb] READ  #7: EXPECTED data=0xec  ACTUAL data=0xec  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 625000: uvm_test_top.env.sb [sb] WRITE #20: data=0x61 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 628000: uvm_test_top.env.sb [sb] READ  #8: EXPECTED data=0x8f  ACTUAL data=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 635000: uvm_test_top.env.sb [sb] WRITE #21: data=0xf7 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 638000: uvm_test_top.env.sb [sb] READ  #9: EXPECTED data=0x04  ACTUAL data=0x04  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 645000: uvm_test_top.env.sb [sb] WRITE #22: data=0xce accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 648000: uvm_test_top.env.sb [sb] READ  #10: EXPECTED data=0x1f  ACTUAL data=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 655000: uvm_test_top.env.sb [sb] WRITE #23: data=0x33 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 658000: uvm_test_top.env.sb [sb] READ  #11: EXPECTED data=0x09  ACTUAL data=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 665000: uvm_test_top.env.sb [sb] WRITE #24: data=0xd9 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 668000: uvm_test_top.env.sb [sb] READ  #12: EXPECTED data=0xce  ACTUAL data=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 675000: uvm_test_top.env.sb [sb] WRITE #25: data=0x51 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 678000: uvm_test_top.env.sb [sb] READ  #13: EXPECTED data=0x8c  ACTUAL data=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 685000: uvm_test_top.env.sb [sb] WRITE #26: data=0x9f accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 688000: uvm_test_top.env.sb [sb] READ  #14: EXPECTED data=0x90  ACTUAL data=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 695000: uvm_test_top.env.sb [sb] WRITE #27: data=0x1c accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 698000: uvm_test_top.env.sb [sb] READ  #15: EXPECTED data=0xef  ACTUAL data=0xef  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 705000: uvm_test_top.env.sb [sb] WRITE #28: data=0xb5 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 708000: uvm_test_top.env.sb [sb] READ  #16: EXPECTED data=0x35  ACTUAL data=0x35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 715000: uvm_test_top.env.sb [sb] WRITE #29: data=0xb0 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 718000: uvm_test_top.env.sb [sb] READ  #17: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 725000: uvm_test_top.env.sb [sb] WRITE #30: data=0xd7 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 728000: uvm_test_top.env.sb [sb] READ  #18: EXPECTED data=0xfe  ACTUAL data=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 735000: uvm_test_top.env.sb [sb] WRITE #31: data=0xcc accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 738000: uvm_test_top.env.sb [sb] READ  #19: EXPECTED data=0xc8  ACTUAL data=0xc8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 745000: uvm_test_top.env.sb [sb] WRITE #32: data=0x79 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 745000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=80 prob=30%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 748000: uvm_test_top.env.sb [sb] READ  #20: EXPECTED data=0x61  ACTUAL data=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 755000: uvm_test_top.env.sb [sb] WRITE #33: data=0xf5 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 758000: uvm_test_top.env.sb [sb] READ  #21: EXPECTED data=0xf7  ACTUAL data=0xf7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 768000: uvm_test_top.env.sb [sb] READ  #22: EXPECTED data=0xce  ACTUAL data=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 778000: uvm_test_top.env.sb [sb] READ  #23: EXPECTED data=0x33  ACTUAL data=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 788000: uvm_test_top.env.sb [sb] READ  #24: EXPECTED data=0xd9  ACTUAL data=0xd9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 798000: uvm_test_top.env.sb [sb] READ  #25: EXPECTED data=0x51  ACTUAL data=0x51  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 808000: uvm_test_top.env.sb [sb] READ  #26: EXPECTED data=0x9f  ACTUAL data=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 818000: uvm_test_top.env.sb [sb] READ  #27: EXPECTED data=0x1c  ACTUAL data=0x1c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 828000: uvm_test_top.env.sb [sb] READ  #28: EXPECTED data=0xb5  ACTUAL data=0xb5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 838000: uvm_test_top.env.sb [sb] READ  #29: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 848000: uvm_test_top.env.sb [sb] READ  #30: EXPECTED data=0xd7  ACTUAL data=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 858000: uvm_test_top.env.sb [sb] READ  #31: EXPECTED data=0xcc  ACTUAL data=0xcc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 868000: uvm_test_top.env.sb [sb] READ  #32: EXPECTED data=0x79  ACTUAL data=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 878000: uvm_test_top.env.sb [sb] READ  #33: EXPECTED data=0xf5  ACTUAL data=0xf5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 888000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 898000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 908000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 915000: uvm_test_top.env.sb [sb] WRITE #34: data=0xc7 accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 918000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 925000: uvm_test_top.env.sb [sb] WRITE #35: data=0xe9 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 928000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 935000: uvm_test_top.env.sb [sb] WRITE #36: data=0xbb accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 938000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 948000: uvm_test_top.env.sb [sb] READ  #34: EXPECTED data=0xc7  ACTUAL data=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 958000: uvm_test_top.env.sb [sb] READ  #35: EXPECTED data=0xe9  ACTUAL data=0xe9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 968000: uvm_test_top.env.sb [sb] READ  #36: EXPECTED data=0xbb  ACTUAL data=0xbb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 978000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 988000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 998000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1008000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1018000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1025000: uvm_test_top.env.sb [sb] WRITE #37: data=0x05 accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1028000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1038000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1045000: uvm_test_top.env.sb [sb] WRITE #38: data=0x09 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1048000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1055000: uvm_test_top.env.sb [sb] WRITE #39: data=0xd7 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1058000: uvm_test_top.env.sb [sb] READ  #37: EXPECTED data=0x05  ACTUAL data=0x05  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1068000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1078000: uvm_test_top.env.sb [sb] READ  #38: EXPECTED data=0x09  ACTUAL data=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1088000: uvm_test_top.env.sb [sb] READ  #39: EXPECTED data=0xd7  ACTUAL data=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1095000: uvm_test_top.env.sb [sb] WRITE #40: data=0xba accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1098000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1108000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1118000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1128000: uvm_test_top.env.sb [sb] READ  #40: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1138000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 1138000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=80 prob=30%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1148000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1158000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1165000: uvm_test_top.env.sb [sb] WRITE #41: data=0x75 accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1168000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1195000: uvm_test_top.env.sb [sb] WRITE #42: data=0xc5 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1198000: uvm_test_top.env.sb [sb] READ  #41: EXPECTED data=0x75  ACTUAL data=0x75  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1205000: uvm_test_top.env.sb [sb] WRITE #43: data=0x13 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1215000: uvm_test_top.env.sb [sb] WRITE #44: data=0x1d accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1218000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1255000: uvm_test_top.env.sb [sb] WRITE #45: data=0xb0 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1275000: uvm_test_top.env.sb [sb] WRITE #46: data=0xb8 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1305000: uvm_test_top.env.sb [sb] WRITE #47: data=0xfb accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1308000: uvm_test_top.env.sb [sb] READ  #42: EXPECTED data=0xc5  ACTUAL data=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1318000: uvm_test_top.env.sb [sb] READ  #43: EXPECTED data=0x13  ACTUAL data=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1328000: uvm_test_top.env.sb [sb] READ  #44: EXPECTED data=0x1d  ACTUAL data=0x1d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1355000: uvm_test_top.env.sb [sb] WRITE #48: data=0xef accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1368000: uvm_test_top.env.sb [sb] READ  #45: EXPECTED data=0xb0  ACTUAL data=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1388000: uvm_test_top.env.sb [sb] READ  #46: EXPECTED data=0xb8  ACTUAL data=0xb8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1408000: uvm_test_top.env.sb [sb] READ  #47: EXPECTED data=0xfb  ACTUAL data=0xfb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1415000: uvm_test_top.env.sb [sb] WRITE #49: data=0xef accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1445000: uvm_test_top.env.sb [sb] WRITE #50: data=0x50 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1485000: uvm_test_top.env.sb [sb] WRITE #51: data=0x43 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1525000: uvm_test_top.env.sb [sb] WRITE #52: data=0x82 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1545000: uvm_test_top.env.sb [sb] WRITE #53: data=0xc2 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 1545000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=20 prob=0%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1608000: uvm_test_top.env.sb [sb] READ  #48: EXPECTED data=0xef  ACTUAL data=0xef  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1618000: uvm_test_top.env.sb [sb] READ  #49: EXPECTED data=0xef  ACTUAL data=0xef  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1668000: uvm_test_top.env.sb [sb] READ  #50: EXPECTED data=0x50  ACTUAL data=0x50  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1688000: uvm_test_top.env.sb [sb] READ  #51: EXPECTED data=0x43  ACTUAL data=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1718000: uvm_test_top.env.sb [sb] READ  #52: EXPECTED data=0x82  ACTUAL data=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1738000: uvm_test_top.env.sb [sb] READ  #53: EXPECTED data=0xc2  ACTUAL data=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 1745000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=100 prob=60%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1765000: uvm_test_top.env.sb [sb] WRITE #54: data=0x9c accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1768000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1775000: uvm_test_top.env.sb [sb] WRITE #55: data=0xad accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1785000: uvm_test_top.env.sb [sb] WRITE #56: data=0x39 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1788000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1808000: uvm_test_top.env.sb [sb] READ  #54: EXPECTED data=0x9c  ACTUAL data=0x9c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1815000: uvm_test_top.env.sb [sb] WRITE #57: data=0x9e accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1825000: uvm_test_top.env.sb [sb] WRITE #58: data=0xd9 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1828000: uvm_test_top.env.sb [sb] READ  #55: EXPECTED data=0xad  ACTUAL data=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1835000: uvm_test_top.env.sb [sb] WRITE #59: data=0xfe accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1838000: uvm_test_top.env.sb [sb] READ  #56: EXPECTED data=0x39  ACTUAL data=0x39  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1845000: uvm_test_top.env.sb [sb] WRITE #60: data=0xea accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1858000: uvm_test_top.env.sb [sb] READ  #57: EXPECTED data=0x9e  ACTUAL data=0x9e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1868000: uvm_test_top.env.sb [sb] READ  #58: EXPECTED data=0xd9  ACTUAL data=0xd9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1875000: uvm_test_top.env.sb [sb] WRITE #61: data=0xa1 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1878000: uvm_test_top.env.sb [sb] READ  #59: EXPECTED data=0xfe  ACTUAL data=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1885000: uvm_test_top.env.sb [sb] WRITE #62: data=0xb6 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1888000: uvm_test_top.env.sb [sb] READ  #60: EXPECTED data=0xea  ACTUAL data=0xea  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1915000: uvm_test_top.env.sb [sb] WRITE #63: data=0x68 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1918000: uvm_test_top.env.sb [sb] READ  #61: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1925000: uvm_test_top.env.sb [sb] WRITE #64: data=0x52 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1935000: uvm_test_top.env.sb [sb] WRITE #65: data=0x65 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 1938000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=40 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1945000: uvm_test_top.env.sb [sb] WRITE #66: data=0x34 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1948000: uvm_test_top.env.sb [sb] READ  #62: EXPECTED data=0xb6  ACTUAL data=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1955000: uvm_test_top.env.sb [sb] WRITE #67: data=0x06 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1958000: uvm_test_top.env.sb [sb] READ  #63: EXPECTED data=0x68  ACTUAL data=0x68  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1968000: uvm_test_top.env.sb [sb] READ  #64: EXPECTED data=0x52  ACTUAL data=0x52  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1975000: uvm_test_top.env.sb [sb] WRITE #68: data=0x40 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1978000: uvm_test_top.env.sb [sb] READ  #65: EXPECTED data=0x65  ACTUAL data=0x65  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1985000: uvm_test_top.env.sb [sb] WRITE #69: data=0xd1 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1988000: uvm_test_top.env.sb [sb] READ  #66: EXPECTED data=0x34  ACTUAL data=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 1995000: uvm_test_top.env.sb [sb] WRITE #70: data=0xaa accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 1998000: uvm_test_top.env.sb [sb] READ  #67: EXPECTED data=0x06  ACTUAL data=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2005000: uvm_test_top.env.sb [sb] WRITE #71: data=0xc8 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2008000: uvm_test_top.env.sb [sb] READ  #68: EXPECTED data=0x40  ACTUAL data=0x40  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2018000: uvm_test_top.env.sb [sb] READ  #69: EXPECTED data=0xd1  ACTUAL data=0xd1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2028000: uvm_test_top.env.sb [sb] READ  #70: EXPECTED data=0xaa  ACTUAL data=0xaa  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2035000: uvm_test_top.env.sb [sb] WRITE #72: data=0x90 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2038000: uvm_test_top.env.sb [sb] READ  #71: EXPECTED data=0xc8  ACTUAL data=0xc8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2045000: uvm_test_top.env.sb [sb] WRITE #73: data=0x55 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2048000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2058000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2068000: uvm_test_top.env.sb [sb] READ  #72: EXPECTED data=0x90  ACTUAL data=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2078000: uvm_test_top.env.sb [sb] READ  #73: EXPECTED data=0x55  ACTUAL data=0x55  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2085000: uvm_test_top.env.sb [sb] WRITE #74: data=0x6c accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2088000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2095000: uvm_test_top.env.sb [sb] WRITE #75: data=0x8f accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2098000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2108000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2118000: uvm_test_top.env.sb [sb] READ  #74: EXPECTED data=0x6c  ACTUAL data=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2128000: uvm_test_top.env.sb [sb] READ  #75: EXPECTED data=0x8f  ACTUAL data=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2138000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2148000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2158000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2165000: uvm_test_top.env.sb [sb] WRITE #76: data=0x00 accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2168000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2178000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2185000: uvm_test_top.env.sb [sb] WRITE #77: data=0x9a accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2188000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2198000: uvm_test_top.env.sb [sb] READ  #76: EXPECTED data=0x00  ACTUAL data=0x00  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2208000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2215000: uvm_test_top.env.sb [sb] WRITE #78: data=0x60 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2218000: uvm_test_top.env.sb [sb] READ  #77: EXPECTED data=0x9a  ACTUAL data=0x9a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2225000: uvm_test_top.env.sb [sb] WRITE #79: data=0x32 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2228000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2238000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2245000: uvm_test_top.env.sb [sb] WRITE #80: data=0x0c accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2248000: uvm_test_top.env.sb [sb] READ  #78: EXPECTED data=0x60  ACTUAL data=0x60  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2258000: uvm_test_top.env.sb [sb] READ  #79: EXPECTED data=0x32  ACTUAL data=0x32  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2265000: uvm_test_top.env.sb [sb] WRITE #81: data=0x57 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2268000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2275000: uvm_test_top.env.sb [sb] WRITE #82: data=0x58 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2278000: uvm_test_top.env.sb [sb] READ  #80: EXPECTED data=0x0c  ACTUAL data=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2288000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2298000: uvm_test_top.env.sb [sb] READ  #81: EXPECTED data=0x57  ACTUAL data=0x57  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2308000: uvm_test_top.env.sb [sb] READ  #82: EXPECTED data=0x58  ACTUAL data=0x58  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2315000: uvm_test_top.env.sb [sb] WRITE #83: data=0x84 accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2318000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2328000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2338000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 2338000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=100 prob=60%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2345000: uvm_test_top.env.sb [sb] WRITE #84: data=0x48 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2348000: uvm_test_top.env.sb [sb] READ  #83: EXPECTED data=0x84  ACTUAL data=0x84  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2355000: uvm_test_top.env.sb [sb] WRITE #85: data=0x22 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2365000: uvm_test_top.env.sb [sb] WRITE #86: data=0x3f accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2375000: uvm_test_top.env.sb [sb] WRITE #87: data=0xa1 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2378000: uvm_test_top.env.sb [sb] READ  #84: EXPECTED data=0x48  ACTUAL data=0x48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2398000: uvm_test_top.env.sb [sb] READ  #85: EXPECTED data=0x22  ACTUAL data=0x22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2405000: uvm_test_top.env.sb [sb] WRITE #88: data=0xbb accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2408000: uvm_test_top.env.sb [sb] READ  #86: EXPECTED data=0x3f  ACTUAL data=0x3f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2415000: uvm_test_top.env.sb [sb] WRITE #89: data=0x34 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2425000: uvm_test_top.env.sb [sb] WRITE #90: data=0x8c accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2428000: uvm_test_top.env.sb [sb] READ  #87: EXPECTED data=0xa1  ACTUAL data=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2445000: uvm_test_top.env.sb [sb] WRITE #91: data=0x85 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2448000: uvm_test_top.env.sb [sb] READ  #88: EXPECTED data=0xbb  ACTUAL data=0xbb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2455000: uvm_test_top.env.sb [sb] WRITE #92: data=0x8b accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2458000: uvm_test_top.env.sb [sb] READ  #89: EXPECTED data=0x34  ACTUAL data=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2468000: uvm_test_top.env.sb [sb] READ  #90: EXPECTED data=0x8c  ACTUAL data=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2478000: uvm_test_top.env.sb [sb] READ  #91: EXPECTED data=0x85  ACTUAL data=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2485000: uvm_test_top.env.sb [sb] WRITE #93: data=0xb7 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2495000: uvm_test_top.env.sb [sb] WRITE #94: data=0x4d accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2508000: uvm_test_top.env.sb [sb] READ  #92: EXPECTED data=0x8b  ACTUAL data=0x8b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2525000: uvm_test_top.env.sb [sb] WRITE #95: data=0xd9 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2528000: uvm_test_top.env.sb [sb] READ  #93: EXPECTED data=0xb7  ACTUAL data=0xb7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2535000: uvm_test_top.env.sb [sb] WRITE #96: data=0x9f accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2545000: uvm_test_top.env.sb [sb] WRITE #97: data=0xba accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2548000: uvm_test_top.env.sb [sb] READ  #94: EXPECTED data=0x4d  ACTUAL data=0x4d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2555000: uvm_test_top.env.sb [sb] WRITE #98: data=0xb9 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2558000: uvm_test_top.env.sb [sb] READ  #95: EXPECTED data=0xd9  ACTUAL data=0xd9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2565000: uvm_test_top.env.sb [sb] WRITE #99: data=0x0a accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2568000: uvm_test_top.env.sb [sb] READ  #96: EXPECTED data=0x9f  ACTUAL data=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2578000: uvm_test_top.env.sb [sb] READ  #97: EXPECTED data=0xba  ACTUAL data=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2585000: uvm_test_top.env.sb [sb] WRITE #100: data=0x21 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2615000: uvm_test_top.env.sb [sb] WRITE #101: data=0x48 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2618000: uvm_test_top.env.sb [sb] READ  #98: EXPECTED data=0xb9  ACTUAL data=0xb9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2625000: uvm_test_top.env.sb [sb] WRITE #102: data=0xbf accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2628000: uvm_test_top.env.sb [sb] READ  #99: EXPECTED data=0x0a  ACTUAL data=0x0a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2638000: uvm_test_top.env.sb [sb] READ  #100: EXPECTED data=0x21  ACTUAL data=0x21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2648000: uvm_test_top.env.sb [sb] READ  #101: EXPECTED data=0x48  ACTUAL data=0x48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2655000: uvm_test_top.env.sb [sb] WRITE #103: data=0x69 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2668000: uvm_test_top.env.sb [sb] READ  #102: EXPECTED data=0xbf  ACTUAL data=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2675000: uvm_test_top.env.sb [sb] WRITE #104: data=0x0e accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2678000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2705000: uvm_test_top.env.sb [sb] WRITE #105: data=0x6f accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2708000: uvm_test_top.env.sb [sb] READ  #103: EXPECTED data=0x69  ACTUAL data=0x69  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2718000: uvm_test_top.env.sb [sb] READ  #104: EXPECTED data=0x0e  ACTUAL data=0x0e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2725000: uvm_test_top.env.sb [sb] WRITE #106: data=0x91 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2728000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2738000: uvm_test_top.env.sb [sb] READ  #105: EXPECTED data=0x6f  ACTUAL data=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2745000: uvm_test_top.env.sb [sb] WRITE #107: data=0x30 accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 2745000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2748000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2755000: uvm_test_top.env.sb [sb] WRITE #108: data=0xcd accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2758000: uvm_test_top.env.sb [sb] READ  #106: EXPECTED data=0x91  ACTUAL data=0x91  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2765000: uvm_test_top.env.sb [sb] WRITE #109: data=0xca accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2768000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2775000: uvm_test_top.env.sb [sb] WRITE #110: data=0x43 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2778000: uvm_test_top.env.sb [sb] READ  #107: EXPECTED data=0x30  ACTUAL data=0x30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2785000: uvm_test_top.env.sb [sb] WRITE #111: data=0x9a accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2795000: uvm_test_top.env.sb [sb] WRITE #112: data=0x25 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2798000: uvm_test_top.env.sb [sb] READ  #108: EXPECTED data=0xcd  ACTUAL data=0xcd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2805000: uvm_test_top.env.sb [sb] WRITE #113: data=0x5b accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2808000: uvm_test_top.env.sb [sb] READ  #109: EXPECTED data=0xca  ACTUAL data=0xca  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2815000: uvm_test_top.env.sb [sb] WRITE #114: data=0x2d accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2818000: uvm_test_top.env.sb [sb] READ  #110: EXPECTED data=0x43  ACTUAL data=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2825000: uvm_test_top.env.sb [sb] WRITE #115: data=0x14 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2835000: uvm_test_top.env.sb [sb] WRITE #116: data=0xff accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2838000: uvm_test_top.env.sb [sb] READ  #111: EXPECTED data=0x9a  ACTUAL data=0x9a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2845000: uvm_test_top.env.sb [sb] WRITE #117: data=0xe3 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2848000: uvm_test_top.env.sb [sb] READ  #112: EXPECTED data=0x25  ACTUAL data=0x25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2855000: uvm_test_top.env.sb [sb] WRITE #118: data=0xd8 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2858000: uvm_test_top.env.sb [sb] READ  #113: EXPECTED data=0x5b  ACTUAL data=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2865000: uvm_test_top.env.sb [sb] WRITE #119: data=0x5c accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2868000: uvm_test_top.env.sb [sb] READ  #114: EXPECTED data=0x2d  ACTUAL data=0x2d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2875000: uvm_test_top.env.sb [sb] WRITE #120: data=0xcb accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2878000: uvm_test_top.env.sb [sb] READ  #115: EXPECTED data=0x14  ACTUAL data=0x14  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2885000: uvm_test_top.env.sb [sb] WRITE #121: data=0x82 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2888000: uvm_test_top.env.sb [sb] READ  #116: EXPECTED data=0xff  ACTUAL data=0xff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2895000: uvm_test_top.env.sb [sb] WRITE #122: data=0x53 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2898000: uvm_test_top.env.sb [sb] READ  #117: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2905000: uvm_test_top.env.sb [sb] WRITE #123: data=0x6e accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2908000: uvm_test_top.env.sb [sb] READ  #118: EXPECTED data=0xd8  ACTUAL data=0xd8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2915000: uvm_test_top.env.sb [sb] WRITE #124: data=0x01 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2925000: uvm_test_top.env.sb [sb] WRITE #125: data=0x01 accepted, FIFO holds 7 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2935000: uvm_test_top.env.sb [sb] WRITE #126: data=0x6a accepted, FIFO holds 8 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2938000: uvm_test_top.env.sb [sb] READ  #119: EXPECTED data=0x5c  ACTUAL data=0x5c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2945000: uvm_test_top.env.sb [sb] WRITE #127: data=0x9d accepted, FIFO holds 8 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2955000: uvm_test_top.env.sb [sb] WRITE #128: data=0xfb accepted, FIFO holds 9 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2965000: uvm_test_top.env.sb [sb] WRITE #129: data=0x18 accepted, FIFO holds 10 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2968000: uvm_test_top.env.sb [sb] READ  #120: EXPECTED data=0xcb  ACTUAL data=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2975000: uvm_test_top.env.sb [sb] WRITE #130: data=0xf3 accepted, FIFO holds 10 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2985000: uvm_test_top.env.sb [sb] WRITE #131: data=0xb8 accepted, FIFO holds 11 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 2988000: uvm_test_top.env.sb [sb] READ  #121: EXPECTED data=0x82  ACTUAL data=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 2995000: uvm_test_top.env.sb [sb] WRITE #132: data=0xfb accepted, FIFO holds 11 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3005000: uvm_test_top.env.sb [sb] WRITE #133: data=0xc5 accepted, FIFO holds 12 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3008000: uvm_test_top.env.sb [sb] READ  #122: EXPECTED data=0x53  ACTUAL data=0x53  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3015000: uvm_test_top.env.sb [sb] WRITE #134: data=0x5c accepted, FIFO holds 12 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3025000: uvm_test_top.env.sb [sb] WRITE #135: data=0x13 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3028000: uvm_test_top.env.sb [sb] READ  #123: EXPECTED data=0x6e  ACTUAL data=0x6e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3035000: uvm_test_top.env.sb [sb] WRITE #136: data=0xc7 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3038000: uvm_test_top.env.sb [sb] READ  #124: EXPECTED data=0x01  ACTUAL data=0x01  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3045000: uvm_test_top.env.sb [sb] WRITE #137: data=0x82 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3048000: uvm_test_top.env.sb [sb] READ  #125: EXPECTED data=0x01  ACTUAL data=0x01  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3055000: uvm_test_top.env.sb [sb] WRITE #138: data=0x3b accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3058000: uvm_test_top.env.sb [sb] READ  #126: EXPECTED data=0x6a  ACTUAL data=0x6a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3065000: uvm_test_top.env.sb [sb] WRITE #139: data=0x6c accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3075000: uvm_test_top.env.sb [sb] WRITE #140: data=0xde accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3085000: uvm_test_top.env.sb [sb] WRITE #141: data=0x9c accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3088000: uvm_test_top.env.sb [sb] READ  #127: EXPECTED data=0x9d  ACTUAL data=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3095000: uvm_test_top.env.sb [sb] WRITE #142: data=0x96 accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3105000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3f, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3115000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xaa, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3125000: uvm_test_top.env.sb [sb] WRITE #143: data=0xd7 accepted, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3128000: uvm_test_top.env.sb [sb] READ  #128: EXPECTED data=0xfb  ACTUAL data=0xfb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3135000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x04, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3138000: uvm_test_top.env.sb [sb] READ  #129: EXPECTED data=0x18  ACTUAL data=0x18  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3145000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1f, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3148000: uvm_test_top.env.sb [sb] READ  #130: EXPECTED data=0xf3  ACTUAL data=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3155000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd8, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3165000: uvm_test_top.env.sb [sb] WRITE #144: data=0xf2 accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3175000: uvm_test_top.env.sb [sb] WRITE #145: data=0xc9 accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3178000: uvm_test_top.env.sb [sb] READ  #131: EXPECTED data=0xb8  ACTUAL data=0xb8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3185000: uvm_test_top.env.sb [sb] WRITE #146: data=0x0e accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3188000: uvm_test_top.env.sb [sb] READ  #132: EXPECTED data=0xfb  ACTUAL data=0xfb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3195000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x2f, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3198000: uvm_test_top.env.sb [sb] READ  #133: EXPECTED data=0xc5  ACTUAL data=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3205000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5f, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3215000: uvm_test_top.env.sb [sb] WRITE #147: data=0xbf accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3218000: uvm_test_top.env.sb [sb] READ  #134: EXPECTED data=0x5c  ACTUAL data=0x5c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3225000: uvm_test_top.env.sb [sb] WRITE #148: data=0x57 accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3228000: uvm_test_top.env.sb [sb] READ  #135: EXPECTED data=0x13  ACTUAL data=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3235000: uvm_test_top.env.sb [sb] WRITE #149: data=0xbe accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3245000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc9, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3248000: uvm_test_top.env.sb [sb] READ  #136: EXPECTED data=0xc7  ACTUAL data=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3255000: uvm_test_top.env.sb [sb] WRITE #150: data=0xf6 accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3258000: uvm_test_top.env.sb [sb] READ  #137: EXPECTED data=0x82  ACTUAL data=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3265000: uvm_test_top.env.sb [sb] WRITE #151: data=0xe5 accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3268000: uvm_test_top.env.sb [sb] READ  #138: EXPECTED data=0x3b  ACTUAL data=0x3b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3275000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x94, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3278000: uvm_test_top.env.sb [sb] READ  #139: EXPECTED data=0x6c  ACTUAL data=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3285000: uvm_test_top.env.sb [sb] WRITE #152: data=0x63 accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3288000: uvm_test_top.env.sb [sb] READ  #140: EXPECTED data=0xde  ACTUAL data=0xde  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3295000: uvm_test_top.env.sb [sb] WRITE #153: data=0x8e accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3305000: uvm_test_top.env.sb [sb] WRITE #154: data=0xab accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3308000: uvm_test_top.env.sb [sb] READ  #141: EXPECTED data=0x9c  ACTUAL data=0x9c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3315000: uvm_test_top.env.sb [sb] WRITE #155: data=0x3c accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3325000: uvm_test_top.env.sb [sb] WRITE #156: data=0x38 accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3335000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa7, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3338000: uvm_test_top.env.sb [sb] READ  #142: EXPECTED data=0x96  ACTUAL data=0x96  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 3338000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=30 prob=0%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3345000: uvm_test_top.env.sb [sb] WRITE #157: data=0xfb accepted, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 3345000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=60 prob=10%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3355000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd6, FIFO holds 15 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3485000: uvm_test_top.env.sb [sb] WRITE #158: data=0x71 accepted, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3565000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x13, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3605000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf8, FIFO holds 16 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 3638000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3658000: uvm_test_top.env.sb [sb] READ  #143: EXPECTED data=0xd7  ACTUAL data=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3668000: uvm_test_top.env.sb [sb] READ  #144: EXPECTED data=0xf2  ACTUAL data=0xf2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3678000: uvm_test_top.env.sb [sb] READ  #145: EXPECTED data=0xc9  ACTUAL data=0xc9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3688000: uvm_test_top.env.sb [sb] READ  #146: EXPECTED data=0x0e  ACTUAL data=0x0e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3698000: uvm_test_top.env.sb [sb] READ  #147: EXPECTED data=0xbf  ACTUAL data=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3708000: uvm_test_top.env.sb [sb] READ  #148: EXPECTED data=0x57  ACTUAL data=0x57  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3715000: uvm_test_top.env.sb [sb] WRITE #159: data=0x30 accepted, FIFO holds 11 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3718000: uvm_test_top.env.sb [sb] READ  #149: EXPECTED data=0xbe  ACTUAL data=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3725000: uvm_test_top.env.sb [sb] WRITE #160: data=0x09 accepted, FIFO holds 11 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3728000: uvm_test_top.env.sb [sb] READ  #150: EXPECTED data=0xf6  ACTUAL data=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3738000: uvm_test_top.env.sb [sb] READ  #151: EXPECTED data=0xe5  ACTUAL data=0xe5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3748000: uvm_test_top.env.sb [sb] READ  #152: EXPECTED data=0x63  ACTUAL data=0x63  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3758000: uvm_test_top.env.sb [sb] READ  #153: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3768000: uvm_test_top.env.sb [sb] READ  #154: EXPECTED data=0xab  ACTUAL data=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3778000: uvm_test_top.env.sb [sb] READ  #155: EXPECTED data=0x3c  ACTUAL data=0x3c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3788000: uvm_test_top.env.sb [sb] READ  #156: EXPECTED data=0x38  ACTUAL data=0x38  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3795000: uvm_test_top.env.sb [sb] WRITE #161: data=0xef accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3798000: uvm_test_top.env.sb [sb] READ  #157: EXPECTED data=0xfb  ACTUAL data=0xfb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3808000: uvm_test_top.env.sb [sb] READ  #158: EXPECTED data=0x71  ACTUAL data=0x71  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3818000: uvm_test_top.env.sb [sb] READ  #159: EXPECTED data=0x30  ACTUAL data=0x30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3828000: uvm_test_top.env.sb [sb] READ  #160: EXPECTED data=0x09  ACTUAL data=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3838000: uvm_test_top.env.sb [sb] READ  #161: EXPECTED data=0xef  ACTUAL data=0xef  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3848000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3858000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3868000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3875000: uvm_test_top.env.sb [sb] WRITE #162: data=0xf8 accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3878000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3888000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3898000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3908000: uvm_test_top.env.sb [sb] READ  #162: EXPECTED data=0xf8  ACTUAL data=0xf8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3918000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3928000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3938000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3945000: uvm_test_top.env.sb [sb] WRITE #163: data=0x3c accepted, FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 3945000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=40 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3948000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3958000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 1 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3965000: uvm_test_top.env.sb [sb] WRITE #164: data=0xfd accepted, FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3968000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 2 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3975000: uvm_test_top.env.sb [sb] WRITE #165: data=0x34 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3978000: uvm_test_top.env.sb [sb] READ  #163: EXPECTED data=0x3c  ACTUAL data=0x3c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3985000: uvm_test_top.env.sb [sb] WRITE #166: data=0x70 accepted, FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3988000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 3 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 3995000: uvm_test_top.env.sb [sb] WRITE #167: data=0xd2 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 3998000: uvm_test_top.env.sb [sb] READ  #164: EXPECTED data=0xfd  ACTUAL data=0xfd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4005000: uvm_test_top.env.sb [sb] WRITE #168: data=0x5a accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4008000: uvm_test_top.env.sb [sb] READ  #165: EXPECTED data=0x34  ACTUAL data=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4015000: uvm_test_top.env.sb [sb] WRITE #169: data=0x11 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4018000: uvm_test_top.env.sb [sb] READ  #166: EXPECTED data=0x70  ACTUAL data=0x70  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4025000: uvm_test_top.env.sb [sb] WRITE #170: data=0x25 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4028000: uvm_test_top.env.sb [sb] READ  #167: EXPECTED data=0xd2  ACTUAL data=0xd2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4035000: uvm_test_top.env.sb [sb] WRITE #171: data=0x6a accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4038000: uvm_test_top.env.sb [sb] READ  #168: EXPECTED data=0x5a  ACTUAL data=0x5a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4045000: uvm_test_top.env.sb [sb] WRITE #172: data=0xe8 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4048000: uvm_test_top.env.sb [sb] READ  #169: EXPECTED data=0x11  ACTUAL data=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4055000: uvm_test_top.env.sb [sb] WRITE #173: data=0x33 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4058000: uvm_test_top.env.sb [sb] READ  #170: EXPECTED data=0x25  ACTUAL data=0x25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4065000: uvm_test_top.env.sb [sb] WRITE #174: data=0x53 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4068000: uvm_test_top.env.sb [sb] READ  #171: EXPECTED data=0x6a  ACTUAL data=0x6a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4075000: uvm_test_top.env.sb [sb] WRITE #175: data=0x7a accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4078000: uvm_test_top.env.sb [sb] READ  #172: EXPECTED data=0xe8  ACTUAL data=0xe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4085000: uvm_test_top.env.sb [sb] WRITE #176: data=0x05 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4088000: uvm_test_top.env.sb [sb] READ  #173: EXPECTED data=0x33  ACTUAL data=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4095000: uvm_test_top.env.sb [sb] WRITE #177: data=0x3d accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4098000: uvm_test_top.env.sb [sb] READ  #174: EXPECTED data=0x53  ACTUAL data=0x53  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4105000: uvm_test_top.env.sb [sb] WRITE #178: data=0xe6 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4108000: uvm_test_top.env.sb [sb] READ  #175: EXPECTED data=0x7a  ACTUAL data=0x7a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4115000: uvm_test_top.env.sb [sb] WRITE #179: data=0x69 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4118000: uvm_test_top.env.sb [sb] READ  #176: EXPECTED data=0x05  ACTUAL data=0x05  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4125000: uvm_test_top.env.sb [sb] WRITE #180: data=0x1f accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4128000: uvm_test_top.env.sb [sb] READ  #177: EXPECTED data=0x3d  ACTUAL data=0x3d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4135000: uvm_test_top.env.sb [sb] WRITE #181: data=0xa4 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4138000: uvm_test_top.env.sb [sb] READ  #178: EXPECTED data=0xe6  ACTUAL data=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4145000: uvm_test_top.env.sb [sb] WRITE #182: data=0x51 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4148000: uvm_test_top.env.sb [sb] READ  #179: EXPECTED data=0x69  ACTUAL data=0x69  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4155000: uvm_test_top.env.sb [sb] WRITE #183: data=0x55 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4158000: uvm_test_top.env.sb [sb] READ  #180: EXPECTED data=0x1f  ACTUAL data=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4165000: uvm_test_top.env.sb [sb] WRITE #184: data=0xac accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4168000: uvm_test_top.env.sb [sb] READ  #181: EXPECTED data=0xa4  ACTUAL data=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4175000: uvm_test_top.env.sb [sb] WRITE #185: data=0x1d accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4178000: uvm_test_top.env.sb [sb] READ  #182: EXPECTED data=0x51  ACTUAL data=0x51  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4185000: uvm_test_top.env.sb [sb] WRITE #186: data=0xc4 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4188000: uvm_test_top.env.sb [sb] READ  #183: EXPECTED data=0x55  ACTUAL data=0x55  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4195000: uvm_test_top.env.sb [sb] WRITE #187: data=0x7e accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4198000: uvm_test_top.env.sb [sb] READ  #184: EXPECTED data=0xac  ACTUAL data=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4205000: uvm_test_top.env.sb [sb] WRITE #188: data=0x94 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4208000: uvm_test_top.env.sb [sb] READ  #185: EXPECTED data=0x1d  ACTUAL data=0x1d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4215000: uvm_test_top.env.sb [sb] WRITE #189: data=0x57 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4218000: uvm_test_top.env.sb [sb] READ  #186: EXPECTED data=0xc4  ACTUAL data=0xc4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4225000: uvm_test_top.env.sb [sb] WRITE #190: data=0x50 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4228000: uvm_test_top.env.sb [sb] READ  #187: EXPECTED data=0x7e  ACTUAL data=0x7e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4235000: uvm_test_top.env.sb [sb] WRITE #191: data=0xe3 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4238000: uvm_test_top.env.sb [sb] READ  #188: EXPECTED data=0x94  ACTUAL data=0x94  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4245000: uvm_test_top.env.sb [sb] WRITE #192: data=0x6c accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4248000: uvm_test_top.env.sb [sb] READ  #189: EXPECTED data=0x57  ACTUAL data=0x57  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4255000: uvm_test_top.env.sb [sb] WRITE #193: data=0x46 accepted, FIFO holds 4 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4265000: uvm_test_top.env.sb [sb] WRITE #194: data=0x90 accepted, FIFO holds 5 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4275000: uvm_test_top.env.sb [sb] WRITE #195: data=0xc7 accepted, FIFO holds 6 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4285000: uvm_test_top.env.sb [sb] WRITE #196: data=0xb2 accepted, FIFO holds 7 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4295000: uvm_test_top.env.sb [sb] WRITE #197: data=0x30 accepted, FIFO holds 8 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4305000: uvm_test_top.env.sb [sb] WRITE #198: data=0x97 accepted, FIFO holds 9 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4315000: uvm_test_top.env.sb [sb] WRITE #199: data=0x85 accepted, FIFO holds 10 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4325000: uvm_test_top.env.sb [sb] WRITE #200: data=0x55 accepted, FIFO holds 11 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4335000: uvm_test_top.env.sb [sb] WRITE #201: data=0xc7 accepted, FIFO holds 12 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4345000: uvm_test_top.env.sb [sb] WRITE #202: data=0x8e accepted, FIFO holds 13 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 4348000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=150 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(73) @ 4355000: uvm_test_top.env.sb [sb] WRITE #203: data=0x95 accepted, FIFO holds 14 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4368000: uvm_test_top.env.sb [sb] READ  #190: EXPECTED data=0x50  ACTUAL data=0x50  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4378000: uvm_test_top.env.sb [sb] READ  #191: EXPECTED data=0xe3  ACTUAL data=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4388000: uvm_test_top.env.sb [sb] READ  #192: EXPECTED data=0x6c  ACTUAL data=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4398000: uvm_test_top.env.sb [sb] READ  #193: EXPECTED data=0x46  ACTUAL data=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4408000: uvm_test_top.env.sb [sb] READ  #194: EXPECTED data=0x90  ACTUAL data=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4418000: uvm_test_top.env.sb [sb] READ  #195: EXPECTED data=0xc7  ACTUAL data=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4428000: uvm_test_top.env.sb [sb] READ  #196: EXPECTED data=0xb2  ACTUAL data=0xb2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4438000: uvm_test_top.env.sb [sb] READ  #197: EXPECTED data=0x30  ACTUAL data=0x30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4448000: uvm_test_top.env.sb [sb] READ  #198: EXPECTED data=0x97  ACTUAL data=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4458000: uvm_test_top.env.sb [sb] READ  #199: EXPECTED data=0x85  ACTUAL data=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4468000: uvm_test_top.env.sb [sb] READ  #200: EXPECTED data=0x55  ACTUAL data=0x55  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4478000: uvm_test_top.env.sb [sb] READ  #201: EXPECTED data=0xc7  ACTUAL data=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4488000: uvm_test_top.env.sb [sb] READ  #202: EXPECTED data=0x8e  ACTUAL data=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(107) @ 4498000: uvm_test_top.env.sb [sb] READ  #203: EXPECTED data=0x95  ACTUAL data=0x95  MATCHED
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4508000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4518000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4528000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4538000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4548000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4558000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4568000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4578000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4588000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4598000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4608000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4618000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4628000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4638000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4648000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4658000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4668000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4678000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4688000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4698000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4708000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4718000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4728000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4738000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4748000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4758000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4768000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4778000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4788000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4798000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4808000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4818000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4828000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4838000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4848000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4858000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4868000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4878000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4888000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4898000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4908000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4918000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4928000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4938000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4948000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4958000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4968000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4978000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4988000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4998000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5008000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5018000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5028000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5038000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5048000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5058000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5068000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5078000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5088000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5098000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5108000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5118000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5128000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5138000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5148000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5158000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5168000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5178000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5188000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5198000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5208000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5218000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5228000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5238000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5248000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5258000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5268000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5278000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5288000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5298000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5308000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5318000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5328000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5338000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5348000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5358000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5368000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5378000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5388000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5398000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5408000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5418000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5428000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5438000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5448000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5458000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5468000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5478000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5488000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5498000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5508000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5518000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5528000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5538000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5548000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5558000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5568000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5578000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5588000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5598000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5608000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5618000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5628000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5638000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5648000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5658000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5668000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5678000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5688000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5698000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5708000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5718000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5728000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5738000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5748000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5758000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5768000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5778000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5788000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5798000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5808000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5818000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5828000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5838000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5848000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5858000: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 6048000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(135) @ 6048000: uvm_test_top.env.sb [sb] summary: writes=203 reads=203 matched=203 mismatched=0 dropped_writes=40 ignored_reads=197 overflows=0 underflows=0 flag_errors=0 max_words=16 cg_af=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  663
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [rd_driver]     8
+# [sb]   644
+# [wr_driver]     7
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 6048 ns  Iteration: 55  Instance: /top

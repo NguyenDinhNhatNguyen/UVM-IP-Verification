@@ -1,0 +1,944 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=af_demo_test +WR_PERIOD=10 +RD_PERIOD=25 +RD_OFFSET=0 -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.af_cfg_pkg(fast)
+# Loading work.af_tlm_pkg(fast)
+# Loading work.af_seq_pkg(fast)
+# Loading work.af_chk_pkg(fast)
+# Loading work.af_agent_pkg(fast)
+# Loading work.af_env_pkg(fast)
+# Loading work.af_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.afifo_if(fast)
+# Loading work.async_fifo(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1442437318
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test af_demo_test...
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 225000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 225000: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=40 prob=0%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 245000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 255000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 265000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x21, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 275000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc0, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 285000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xfb, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 285000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 295000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbd, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 305000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x04, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 315000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 325000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 335000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x7e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 345000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x66, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 355000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x4e, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 355000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 365000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 375000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x35, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 385000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0f, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 395000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x12, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 405000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3b, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 415000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbd, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 425000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x78, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 425000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 435000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x55, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 445000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x75, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 455000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdd, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 465000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdc, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 475000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 485000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x00, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 495000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x52, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 495000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 505000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 515000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x88, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 525000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x01, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 535000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd5, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 545000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x93, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 555000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x6c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 565000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x80, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 565000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 575000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x93, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 585000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 595000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x28, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 605000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa3, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 615000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbc, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 625000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc8, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 635000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x89, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 635000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 645000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdd, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 655000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x60, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 665000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x7f, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 675000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x83, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 685000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x08, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 695000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x12, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 705000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1f, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 705000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 715000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdc, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 725000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 735000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 745000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xff, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 755000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x28, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 765000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 775000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0f, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 775000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 785000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x50, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 795000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x40, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 805000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 815000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc1, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 825000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x20, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 825000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=80 prob=30%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 835000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf7, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 845000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 875000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x4c, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 915000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 985000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1055000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1095000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x69, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1125000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1145000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x27, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1195000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 1212500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1255000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x60, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1265000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd6, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1265000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1295000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x88, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1315000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb8, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1325000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x25, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1335000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1405000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x50, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1405000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1425000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x65, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1445000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x75, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1465000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb8, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1475000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x7b, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1475000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1495000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x50, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1545000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1595000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xef, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1615000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc8, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1615000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 1625000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=20 prob=0%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1685000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1755000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1825000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 1825000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=100 prob=60%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1845000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1875000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdb, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1895000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd9, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1895000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 1965000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1975000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x36, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1985000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x77, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 1987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 1995000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xfa, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2005000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x50, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2015000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2025000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x60, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2035000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2045000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2055000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x46, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2065000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2105000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x18, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2105000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2125000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xce, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2135000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x04, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2145000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x15, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2165000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x40, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2175000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x66, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2175000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2195000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2205000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x37, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2215000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xcd, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2225000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf6, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2245000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc8, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2245000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2255000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x81, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2265000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x12, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2285000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xaa, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2295000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x06, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2315000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2325000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2345000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x67, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2355000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa1, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2365000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x21, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2385000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2395000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x56, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2415000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x54, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2425000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x74, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2435000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x55, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2445000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x50, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2455000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2465000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdc, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2485000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2495000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x9c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2505000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x44, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2515000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5b, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2525000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc9, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2525000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2545000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x78, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2555000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe2, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2565000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2575000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xad, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2595000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x78, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2595000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2625000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x6f, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2635000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x92, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2665000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2685000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2695000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x89, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2705000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 2712500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=80 prob=30%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2715000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2725000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x05, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2735000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe6, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2735000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2745000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1b, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2755000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xce, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2765000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xea, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2775000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x68, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2785000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xae, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2795000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x14, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2805000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x67, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2805000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2815000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2825000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 2825000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=60 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2845000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x76, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2855000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2865000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x6a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2875000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb3, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2875000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2885000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2895000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2905000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x51, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2915000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x79, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2925000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbb, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2935000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd4, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 2937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2945000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8a, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 2945000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2955000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2965000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2975000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2985000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbb, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 2995000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x90, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3005000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf0, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3015000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0d, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3015000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3025000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x58, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3035000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x36, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3045000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x91, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3055000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x46, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3065000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd7, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3075000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x8d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3085000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x72, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3085000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3095000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x33, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3105000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x91, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3115000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe3, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3125000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x86, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3135000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x09, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3145000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa2, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3155000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x7c, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3155000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3165000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x7a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3175000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc1, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3185000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x74, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3195000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x34, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3205000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3215000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x9f, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3225000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xaf, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3225000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3235000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x29, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3245000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3255000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3265000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x27, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3275000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x2e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3285000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x7d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3295000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdc, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3295000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3305000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3315000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x4d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3325000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x30, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3335000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x23, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3345000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x4b, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3355000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x10, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3365000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb0, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3365000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3375000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xfe, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3385000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xde, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3395000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x38, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3405000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xc6, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3415000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5a, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3425000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xfd, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 3425000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=60 prob=10%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3435000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x11, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3435000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3455000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf0, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3505000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3515000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3575000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3625000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xa2, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3645000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xcc, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3645000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3715000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3785000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3855000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 3887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3925000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 3965000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbb, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 3995000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4005000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(30) @ 4025000: uvm_test_top.env.agent.wr_driver [wr_driver] STIMULUS write phase: cycles=40 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4045000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x72, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4055000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xef, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4065000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x1b, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4065000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4075000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x23, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4085000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x04, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4095000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x36, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4105000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x72, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4115000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x0e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4125000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb9, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4135000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x9e, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4135000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4145000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdc, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4155000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x80, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4165000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd8, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4175000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x80, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4185000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xbf, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4195000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe3, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4205000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x53, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4205000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4215000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5c, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4225000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x3f, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4235000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x97, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4245000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x9e, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4255000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x51, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4265000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x5b, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4275000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf2, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4275000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4285000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x65, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4295000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x94, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4305000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x4d, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4315000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xee, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4325000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x05, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4335000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xee, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4345000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xf7, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4345000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4355000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe5, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4365000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xe6, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4375000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x6f, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4385000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x53, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4395000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xd4, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4405000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x55, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4415000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xdb, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4415000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4425000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0xb3, FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(78) @ 4435000: uvm_test_top.env.sb [sb] WRITE DROPPED (full): data=0x35, FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4485000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4555000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4625000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4695000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 4712500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=40 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4765000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4835000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4905000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 4975000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 4987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5045000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5115000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5185000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5255000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5325000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5395000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5465000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5535000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5605000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5675000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 5712500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=100 prob=60%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5745000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5815000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5885000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 5955000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 5987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6025000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6095000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6165000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6235000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6305000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6375000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6445000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6515000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6585000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6655000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6725000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6795000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6865000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 6935000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 6962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7005000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7075000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7145000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7215000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7285000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7355000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7425000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7495000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7565000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7635000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7705000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7775000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7845000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7915000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 7985000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 7987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8055000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8125000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8195000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 8212500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=30 prob=0%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 8237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8265000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8335000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8405000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8475000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8545000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8615000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8685000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8755000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8825000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8895000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 8962500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=60 prob=100%
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 8965000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9035000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9105000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9175000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9245000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9315000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9385000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9455000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9525000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9595000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9665000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9735000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9805000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9875000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 9945000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 9987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10015000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10085000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10155000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10225000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10295000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10365000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10435000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/agt/af_driver.sv(71) @ 10462500: uvm_test_top.env.agent.rd_driver [rd_driver] STIMULUS read phase: cycles=150 prob=100%
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10505000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10575000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10645000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10715000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10785000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10855000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10925000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 10987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 10995000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11065000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11135000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11205000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11275000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11345000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11415000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11485000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11555000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11625000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11695000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11765000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11835000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11905000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 11975000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 11987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12045000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12115000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12185000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12255000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12325000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12395000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12465000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12535000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12605000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12675000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12745000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12815000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12885000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 12955000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 12987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13025000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13095000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13165000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13235000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13262500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13287500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13305000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13312500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13337500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13362500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13375000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13387500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13412500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13437500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13445000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13462500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13487500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13512500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13515000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13537500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13562500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13585000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13587500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13612500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13637500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13655000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13662500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13687500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13712500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13725000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13737500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13762500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13787500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13795000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13812500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13837500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13862500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13865000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13887500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13912500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 13935000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13937500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13962500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 13987500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14005000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14012500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14037500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14062500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14075000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14087500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14112500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14137500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14145000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14162500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14187500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14212500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14215000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(116) @ 14237500: uvm_test_top.env.sb [sb] READ IGNORED (empty), FIFO holds 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14285000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14355000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14425000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14495000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14565000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14635000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_ERROR D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(55) @ 14705000: uvm_test_top.env.sb [sb] full stayed high for more than 6 write clocks although the FIFO holds only 0 words
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 14712500: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/async_fifo/tb/chk/af_sb.sv(135) @ 14712500: uvm_test_top.env.sb [sb] summary: writes=0 reads=0 matched=0 mismatched=0 dropped_writes=246 ignored_reads=400 overflows=0 underflows=0 flag_errors=207 max_words=0 cg_af=35.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  666
+# UVM_WARNING :    0
+# UVM_ERROR :  207
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [rd_driver]     8
+# [sb]   854
+# [wr_driver]     7
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 14712500 ps  Iteration: 55  Instance: /top

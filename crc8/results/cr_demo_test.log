@@ -1,0 +1,663 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=cr_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.cr_cfg_pkg(fast)
+# Loading work.cr_tlm_pkg(fast)
+# Loading work.cr_seq_pkg(fast)
+# Loading work.cr_chk_pkg(fast)
+# Loading work.cr_agent_pkg(fast)
+# Loading work.cr_env_pkg(fast)
+# Loading work.cr_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.crc_if(fast)
+# Loading work.crc8(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 574086158
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test cr_demo_test...
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 161000: uvm_test_top.env.sb [sb] BYTE #1 (0x31): EXPECTED crc=0x97  ACTUAL crc=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 171000: uvm_test_top.env.sb [sb] BYTE #2 (0x32): EXPECTED crc=0x72  ACTUAL crc=0x72  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 181000: uvm_test_top.env.sb [sb] BYTE #3 (0x33): EXPECTED crc=0xc0  ACTUAL crc=0xc0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 191000: uvm_test_top.env.sb [sb] BYTE #4 (0x34): EXPECTED crc=0xc2  ACTUAL crc=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 201000: uvm_test_top.env.sb [sb] BYTE #5 (0x35): EXPECTED crc=0xcb  ACTUAL crc=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 211000: uvm_test_top.env.sb [sb] BYTE #6 (0x36): EXPECTED crc=0xfd  ACTUAL crc=0xfd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 221000: uvm_test_top.env.sb [sb] BYTE #7 (0x37): EXPECTED crc=0x78  ACTUAL crc=0x78  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 231000: uvm_test_top.env.sb [sb] BYTE #8 (0x38): EXPECTED crc=0xc7  ACTUAL crc=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 241000: uvm_test_top.env.sb [sb] BYTE #9 (0x39): EXPECTED crc=0xf4  ACTUAL crc=0xf4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(81) @ 241000: uvm_test_top.env.sb [sb] STANDARD VECTOR "123456789": catalogue value 0xF4  ACTUAL crc=0xf4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 281000: uvm_test_top.env.sb [sb] BYTE #10 (0x31): EXPECTED crc=0x97  ACTUAL crc=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 311000: uvm_test_top.env.sb [sb] BYTE #11 (0x32): EXPECTED crc=0x72  ACTUAL crc=0x72  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 341000: uvm_test_top.env.sb [sb] BYTE #12 (0x33): EXPECTED crc=0xc0  ACTUAL crc=0xc0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 371000: uvm_test_top.env.sb [sb] BYTE #13 (0x34): EXPECTED crc=0xc2  ACTUAL crc=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 401000: uvm_test_top.env.sb [sb] BYTE #14 (0x35): EXPECTED crc=0xcb  ACTUAL crc=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 431000: uvm_test_top.env.sb [sb] BYTE #15 (0x36): EXPECTED crc=0xfd  ACTUAL crc=0xfd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 461000: uvm_test_top.env.sb [sb] BYTE #16 (0x37): EXPECTED crc=0x78  ACTUAL crc=0x78  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 491000: uvm_test_top.env.sb [sb] BYTE #17 (0x38): EXPECTED crc=0xc7  ACTUAL crc=0xc7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 521000: uvm_test_top.env.sb [sb] BYTE #18 (0x39): EXPECTED crc=0xf4  ACTUAL crc=0xf4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(81) @ 521000: uvm_test_top.env.sb [sb] STANDARD VECTOR "123456789": catalogue value 0xF4  ACTUAL crc=0xf4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 581000: uvm_test_top.env.sb [sb] BYTE #19 (0x00): EXPECTED crc=0x00  ACTUAL crc=0x00  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 591000: uvm_test_top.env.sb [sb] BYTE #20 (0xff): EXPECTED crc=0xf3  ACTUAL crc=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 601000: uvm_test_top.env.sb [sb] BYTE #21 (0x55): EXPECTED crc=0x7b  ACTUAL crc=0x7b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 611000: uvm_test_top.env.sb [sb] BYTE #22 (0xaa): EXPECTED crc=0x39  ACTUAL crc=0x39  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 621000: uvm_test_top.env.sb [sb] BYTE #23 (0x01): EXPECTED crc=0xa8  ACTUAL crc=0xa8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 631000: uvm_test_top.env.sb [sb] BYTE #24 (0x80): EXPECTED crc=0xd8  ACTUAL crc=0xd8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 671000: uvm_test_top.env.sb [sb] BYTE #25 (0xab): EXPECTED crc=0x5e  ACTUAL crc=0x5e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 681000: uvm_test_top.env.sb [sb] BYTE #26 (0xcd): EXPECTED crc=0xf0  ACTUAL crc=0xf0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 741000: uvm_test_top.env.sb [sb] BYTE #27 (0x12): EXPECTED crc=0x7e  ACTUAL crc=0x7e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 771000: uvm_test_top.env.sb [sb] BYTE #28 (0x34): EXPECTED crc=0x8c  ACTUAL crc=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 781000: uvm_test_top.env.sb [sb] BYTE #29 (0x56): EXPECTED crc=0x08  ACTUAL crc=0x08  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 811000: uvm_test_top.env.sb [sb] BYTE #30 (0xff): EXPECTED crc=0xf3  ACTUAL crc=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 841000: uvm_test_top.env.sb [sb] BYTE #31 (0xd1): EXPECTED crc=0x39  ACTUAL crc=0x39  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 851000: uvm_test_top.env.sb [sb] BYTE #32 (0x4e): EXPECTED crc=0x42  ACTUAL crc=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 861000: uvm_test_top.env.sb [sb] BYTE #33 (0x6e): EXPECTED crc=0xc4  ACTUAL crc=0xc4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 891000: uvm_test_top.env.sb [sb] BYTE #34 (0x7f): EXPECTED crc=0x7a  ACTUAL crc=0x7a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 901000: uvm_test_top.env.sb [sb] BYTE #35 (0xe9): EXPECTED crc=0xf0  ACTUAL crc=0xf0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 911000: uvm_test_top.env.sb [sb] BYTE #36 (0xdd): EXPECTED crc=0xc3  ACTUAL crc=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 921000: uvm_test_top.env.sb [sb] BYTE #37 (0x69): EXPECTED crc=0x5f  ACTUAL crc=0x5f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 931000: uvm_test_top.env.sb [sb] BYTE #38 (0x3d): EXPECTED crc=0x29  ACTUAL crc=0x29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 941000: uvm_test_top.env.sb [sb] BYTE #39 (0x51): EXPECTED crc=0x6f  ACTUAL crc=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 951000: uvm_test_top.env.sb [sb] BYTE #40 (0x35): EXPECTED crc=0x81  ACTUAL crc=0x81  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 961000: uvm_test_top.env.sb [sb] BYTE #41 (0x42): EXPECTED crc=0x47  ACTUAL crc=0x47  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 971000: uvm_test_top.env.sb [sb] BYTE #42 (0x0d): EXPECTED crc=0xf1  ACTUAL crc=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 981000: uvm_test_top.env.sb [sb] BYTE #43 (0x8a): EXPECTED crc=0x66  ACTUAL crc=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 991000: uvm_test_top.env.sb [sb] BYTE #44 (0x73): EXPECTED crc=0x6b  ACTUAL crc=0x6b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1001000: uvm_test_top.env.sb [sb] BYTE #45 (0x03): EXPECTED crc=0x1f  ACTUAL crc=0x1f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1011000: uvm_test_top.env.sb [sb] BYTE #46 (0x48): EXPECTED crc=0xa2  ACTUAL crc=0xa2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1021000: uvm_test_top.env.sb [sb] BYTE #47 (0xef): EXPECTED crc=0xe4  ACTUAL crc=0xe4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1031000: uvm_test_top.env.sb [sb] BYTE #48 (0x47): EXPECTED crc=0x60  ACTUAL crc=0x60  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1041000: uvm_test_top.env.sb [sb] BYTE #49 (0x0f): EXPECTED crc=0x0a  ACTUAL crc=0x0a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1071000: uvm_test_top.env.sb [sb] BYTE #50 (0x7a): EXPECTED crc=0x61  ACTUAL crc=0x61  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1081000: uvm_test_top.env.sb [sb] BYTE #51 (0xdc): EXPECTED crc=0x3a  ACTUAL crc=0x3a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1091000: uvm_test_top.env.sb [sb] BYTE #52 (0xf2): EXPECTED crc=0x76  ACTUAL crc=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1101000: uvm_test_top.env.sb [sb] BYTE #53 (0x3d): EXPECTED crc=0xf6  ACTUAL crc=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1111000: uvm_test_top.env.sb [sb] BYTE #54 (0x8d): EXPECTED crc=0x66  ACTUAL crc=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1141000: uvm_test_top.env.sb [sb] BYTE #55 (0xb0): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1161000: uvm_test_top.env.sb [sb] BYTE #56 (0x46): EXPECTED crc=0x9a  ACTUAL crc=0x9a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1181000: uvm_test_top.env.sb [sb] BYTE #57 (0xc9): EXPECTED crc=0xbe  ACTUAL crc=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1201000: uvm_test_top.env.sb [sb] BYTE #58 (0xfd): EXPECTED crc=0xce  ACTUAL crc=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1221000: uvm_test_top.env.sb [sb] BYTE #59 (0xf9): EXPECTED crc=0x85  ACTUAL crc=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1261000: uvm_test_top.env.sb [sb] BYTE #60 (0x59): EXPECTED crc=0x88  ACTUAL crc=0x88  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1291000: uvm_test_top.env.sb [sb] BYTE #61 (0x64): EXPECTED crc=0x8a  ACTUAL crc=0x8a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1321000: uvm_test_top.env.sb [sb] BYTE #62 (0x2d): EXPECTED crc=0x7c  ACTUAL crc=0x7c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1351000: uvm_test_top.env.sb [sb] BYTE #63 (0x3f): EXPECTED crc=0xce  ACTUAL crc=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1381000: uvm_test_top.env.sb [sb] BYTE #64 (0xf3): EXPECTED crc=0xb3  ACTUAL crc=0xb3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1431000: uvm_test_top.env.sb [sb] BYTE #65 (0x04): EXPECTED crc=0x1c  ACTUAL crc=0x1c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1471000: uvm_test_top.env.sb [sb] BYTE #66 (0xc0): EXPECTED crc=0x1a  ACTUAL crc=0x1a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1511000: uvm_test_top.env.sb [sb] BYTE #67 (0xa5): EXPECTED crc=0x34  ACTUAL crc=0x34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1551000: uvm_test_top.env.sb [sb] BYTE #68 (0x87): EXPECTED crc=0x10  ACTUAL crc=0x10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1591000: uvm_test_top.env.sb [sb] BYTE #69 (0xd7): EXPECTED crc=0x5b  ACTUAL crc=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1651000: uvm_test_top.env.sb [sb] BYTE #70 (0x42): EXPECTED crc=0xc9  ACTUAL crc=0xc9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1701000: uvm_test_top.env.sb [sb] BYTE #71 (0xff): EXPECTED crc=0x82  ACTUAL crc=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1751000: uvm_test_top.env.sb [sb] BYTE #72 (0xd0): EXPECTED crc=0xb9  ACTUAL crc=0xb9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1801000: uvm_test_top.env.sb [sb] BYTE #73 (0xf5): EXPECTED crc=0xe3  ACTUAL crc=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1851000: uvm_test_top.env.sb [sb] BYTE #74 (0xb7): EXPECTED crc=0xab  ACTUAL crc=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1951000: uvm_test_top.env.sb [sb] BYTE #75 (0xc2): EXPECTED crc=0x40  ACTUAL crc=0x40  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 1961000: uvm_test_top.env.sb [sb] BYTE #76 (0x26): EXPECTED crc=0x35  ACTUAL crc=0x35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2001000: uvm_test_top.env.sb [sb] BYTE #77 (0x49): EXPECTED crc=0x73  ACTUAL crc=0x73  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2021000: uvm_test_top.env.sb [sb] BYTE #78 (0x3f): EXPECTED crc=0xe3  ACTUAL crc=0xe3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2031000: uvm_test_top.env.sb [sb] BYTE #79 (0x3f): EXPECTED crc=0x1a  ACTUAL crc=0x1a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2051000: uvm_test_top.env.sb [sb] BYTE #80 (0x2f): EXPECTED crc=0x8b  ACTUAL crc=0x8b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2071000: uvm_test_top.env.sb [sb] BYTE #81 (0xd8): EXPECTED crc=0xbe  ACTUAL crc=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2091000: uvm_test_top.env.sb [sb] BYTE #82 (0x8b): EXPECTED crc=0x8b  ACTUAL crc=0x8b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2121000: uvm_test_top.env.sb [sb] BYTE #83 (0x5e): EXPECTED crc=0x25  ACTUAL crc=0x25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2171000: uvm_test_top.env.sb [sb] BYTE #84 (0xb0): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2191000: uvm_test_top.env.sb [sb] BYTE #85 (0xcb): EXPECTED crc=0x30  ACTUAL crc=0x30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2221000: uvm_test_top.env.sb [sb] BYTE #86 (0xef): EXPECTED crc=0x13  ACTUAL crc=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2241000: uvm_test_top.env.sb [sb] BYTE #87 (0x3e): EXPECTED crc=0xc3  ACTUAL crc=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2251000: uvm_test_top.env.sb [sb] BYTE #88 (0x45): EXPECTED crc=0x9b  ACTUAL crc=0x9b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2281000: uvm_test_top.env.sb [sb] BYTE #89 (0x7d): EXPECTED crc=0xbc  ACTUAL crc=0xbc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2301000: uvm_test_top.env.sb [sb] BYTE #90 (0xcb): EXPECTED crc=0x42  ACTUAL crc=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2331000: uvm_test_top.env.sb [sb] BYTE #91 (0x50): EXPECTED crc=0xb7  ACTUAL crc=0xb7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2351000: uvm_test_top.env.sb [sb] BYTE #92 (0xf2): EXPECTED crc=0xdc  ACTUAL crc=0xdc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2391000: uvm_test_top.env.sb [sb] BYTE #93 (0xc7): EXPECTED crc=0x41  ACTUAL crc=0x41  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2421000: uvm_test_top.env.sb [sb] BYTE #94 (0xf9): EXPECTED crc=0x21  ACTUAL crc=0x21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2441000: uvm_test_top.env.sb [sb] BYTE #95 (0x50): EXPECTED crc=0x50  ACTUAL crc=0x50  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2451000: uvm_test_top.env.sb [sb] BYTE #96 (0x4c): EXPECTED crc=0x54  ACTUAL crc=0x54  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2491000: uvm_test_top.env.sb [sb] BYTE #97 (0x52): EXPECTED crc=0x12  ACTUAL crc=0x12  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2531000: uvm_test_top.env.sb [sb] BYTE #98 (0xb4): EXPECTED crc=0x7b  ACTUAL crc=0x7b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2571000: uvm_test_top.env.sb [sb] BYTE #99 (0x88): EXPECTED crc=0xd7  ACTUAL crc=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2611000: uvm_test_top.env.sb [sb] BYTE #100 (0x48): EXPECTED crc=0xd4  ACTUAL crc=0xd4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2621000: uvm_test_top.env.sb [sb] BYTE #101 (0x80): EXPECTED crc=0xab  ACTUAL crc=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2661000: uvm_test_top.env.sb [sb] BYTE #102 (0x2a): EXPECTED crc=0x8e  ACTUAL crc=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2671000: uvm_test_top.env.sb [sb] BYTE #103 (0xb3): EXPECTED crc=0xb3  ACTUAL crc=0xb3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2711000: uvm_test_top.env.sb [sb] BYTE #104 (0x32): EXPECTED crc=0x9e  ACTUAL crc=0x9e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2751000: uvm_test_top.env.sb [sb] BYTE #105 (0xac): EXPECTED crc=0x9e  ACTUAL crc=0x9e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2781000: uvm_test_top.env.sb [sb] BYTE #106 (0xe3): EXPECTED crc=0x74  ACTUAL crc=0x74  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2821000: uvm_test_top.env.sb [sb] BYTE #107 (0xc1): EXPECTED crc=0x02  ACTUAL crc=0x02  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2861000: uvm_test_top.env.sb [sb] BYTE #108 (0x35): EXPECTED crc=0x85  ACTUAL crc=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2871000: uvm_test_top.env.sb [sb] BYTE #109 (0x27): EXPECTED crc=0x67  ACTUAL crc=0x67  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2891000: uvm_test_top.env.sb [sb] BYTE #110 (0xc6): EXPECTED crc=0x6e  ACTUAL crc=0x6e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2931000: uvm_test_top.env.sb [sb] BYTE #111 (0x5f): EXPECTED crc=0x97  ACTUAL crc=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2951000: uvm_test_top.env.sb [sb] BYTE #112 (0x68): EXPECTED crc=0xf3  ACTUAL crc=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 2961000: uvm_test_top.env.sb [sb] BYTE #113 (0x6e): EXPECTED crc=0xda  ACTUAL crc=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3001000: uvm_test_top.env.sb [sb] BYTE #114 (0x6d): EXPECTED crc=0x0c  ACTUAL crc=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3041000: uvm_test_top.env.sb [sb] BYTE #115 (0x07): EXPECTED crc=0x31  ACTUAL crc=0x31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3111000: uvm_test_top.env.sb [sb] BYTE #116 (0x98): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3141000: uvm_test_top.env.sb [sb] BYTE #117 (0x34): EXPECTED crc=0xc5  ACTUAL crc=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3171000: uvm_test_top.env.sb [sb] BYTE #118 (0x47): EXPECTED crc=0x87  ACTUAL crc=0x87  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3201000: uvm_test_top.env.sb [sb] BYTE #119 (0x31): EXPECTED crc=0x0b  ACTUAL crc=0x0b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3241000: uvm_test_top.env.sb [sb] BYTE #120 (0x84): EXPECTED crc=0xa4  ACTUAL crc=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3251000: uvm_test_top.env.sb [sb] BYTE #121 (0x14): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3281000: uvm_test_top.env.sb [sb] BYTE #122 (0x3f): EXPECTED crc=0xf2  ACTUAL crc=0xf2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3321000: uvm_test_top.env.sb [sb] BYTE #123 (0xc0): EXPECTED crc=0x9e  ACTUAL crc=0x9e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3351000: uvm_test_top.env.sb [sb] BYTE #124 (0x90): EXPECTED crc=0x2a  ACTUAL crc=0x2a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3401000: uvm_test_top.env.sb [sb] BYTE #125 (0xf7): EXPECTED crc=0xcb  ACTUAL crc=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3421000: uvm_test_top.env.sb [sb] BYTE #126 (0x1a): EXPECTED crc=0x39  ACTUAL crc=0x39  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3451000: uvm_test_top.env.sb [sb] BYTE #127 (0x7e): EXPECTED crc=0xd2  ACTUAL crc=0xd2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3491000: uvm_test_top.env.sb [sb] BYTE #128 (0x0f): EXPECTED crc=0x1d  ACTUAL crc=0x1d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3521000: uvm_test_top.env.sb [sb] BYTE #129 (0x92): EXPECTED crc=0xa4  ACTUAL crc=0xa4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3591000: uvm_test_top.env.sb [sb] BYTE #130 (0x9d): EXPECTED crc=0xda  ACTUAL crc=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3631000: uvm_test_top.env.sb [sb] BYTE #131 (0x01): EXPECTED crc=0x0f  ACTUAL crc=0x0f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3651000: uvm_test_top.env.sb [sb] BYTE #132 (0x1b): EXPECTED crc=0x6c  ACTUAL crc=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3691000: uvm_test_top.env.sb [sb] BYTE #133 (0x9c): EXPECTED crc=0xde  ACTUAL crc=0xde  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3731000: uvm_test_top.env.sb [sb] BYTE #134 (0xfd): EXPECTED crc=0xe9  ACTUAL crc=0xe9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3751000: uvm_test_top.env.sb [sb] BYTE #135 (0xb0): EXPECTED crc=0x88  ACTUAL crc=0x88  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3791000: uvm_test_top.env.sb [sb] BYTE #136 (0x2d): EXPECTED crc=0x72  ACTUAL crc=0x72  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3831000: uvm_test_top.env.sb [sb] BYTE #137 (0xab): EXPECTED crc=0x01  ACTUAL crc=0x01  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3861000: uvm_test_top.env.sb [sb] BYTE #138 (0x54): EXPECTED crc=0xac  ACTUAL crc=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3871000: uvm_test_top.env.sb [sb] BYTE #139 (0x99): EXPECTED crc=0x8b  ACTUAL crc=0x8b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3911000: uvm_test_top.env.sb [sb] BYTE #140 (0x2a): EXPECTED crc=0x6e  ACTUAL crc=0x6e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3951000: uvm_test_top.env.sb [sb] BYTE #141 (0xb6): EXPECTED crc=0x06  ACTUAL crc=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 3981000: uvm_test_top.env.sb [sb] BYTE #142 (0x14): EXPECTED crc=0x7e  ACTUAL crc=0x7e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4041000: uvm_test_top.env.sb [sb] BYTE #143 (0x90): EXPECTED crc=0xf9  ACTUAL crc=0xf9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4061000: uvm_test_top.env.sb [sb] BYTE #144 (0xbc): EXPECTED crc=0xdc  ACTUAL crc=0xdc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4081000: uvm_test_top.env.sb [sb] BYTE #145 (0x52): EXPECTED crc=0xa3  ACTUAL crc=0xa3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4111000: uvm_test_top.env.sb [sb] BYTE #146 (0xd2): EXPECTED crc=0x50  ACTUAL crc=0x50  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4141000: uvm_test_top.env.sb [sb] BYTE #147 (0xc9): EXPECTED crc=0xc6  ACTUAL crc=0xc6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4161000: uvm_test_top.env.sb [sb] BYTE #148 (0x16): EXPECTED crc=0x3e  ACTUAL crc=0x3e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4181000: uvm_test_top.env.sb [sb] BYTE #149 (0xf3): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4221000: uvm_test_top.env.sb [sb] BYTE #150 (0x9b): EXPECTED crc=0xcc  ACTUAL crc=0xcc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4241000: uvm_test_top.env.sb [sb] BYTE #151 (0xe8): EXPECTED crc=0xfc  ACTUAL crc=0xfc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4281000: uvm_test_top.env.sb [sb] BYTE #152 (0xb9): EXPECTED crc=0xdc  ACTUAL crc=0xdc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4321000: uvm_test_top.env.sb [sb] BYTE #153 (0x51): EXPECTED crc=0xaa  ACTUAL crc=0xaa  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4361000: uvm_test_top.env.sb [sb] BYTE #154 (0x01): EXPECTED crc=0x07  ACTUAL crc=0x07  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4391000: uvm_test_top.env.sb [sb] BYTE #155 (0x4c): EXPECTED crc=0xf6  ACTUAL crc=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4401000: uvm_test_top.env.sb [sb] BYTE #156 (0x2c): EXPECTED crc=0x08  ACTUAL crc=0x08  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4421000: uvm_test_top.env.sb [sb] BYTE #157 (0xb8): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4431000: uvm_test_top.env.sb [sb] BYTE #158 (0x91): EXPECTED crc=0xb1  ACTUAL crc=0xb1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4441000: uvm_test_top.env.sb [sb] BYTE #159 (0x79): EXPECTED crc=0x76  ACTUAL crc=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4461000: uvm_test_top.env.sb [sb] BYTE #160 (0x63): EXPECTED crc=0x6b  ACTUAL crc=0x6b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4491000: uvm_test_top.env.sb [sb] BYTE #161 (0x4b): EXPECTED crc=0xe0  ACTUAL crc=0xe0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4511000: uvm_test_top.env.sb [sb] BYTE #162 (0x81): EXPECTED crc=0x20  ACTUAL crc=0x20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4521000: uvm_test_top.env.sb [sb] BYTE #163 (0x0b): EXPECTED crc=0xd1  ACTUAL crc=0xd1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4561000: uvm_test_top.env.sb [sb] BYTE #164 (0x30): EXPECTED crc=0xa9  ACTUAL crc=0xa9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4591000: uvm_test_top.env.sb [sb] BYTE #165 (0xc3): EXPECTED crc=0x11  ACTUAL crc=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4631000: uvm_test_top.env.sb [sb] BYTE #166 (0x61): EXPECTED crc=0x57  ACTUAL crc=0x57  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4711000: uvm_test_top.env.sb [sb] BYTE #167 (0xdf): EXPECTED crc=0x13  ACTUAL crc=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4731000: uvm_test_top.env.sb [sb] BYTE #168 (0x54): EXPECTED crc=0xd2  ACTUAL crc=0xd2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4741000: uvm_test_top.env.sb [sb] BYTE #169 (0xc1): EXPECTED crc=0x79  ACTUAL crc=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4781000: uvm_test_top.env.sb [sb] BYTE #170 (0x23): EXPECTED crc=0x81  ACTUAL crc=0x81  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4821000: uvm_test_top.env.sb [sb] BYTE #171 (0x82): EXPECTED crc=0x09  ACTUAL crc=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4831000: uvm_test_top.env.sb [sb] BYTE #172 (0x65): EXPECTED crc=0x03  ACTUAL crc=0x03  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4851000: uvm_test_top.env.sb [sb] BYTE #173 (0xc0): EXPECTED crc=0x47  ACTUAL crc=0x47  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4891000: uvm_test_top.env.sb [sb] BYTE #174 (0x2e): EXPECTED crc=0xca  ACTUAL crc=0xca  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4921000: uvm_test_top.env.sb [sb] BYTE #175 (0xc7): EXPECTED crc=0x23  ACTUAL crc=0x23  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4931000: uvm_test_top.env.sb [sb] BYTE #176 (0x62): EXPECTED crc=0xc0  ACTUAL crc=0xc0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4951000: uvm_test_top.env.sb [sb] BYTE #177 (0xcf): EXPECTED crc=0x2d  ACTUAL crc=0x2d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4961000: uvm_test_top.env.sb [sb] BYTE #178 (0xe7): EXPECTED crc=0x78  ACTUAL crc=0x78  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 4971000: uvm_test_top.env.sb [sb] BYTE #179 (0x5b): EXPECTED crc=0xe9  ACTUAL crc=0xe9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5011000: uvm_test_top.env.sb [sb] BYTE #180 (0x2d): EXPECTED crc=0x52  ACTUAL crc=0x52  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5041000: uvm_test_top.env.sb [sb] BYTE #181 (0x40): EXPECTED crc=0x7e  ACTUAL crc=0x7e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5091000: uvm_test_top.env.sb [sb] BYTE #182 (0xd7): EXPECTED crc=0x2b  ACTUAL crc=0x2b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5101000: uvm_test_top.env.sb [sb] BYTE #183 (0x56): EXPECTED crc=0x74  ACTUAL crc=0x74  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5121000: uvm_test_top.env.sb [sb] BYTE #184 (0xc1): EXPECTED crc=0x02  ACTUAL crc=0x02  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5161000: uvm_test_top.env.sb [sb] BYTE #185 (0x26): EXPECTED crc=0xfc  ACTUAL crc=0xfc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5201000: uvm_test_top.env.sb [sb] BYTE #186 (0xfa): EXPECTED crc=0x12  ACTUAL crc=0x12  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5211000: uvm_test_top.env.sb [sb] BYTE #187 (0xa3): EXPECTED crc=0x1e  ACTUAL crc=0x1e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5241000: uvm_test_top.env.sb [sb] BYTE #188 (0x94): EXPECTED crc=0xbf  ACTUAL crc=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5271000: uvm_test_top.env.sb [sb] BYTE #189 (0x4b): EXPECTED crc=0xc2  ACTUAL crc=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5291000: uvm_test_top.env.sb [sb] BYTE #190 (0x55): EXPECTED crc=0xec  ACTUAL crc=0xec  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5321000: uvm_test_top.env.sb [sb] BYTE #191 (0x98): EXPECTED crc=0x4b  ACTUAL crc=0x4b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5351000: uvm_test_top.env.sb [sb] BYTE #192 (0xe1): EXPECTED crc=0x5f  ACTUAL crc=0x5f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5371000: uvm_test_top.env.sb [sb] BYTE #193 (0x7e): EXPECTED crc=0xe7  ACTUAL crc=0xe7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5381000: uvm_test_top.env.sb [sb] BYTE #194 (0x57): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5441000: uvm_test_top.env.sb [sb] BYTE #195 (0x84): EXPECTED crc=0x95  ACTUAL crc=0x95  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5461000: uvm_test_top.env.sb [sb] BYTE #196 (0xae): EXPECTED crc=0xa1  ACTUAL crc=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5471000: uvm_test_top.env.sb [sb] BYTE #197 (0x58): EXPECTED crc=0xe1  ACTUAL crc=0xe1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5491000: uvm_test_top.env.sb [sb] BYTE #198 (0x75): EXPECTED crc=0xe5  ACTUAL crc=0xe5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5511000: uvm_test_top.env.sb [sb] BYTE #199 (0x55): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5521000: uvm_test_top.env.sb [sb] BYTE #200 (0xec): EXPECTED crc=0xc5  ACTUAL crc=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5541000: uvm_test_top.env.sb [sb] BYTE #201 (0xab): EXPECTED crc=0x0d  ACTUAL crc=0x0d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5581000: uvm_test_top.env.sb [sb] BYTE #202 (0x95): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5611000: uvm_test_top.env.sb [sb] BYTE #203 (0x06): EXPECTED crc=0x5b  ACTUAL crc=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5641000: uvm_test_top.env.sb [sb] BYTE #204 (0xa8): EXPECTED crc=0xd7  ACTUAL crc=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5671000: uvm_test_top.env.sb [sb] BYTE #205 (0xf7): EXPECTED crc=0xe0  ACTUAL crc=0xe0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5711000: uvm_test_top.env.sb [sb] BYTE #206 (0x2e): EXPECTED crc=0x64  ACTUAL crc=0x64  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5761000: uvm_test_top.env.sb [sb] BYTE #207 (0x9b): EXPECTED crc=0xc8  ACTUAL crc=0xc8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5791000: uvm_test_top.env.sb [sb] BYTE #208 (0x25): EXPECTED crc=0x8d  ACTUAL crc=0x8d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5831000: uvm_test_top.env.sb [sb] BYTE #209 (0x43): EXPECTED crc=0x64  ACTUAL crc=0x64  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5861000: uvm_test_top.env.sb [sb] BYTE #210 (0x97): EXPECTED crc=0xd7  ACTUAL crc=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5901000: uvm_test_top.env.sb [sb] BYTE #211 (0xd6): EXPECTED crc=0x07  ACTUAL crc=0x07  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5911000: uvm_test_top.env.sb [sb] BYTE #212 (0xee): EXPECTED crc=0x91  ACTUAL crc=0x91  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5951000: uvm_test_top.env.sb [sb] BYTE #213 (0xf6): EXPECTED crc=0x32  ACTUAL crc=0x32  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 5971000: uvm_test_top.env.sb [sb] BYTE #214 (0xfb): EXPECTED crc=0x71  ACTUAL crc=0x71  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6011000: uvm_test_top.env.sb [sb] BYTE #215 (0xdf): EXPECTED crc=0x43  ACTUAL crc=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6041000: uvm_test_top.env.sb [sb] BYTE #216 (0x09): EXPECTED crc=0xf1  ACTUAL crc=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6061000: uvm_test_top.env.sb [sb] BYTE #217 (0xcc): EXPECTED crc=0xb3  ACTUAL crc=0xb3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6121000: uvm_test_top.env.sb [sb] BYTE #218 (0xf9): EXPECTED crc=0xe1  ACTUAL crc=0xe1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6141000: uvm_test_top.env.sb [sb] BYTE #219 (0x11): EXPECTED crc=0xde  ACTUAL crc=0xde  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6171000: uvm_test_top.env.sb [sb] BYTE #220 (0xda): EXPECTED crc=0x1c  ACTUAL crc=0x1c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6221000: uvm_test_top.env.sb [sb] BYTE #221 (0xc2): EXPECTED crc=0x40  ACTUAL crc=0x40  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6231000: uvm_test_top.env.sb [sb] BYTE #222 (0x1c): EXPECTED crc=0x93  ACTUAL crc=0x93  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6261000: uvm_test_top.env.sb [sb] BYTE #223 (0x51): EXPECTED crc=0x40  ACTUAL crc=0x40  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6291000: uvm_test_top.env.sb [sb] BYTE #224 (0x2f): EXPECTED crc=0x0a  ACTUAL crc=0x0a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6311000: uvm_test_top.env.sb [sb] BYTE #225 (0x43): EXPECTED crc=0xf8  ACTUAL crc=0xf8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6351000: uvm_test_top.env.sb [sb] BYTE #226 (0xad): EXPECTED crc=0xac  ACTUAL crc=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6391000: uvm_test_top.env.sb [sb] BYTE #227 (0x57): EXPECTED crc=0xef  ACTUAL crc=0xef  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6401000: uvm_test_top.env.sb [sb] BYTE #228 (0xf6): EXPECTED crc=0x4f  ACTUAL crc=0x4f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6431000: uvm_test_top.env.sb [sb] BYTE #229 (0xad): EXPECTED crc=0xa0  ACTUAL crc=0xa0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6441000: uvm_test_top.env.sb [sb] BYTE #230 (0xbd): EXPECTED crc=0x53  ACTUAL crc=0x53  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6511000: uvm_test_top.env.sb [sb] BYTE #231 (0x7e): EXPECTED crc=0x7d  ACTUAL crc=0x7d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6541000: uvm_test_top.env.sb [sb] BYTE #232 (0xf6): EXPECTED crc=0xb8  ACTUAL crc=0xb8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6571000: uvm_test_top.env.sb [sb] BYTE #233 (0x40): EXPECTED crc=0xe6  ACTUAL crc=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6611000: uvm_test_top.env.sb [sb] BYTE #234 (0xba): EXPECTED crc=0x93  ACTUAL crc=0x93  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6651000: uvm_test_top.env.sb [sb] BYTE #235 (0x61): EXPECTED crc=0xd0  ACTUAL crc=0xd0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6671000: uvm_test_top.env.sb [sb] BYTE #236 (0xcb): EXPECTED crc=0x41  ACTUAL crc=0x41  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6711000: uvm_test_top.env.sb [sb] BYTE #237 (0x75): EXPECTED crc=0x8c  ACTUAL crc=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6731000: uvm_test_top.env.sb [sb] BYTE #238 (0x48): EXPECTED crc=0x52  ACTUAL crc=0x52  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6771000: uvm_test_top.env.sb [sb] BYTE #239 (0xf4): EXPECTED crc=0xc2  ACTUAL crc=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6811000: uvm_test_top.env.sb [sb] BYTE #240 (0x4b): EXPECTED crc=0xf6  ACTUAL crc=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6821000: uvm_test_top.env.sb [sb] BYTE #241 (0xf5): EXPECTED crc=0x09  ACTUAL crc=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6861000: uvm_test_top.env.sb [sb] BYTE #242 (0xdd): EXPECTED crc=0x22  ACTUAL crc=0x22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6881000: uvm_test_top.env.sb [sb] BYTE #243 (0x35): EXPECTED crc=0x65  ACTUAL crc=0x65  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6911000: uvm_test_top.env.sb [sb] BYTE #244 (0xd4): EXPECTED crc=0x1e  ACTUAL crc=0x1e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6921000: uvm_test_top.env.sb [sb] BYTE #245 (0xe4): EXPECTED crc=0xe8  ACTUAL crc=0xe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6951000: uvm_test_top.env.sb [sb] BYTE #246 (0x83): EXPECTED crc=0x16  ACTUAL crc=0x16  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6961000: uvm_test_top.env.sb [sb] BYTE #247 (0x45): EXPECTED crc=0xbe  ACTUAL crc=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6981000: uvm_test_top.env.sb [sb] BYTE #248 (0x28): EXPECTED crc=0xd8  ACTUAL crc=0xd8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 6991000: uvm_test_top.env.sb [sb] BYTE #249 (0x00): EXPECTED crc=0x06  ACTUAL crc=0x06  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7011000: uvm_test_top.env.sb [sb] BYTE #250 (0x26): EXPECTED crc=0xe0  ACTUAL crc=0xe0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7031000: uvm_test_top.env.sb [sb] BYTE #251 (0xeb): EXPECTED crc=0x31  ACTUAL crc=0x31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7041000: uvm_test_top.env.sb [sb] BYTE #252 (0x6a): EXPECTED crc=0x86  ACTUAL crc=0x86  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7081000: uvm_test_top.env.sb [sb] BYTE #253 (0xbf): EXPECTED crc=0xaf  ACTUAL crc=0xaf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7121000: uvm_test_top.env.sb [sb] BYTE #254 (0x75): EXPECTED crc=0x08  ACTUAL crc=0x08  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7161000: uvm_test_top.env.sb [sb] BYTE #255 (0xf0): EXPECTED crc=0xe6  ACTUAL crc=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7201000: uvm_test_top.env.sb [sb] BYTE #256 (0x20): EXPECTED crc=0x5c  ACTUAL crc=0x5c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7241000: uvm_test_top.env.sb [sb] BYTE #257 (0xbd): EXPECTED crc=0xa9  ACTUAL crc=0xa9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7271000: uvm_test_top.env.sb [sb] BYTE #258 (0xfd): EXPECTED crc=0xab  ACTUAL crc=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7301000: uvm_test_top.env.sb [sb] BYTE #259 (0x66): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7331000: uvm_test_top.env.sb [sb] BYTE #260 (0xca): EXPECTED crc=0x7c  ACTUAL crc=0x7c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7361000: uvm_test_top.env.sb [sb] BYTE #261 (0xe4): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7421000: uvm_test_top.env.sb [sb] BYTE #262 (0x04): EXPECTED crc=0x1c  ACTUAL crc=0x1c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7461000: uvm_test_top.env.sb [sb] BYTE #263 (0x92): EXPECTED crc=0xa3  ACTUAL crc=0xa3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7481000: uvm_test_top.env.sb [sb] BYTE #264 (0xf5): EXPECTED crc=0xa5  ACTUAL crc=0xa5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7511000: uvm_test_top.env.sb [sb] BYTE #265 (0xd7): EXPECTED crc=0x59  ACTUAL crc=0x59  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7571000: uvm_test_top.env.sb [sb] BYTE #266 (0x3c): EXPECTED crc=0xb4  ACTUAL crc=0xb4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7581000: uvm_test_top.env.sb [sb] BYTE #267 (0x11): EXPECTED crc=0x72  ACTUAL crc=0x72  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7591000: uvm_test_top.env.sb [sb] BYTE #268 (0x44): EXPECTED crc=0x82  ACTUAL crc=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7631000: uvm_test_top.env.sb [sb] BYTE #269 (0xda): EXPECTED crc=0x8f  ACTUAL crc=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7651000: uvm_test_top.env.sb [sb] BYTE #270 (0x5a): EXPECTED crc=0x25  ACTUAL crc=0x25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7681000: uvm_test_top.env.sb [sb] BYTE #271 (0x67): EXPECTED crc=0xc9  ACTUAL crc=0xc9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7691000: uvm_test_top.env.sb [sb] BYTE #272 (0xce): EXPECTED crc=0x15  ACTUAL crc=0x15  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7701000: uvm_test_top.env.sb [sb] BYTE #273 (0xd8): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7711000: uvm_test_top.env.sb [sb] BYTE #274 (0x16): EXPECTED crc=0x66  ACTUAL crc=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7741000: uvm_test_top.env.sb [sb] BYTE #275 (0x47): EXPECTED crc=0xe7  ACTUAL crc=0xe7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7761000: uvm_test_top.env.sb [sb] BYTE #276 (0xbb): EXPECTED crc=0x93  ACTUAL crc=0x93  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7791000: uvm_test_top.env.sb [sb] BYTE #277 (0x14): EXPECTED crc=0x9c  ACTUAL crc=0x9c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7801000: uvm_test_top.env.sb [sb] BYTE #278 (0xef): EXPECTED crc=0x5e  ACTUAL crc=0x5e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7811000: uvm_test_top.env.sb [sb] BYTE #279 (0x6f): EXPECTED crc=0x97  ACTUAL crc=0x97  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7821000: uvm_test_top.env.sb [sb] BYTE #280 (0x20): EXPECTED crc=0x0c  ACTUAL crc=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7841000: uvm_test_top.env.sb [sb] BYTE #281 (0x25): EXPECTED crc=0xdf  ACTUAL crc=0xdf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7951000: uvm_test_top.env.sb [sb] BYTE #282 (0xe0): EXPECTED crc=0xae  ACTUAL crc=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 7991000: uvm_test_top.env.sb [sb] BYTE #283 (0x59): EXPECTED crc=0xcb  ACTUAL crc=0xcb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8001000: uvm_test_top.env.sb [sb] BYTE #284 (0xe4): EXPECTED crc=0xcd  ACTUAL crc=0xcd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8021000: uvm_test_top.env.sb [sb] BYTE #285 (0x0e): EXPECTED crc=0x47  ACTUAL crc=0x47  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8031000: uvm_test_top.env.sb [sb] BYTE #286 (0xf1): EXPECTED crc=0x0b  ACTUAL crc=0x0b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8041000: uvm_test_top.env.sb [sb] BYTE #287 (0xe2): EXPECTED crc=0x91  ACTUAL crc=0x91  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8051000: uvm_test_top.env.sb [sb] BYTE #288 (0x0f): EXPECTED crc=0xd3  ACTUAL crc=0xd3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8081000: uvm_test_top.env.sb [sb] BYTE #289 (0xe5): EXPECTED crc=0x82  ACTUAL crc=0x82  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8151000: uvm_test_top.env.sb [sb] BYTE #290 (0x6c): EXPECTED crc=0x03  ACTUAL crc=0x03  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8171000: uvm_test_top.env.sb [sb] BYTE #291 (0xcb): EXPECTED crc=0x76  ACTUAL crc=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8191000: uvm_test_top.env.sb [sb] BYTE #292 (0x27): EXPECTED crc=0xb0  ACTUAL crc=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8261000: uvm_test_top.env.sb [sb] BYTE #293 (0x27): EXPECTED crc=0xf5  ACTUAL crc=0xf5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8301000: uvm_test_top.env.sb [sb] BYTE #294 (0x97): EXPECTED crc=0x29  ACTUAL crc=0x29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8311000: uvm_test_top.env.sb [sb] BYTE #295 (0x04): EXPECTED crc=0xc3  ACTUAL crc=0xc3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8321000: uvm_test_top.env.sb [sb] BYTE #296 (0xa5): EXPECTED crc=0x35  ACTUAL crc=0x35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8341000: uvm_test_top.env.sb [sb] BYTE #297 (0x0a): EXPECTED crc=0xbd  ACTUAL crc=0xbd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8421000: uvm_test_top.env.sb [sb] BYTE #298 (0x61): EXPECTED crc=0x20  ACTUAL crc=0x20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8441000: uvm_test_top.env.sb [sb] BYTE #299 (0x67): EXPECTED crc=0x32  ACTUAL crc=0x32  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8471000: uvm_test_top.env.sb [sb] BYTE #300 (0xd2): EXPECTED crc=0xae  ACTUAL crc=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8481000: uvm_test_top.env.sb [sb] BYTE #301 (0x79): EXPECTED crc=0x2b  ACTUAL crc=0x2b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8511000: uvm_test_top.env.sb [sb] BYTE #302 (0x48): EXPECTED crc=0x2e  ACTUAL crc=0x2e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8531000: uvm_test_top.env.sb [sb] BYTE #303 (0x90): EXPECTED crc=0x33  ACTUAL crc=0x33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8561000: uvm_test_top.env.sb [sb] BYTE #304 (0xa7): EXPECTED crc=0xe5  ACTUAL crc=0xe5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8571000: uvm_test_top.env.sb [sb] BYTE #305 (0x28): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8581000: uvm_test_top.env.sb [sb] BYTE #306 (0x56): EXPECTED crc=0xa1  ACTUAL crc=0xa1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8611000: uvm_test_top.env.sb [sb] BYTE #307 (0x05): EXPECTED crc=0x75  ACTUAL crc=0x75  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8631000: uvm_test_top.env.sb [sb] BYTE #308 (0x53): EXPECTED crc=0xf2  ACTUAL crc=0xf2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8671000: uvm_test_top.env.sb [sb] BYTE #309 (0xe9): EXPECTED crc=0x41  ACTUAL crc=0x41  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8691000: uvm_test_top.env.sb [sb] BYTE #310 (0xc4): EXPECTED crc=0x92  ACTUAL crc=0x92  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8731000: uvm_test_top.env.sb [sb] BYTE #311 (0x8a): EXPECTED crc=0x48  ACTUAL crc=0x48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8781000: uvm_test_top.env.sb [sb] BYTE #312 (0xdd): EXPECTED crc=0x1d  ACTUAL crc=0x1d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8821000: uvm_test_top.env.sb [sb] BYTE #313 (0xa4): EXPECTED crc=0x26  ACTUAL crc=0x26  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8831000: uvm_test_top.env.sb [sb] BYTE #314 (0xcf): EXPECTED crc=0x91  ACTUAL crc=0x91  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8861000: uvm_test_top.env.sb [sb] BYTE #315 (0x06): EXPECTED crc=0xec  ACTUAL crc=0xec  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8891000: uvm_test_top.env.sb [sb] BYTE #316 (0x76): EXPECTED crc=0xcf  ACTUAL crc=0xcf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 8981000: uvm_test_top.env.sb [sb] BYTE #317 (0x5e): EXPECTED crc=0x9d  ACTUAL crc=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9021000: uvm_test_top.env.sb [sb] BYTE #318 (0xe8): EXPECTED crc=0x4c  ACTUAL crc=0x4c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9061000: uvm_test_top.env.sb [sb] BYTE #319 (0xfa): EXPECTED crc=0x0b  ACTUAL crc=0x0b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9081000: uvm_test_top.env.sb [sb] BYTE #320 (0x4f): EXPECTED crc=0xdb  ACTUAL crc=0xdb  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9111000: uvm_test_top.env.sb [sb] BYTE #321 (0x19): EXPECTED crc=0x40  ACTUAL crc=0x40  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9151000: uvm_test_top.env.sb [sb] BYTE #322 (0x24): EXPECTED crc=0x3b  ACTUAL crc=0x3b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9191000: uvm_test_top.env.sb [sb] BYTE #323 (0x47): EXPECTED crc=0x73  ACTUAL crc=0x73  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9211000: uvm_test_top.env.sb [sb] BYTE #324 (0xf1): EXPECTED crc=0x87  ACTUAL crc=0x87  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9221000: uvm_test_top.env.sb [sb] BYTE #325 (0xb7): EXPECTED crc=0x90  ACTUAL crc=0x90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9281000: uvm_test_top.env.sb [sb] BYTE #326 (0xf5): EXPECTED crc=0xc5  ACTUAL crc=0xc5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9291000: uvm_test_top.env.sb [sb] BYTE #327 (0x43): EXPECTED crc=0x9b  ACTUAL crc=0x9b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9331000: uvm_test_top.env.sb [sb] BYTE #328 (0x44): EXPECTED crc=0x13  ACTUAL crc=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9351000: uvm_test_top.env.sb [sb] BYTE #329 (0x2d): EXPECTED crc=0xba  ACTUAL crc=0xba  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9361000: uvm_test_top.env.sb [sb] BYTE #330 (0x9c): EXPECTED crc=0xf2  ACTUAL crc=0xf2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9431000: uvm_test_top.env.sb [sb] BYTE #331 (0xa0): EXPECTED crc=0x69  ACTUAL crc=0x69  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9471000: uvm_test_top.env.sb [sb] BYTE #332 (0xde): EXPECTED crc=0x0c  ACTUAL crc=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9481000: uvm_test_top.env.sb [sb] BYTE #333 (0xe5): EXPECTED crc=0x91  ACTUAL crc=0x91  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9551000: uvm_test_top.env.sb [sb] BYTE #334 (0xae): EXPECTED crc=0x43  ACTUAL crc=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9581000: uvm_test_top.env.sb [sb] BYTE #335 (0xa9): EXPECTED crc=0x98  ACTUAL crc=0x98  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9591000: uvm_test_top.env.sb [sb] BYTE #336 (0xdb): EXPECTED crc=0xce  ACTUAL crc=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9631000: uvm_test_top.env.sb [sb] BYTE #337 (0xf9): EXPECTED crc=0x85  ACTUAL crc=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9641000: uvm_test_top.env.sb [sb] BYTE #338 (0x1a): EXPECTED crc=0xd4  ACTUAL crc=0xd4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9661000: uvm_test_top.env.sb [sb] BYTE #339 (0xf6): EXPECTED crc=0xee  ACTUAL crc=0xee  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9681000: uvm_test_top.env.sb [sb] BYTE #340 (0x59): EXPECTED crc=0x0c  ACTUAL crc=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9701000: uvm_test_top.env.sb [sb] BYTE #341 (0x1a): EXPECTED crc=0x62  ACTUAL crc=0x62  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9741000: uvm_test_top.env.sb [sb] BYTE #342 (0x0e): EXPECTED crc=0x03  ACTUAL crc=0x03  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9781000: uvm_test_top.env.sb [sb] BYTE #343 (0x1f): EXPECTED crc=0x54  ACTUAL crc=0x54  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9811000: uvm_test_top.env.sb [sb] BYTE #344 (0xc5): EXPECTED crc=0xfe  ACTUAL crc=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9831000: uvm_test_top.env.sb [sb] BYTE #345 (0x15): EXPECTED crc=0x9f  ACTUAL crc=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9891000: uvm_test_top.env.sb [sb] BYTE #346 (0xec): EXPECTED crc=0x8a  ACTUAL crc=0x8a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9911000: uvm_test_top.env.sb [sb] BYTE #347 (0x92): EXPECTED crc=0x48  ACTUAL crc=0x48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9921000: uvm_test_top.env.sb [sb] BYTE #348 (0xd5): EXPECTED crc=0xda  ACTUAL crc=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9951000: uvm_test_top.env.sb [sb] BYTE #349 (0xc1): EXPECTED crc=0x49  ACTUAL crc=0x49  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 9991000: uvm_test_top.env.sb [sb] BYTE #350 (0xaf): EXPECTED crc=0xbc  ACTUAL crc=0xbc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10011000: uvm_test_top.env.sb [sb] BYTE #351 (0x6f): EXPECTED crc=0x37  ACTUAL crc=0x37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10021000: uvm_test_top.env.sb [sb] BYTE #352 (0x2d): EXPECTED crc=0x46  ACTUAL crc=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10051000: uvm_test_top.env.sb [sb] BYTE #353 (0xe8): EXPECTED crc=0x43  ACTUAL crc=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10061000: uvm_test_top.env.sb [sb] BYTE #354 (0x37): EXPECTED crc=0x4b  ACTUAL crc=0x4b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10091000: uvm_test_top.env.sb [sb] BYTE #355 (0x6f): EXPECTED crc=0xfc  ACTUAL crc=0xfc  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10101000: uvm_test_top.env.sb [sb] BYTE #356 (0x3b): EXPECTED crc=0x5b  ACTUAL crc=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10161000: uvm_test_top.env.sb [sb] BYTE #357 (0x91): EXPECTED crc=0xfe  ACTUAL crc=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10191000: uvm_test_top.env.sb [sb] BYTE #358 (0x63): EXPECTED crc=0xda  ACTUAL crc=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10241000: uvm_test_top.env.sb [sb] BYTE #359 (0x8c): EXPECTED crc=0xad  ACTUAL crc=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10271000: uvm_test_top.env.sb [sb] BYTE #360 (0x43): EXPECTED crc=0x84  ACTUAL crc=0x84  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10311000: uvm_test_top.env.sb [sb] BYTE #361 (0xa5): EXPECTED crc=0xe7  ACTUAL crc=0xe7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10321000: uvm_test_top.env.sb [sb] BYTE #362 (0x8d): EXPECTED crc=0x11  ACTUAL crc=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10361000: uvm_test_top.env.sb [sb] BYTE #363 (0x8b): EXPECTED crc=0xcf  ACTUAL crc=0xcf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10371000: uvm_test_top.env.sb [sb] BYTE #364 (0x56): EXPECTED crc=0xc6  ACTUAL crc=0xc6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10411000: uvm_test_top.env.sb [sb] BYTE #365 (0x4f): EXPECTED crc=0xb6  ACTUAL crc=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10451000: uvm_test_top.env.sb [sb] BYTE #366 (0x7f): EXPECTED crc=0x71  ACTUAL crc=0x71  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10491000: uvm_test_top.env.sb [sb] BYTE #367 (0xeb): EXPECTED crc=0xcf  ACTUAL crc=0xcf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10521000: uvm_test_top.env.sb [sb] BYTE #368 (0xd6): EXPECTED crc=0x4f  ACTUAL crc=0x4f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10531000: uvm_test_top.env.sb [sb] BYTE #369 (0x4a): EXPECTED crc=0x1b  ACTUAL crc=0x1b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10541000: uvm_test_top.env.sb [sb] BYTE #370 (0x64): EXPECTED crc=0x7a  ACTUAL crc=0x7a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10561000: uvm_test_top.env.sb [sb] BYTE #371 (0x07): EXPECTED crc=0x74  ACTUAL crc=0x74  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10571000: uvm_test_top.env.sb [sb] BYTE #372 (0x1e): EXPECTED crc=0x11  ACTUAL crc=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10631000: uvm_test_top.env.sb [sb] BYTE #373 (0x22): EXPECTED crc=0xee  ACTUAL crc=0xee  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10651000: uvm_test_top.env.sb [sb] BYTE #374 (0x76): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10661000: uvm_test_top.env.sb [sb] BYTE #375 (0x91): EXPECTED crc=0xb7  ACTUAL crc=0xb7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10701000: uvm_test_top.env.sb [sb] BYTE #376 (0x3d): EXPECTED crc=0xbf  ACTUAL crc=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10731000: uvm_test_top.env.sb [sb] BYTE #377 (0xdc): EXPECTED crc=0x2e  ACTUAL crc=0x2e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10771000: uvm_test_top.env.sb [sb] BYTE #378 (0xe3): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10811000: uvm_test_top.env.sb [sb] BYTE #379 (0x1b): EXPECTED crc=0x45  ACTUAL crc=0x45  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10831000: uvm_test_top.env.sb [sb] BYTE #380 (0xf9): EXPECTED crc=0x3d  ACTUAL crc=0x3d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10871000: uvm_test_top.env.sb [sb] BYTE #381 (0x72): EXPECTED crc=0xea  ACTUAL crc=0xea  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10911000: uvm_test_top.env.sb [sb] BYTE #382 (0xa1): EXPECTED crc=0xf6  ACTUAL crc=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10921000: uvm_test_top.env.sb [sb] BYTE #383 (0xf3): EXPECTED crc=0x1b  ACTUAL crc=0x1b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 10981000: uvm_test_top.env.sb [sb] BYTE #384 (0x46): EXPECTED crc=0xd5  ACTUAL crc=0xd5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11011000: uvm_test_top.env.sb [sb] BYTE #385 (0xc6): EXPECTED crc=0x79  ACTUAL crc=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11051000: uvm_test_top.env.sb [sb] BYTE #386 (0xe1): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11081000: uvm_test_top.env.sb [sb] BYTE #387 (0xda): EXPECTED crc=0x41  ACTUAL crc=0x41  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11091000: uvm_test_top.env.sb [sb] BYTE #388 (0xbb): EXPECTED crc=0xe8  ACTUAL crc=0xe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11111000: uvm_test_top.env.sb [sb] BYTE #389 (0x59): EXPECTED crc=0x1e  ACTUAL crc=0x1e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11121000: uvm_test_top.env.sb [sb] BYTE #390 (0xed): EXPECTED crc=0xd7  ACTUAL crc=0xd7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11131000: uvm_test_top.env.sb [sb] BYTE #391 (0x37): EXPECTED crc=0xae  ACTUAL crc=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11161000: uvm_test_top.env.sb [sb] BYTE #392 (0xe6): EXPECTED crc=0xff  ACTUAL crc=0xff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11191000: uvm_test_top.env.sb [sb] BYTE #393 (0xc5): EXPECTED crc=0xa6  ACTUAL crc=0xa6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11221000: uvm_test_top.env.sb [sb] BYTE #394 (0x1c): EXPECTED crc=0x2f  ACTUAL crc=0x2f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11251000: uvm_test_top.env.sb [sb] BYTE #395 (0x3b): EXPECTED crc=0x6c  ACTUAL crc=0x6c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11271000: uvm_test_top.env.sb [sb] BYTE #396 (0xe0): EXPECTED crc=0xad  ACTUAL crc=0xad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11291000: uvm_test_top.env.sb [sb] BYTE #397 (0x50): EXPECTED crc=0xfd  ACTUAL crc=0xfd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11321000: uvm_test_top.env.sb [sb] BYTE #398 (0xe8): EXPECTED crc=0x6b  ACTUAL crc=0x6b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11331000: uvm_test_top.env.sb [sb] BYTE #399 (0x01): EXPECTED crc=0x11  ACTUAL crc=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11371000: uvm_test_top.env.sb [sb] BYTE #400 (0x12): EXPECTED crc=0x7e  ACTUAL crc=0x7e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11401000: uvm_test_top.env.sb [sb] BYTE #401 (0x6b): EXPECTED crc=0x6b  ACTUAL crc=0x6b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11411000: uvm_test_top.env.sb [sb] BYTE #402 (0x7d): EXPECTED crc=0x62  ACTUAL crc=0x62  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11451000: uvm_test_top.env.sb [sb] BYTE #403 (0xa6): EXPECTED crc=0x52  ACTUAL crc=0x52  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11491000: uvm_test_top.env.sb [sb] BYTE #404 (0xbe): EXPECTED crc=0x8a  ACTUAL crc=0x8a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11521000: uvm_test_top.env.sb [sb] BYTE #405 (0xd3): EXPECTED crc=0x88  ACTUAL crc=0x88  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11561000: uvm_test_top.env.sb [sb] BYTE #406 (0x97): EXPECTED crc=0x5d  ACTUAL crc=0x5d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11581000: uvm_test_top.env.sb [sb] BYTE #407 (0xf6): EXPECTED crc=0x58  ACTUAL crc=0x58  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11621000: uvm_test_top.env.sb [sb] BYTE #408 (0xb0): EXPECTED crc=0x96  ACTUAL crc=0x96  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11631000: uvm_test_top.env.sb [sb] BYTE #409 (0xa1): EXPECTED crc=0x85  ACTUAL crc=0x85  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11641000: uvm_test_top.env.sb [sb] BYTE #410 (0x7d): EXPECTED crc=0xe6  ACTUAL crc=0xe6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11651000: uvm_test_top.env.sb [sb] BYTE #411 (0x1d): EXPECTED crc=0xef  ACTUAL crc=0xef  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11691000: uvm_test_top.env.sb [sb] BYTE #412 (0x13): EXPECTED crc=0x79  ACTUAL crc=0x79  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11701000: uvm_test_top.env.sb [sb] BYTE #413 (0x8b): EXPECTED crc=0xd0  ACTUAL crc=0xd0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11731000: uvm_test_top.env.sb [sb] BYTE #414 (0xc6): EXPECTED crc=0x62  ACTUAL crc=0x62  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11771000: uvm_test_top.env.sb [sb] BYTE #415 (0x14): EXPECTED crc=0x45  ACTUAL crc=0x45  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11791000: uvm_test_top.env.sb [sb] BYTE #416 (0x0f): EXPECTED crc=0xf1  ACTUAL crc=0xf1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11801000: uvm_test_top.env.sb [sb] BYTE #417 (0x20): EXPECTED crc=0x39  ACTUAL crc=0x39  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11841000: uvm_test_top.env.sb [sb] BYTE #418 (0x83): EXPECTED crc=0x2f  ACTUAL crc=0x2f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11871000: uvm_test_top.env.sb [sb] BYTE #419 (0xc4): EXPECTED crc=0x9f  ACTUAL crc=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11881000: uvm_test_top.env.sb [sb] BYTE #420 (0x83): EXPECTED crc=0x54  ACTUAL crc=0x54  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11901000: uvm_test_top.env.sb [sb] BYTE #421 (0xec): EXPECTED crc=0x21  ACTUAL crc=0x21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11921000: uvm_test_top.env.sb [sb] BYTE #422 (0x02): EXPECTED crc=0xe9  ACTUAL crc=0xe9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11951000: uvm_test_top.env.sb [sb] BYTE #423 (0x6b): EXPECTED crc=0x87  ACTUAL crc=0x87  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 11991000: uvm_test_top.env.sb [sb] BYTE #424 (0x6b): EXPECTED crc=0x8a  ACTUAL crc=0x8a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12001000: uvm_test_top.env.sb [sb] BYTE #425 (0xa8): EXPECTED crc=0xee  ACTUAL crc=0xee  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12051000: uvm_test_top.env.sb [sb] BYTE #426 (0x49): EXPECTED crc=0xf8  ACTUAL crc=0xf8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12091000: uvm_test_top.env.sb [sb] BYTE #427 (0xfe): EXPECTED crc=0x12  ACTUAL crc=0x12  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12131000: uvm_test_top.env.sb [sb] BYTE #428 (0xde): EXPECTED crc=0x6a  ACTUAL crc=0x6a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12171000: uvm_test_top.env.sb [sb] BYTE #429 (0xf4): EXPECTED crc=0xd3  ACTUAL crc=0xd3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12211000: uvm_test_top.env.sb [sb] BYTE #430 (0xa8): EXPECTED crc=0x66  ACTUAL crc=0x66  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12221000: uvm_test_top.env.sb [sb] BYTE #431 (0xfe): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12251000: uvm_test_top.env.sb [sb] BYTE #432 (0xb3): EXPECTED crc=0x59  ACTUAL crc=0x59  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12271000: uvm_test_top.env.sb [sb] BYTE #433 (0x41): EXPECTED crc=0x48  ACTUAL crc=0x48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12311000: uvm_test_top.env.sb [sb] BYTE #434 (0x27): EXPECTED crc=0x0a  ACTUAL crc=0x0a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12321000: uvm_test_top.env.sb [sb] BYTE #435 (0xd5): EXPECTED crc=0x13  ACTUAL crc=0x13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12371000: uvm_test_top.env.sb [sb] BYTE #436 (0xaa): EXPECTED crc=0x5f  ACTUAL crc=0x5f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12411000: uvm_test_top.env.sb [sb] BYTE #437 (0xef): EXPECTED crc=0x19  ACTUAL crc=0x19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12441000: uvm_test_top.env.sb [sb] BYTE #438 (0x17): EXPECTED crc=0x2a  ACTUAL crc=0x2a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12491000: uvm_test_top.env.sb [sb] BYTE #439 (0xed): EXPECTED crc=0x8d  ACTUAL crc=0x8d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12511000: uvm_test_top.env.sb [sb] BYTE #440 (0x8f): EXPECTED crc=0x0e  ACTUAL crc=0x0e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12541000: uvm_test_top.env.sb [sb] BYTE #441 (0x53): EXPECTED crc=0x94  ACTUAL crc=0x94  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12561000: uvm_test_top.env.sb [sb] BYTE #442 (0x5c): EXPECTED crc=0x76  ACTUAL crc=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12601000: uvm_test_top.env.sb [sb] BYTE #443 (0x9f): EXPECTED crc=0x91  ACTUAL crc=0x91  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12631000: uvm_test_top.env.sb [sb] BYTE #444 (0x8b): EXPECTED crc=0x46  ACTUAL crc=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12661000: uvm_test_top.env.sb [sb] BYTE #445 (0x08): EXPECTED crc=0xed  ACTUAL crc=0xed  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12671000: uvm_test_top.env.sb [sb] BYTE #446 (0xae): EXPECTED crc=0xce  ACTUAL crc=0xce  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12701000: uvm_test_top.env.sb [sb] BYTE #447 (0x47): EXPECTED crc=0xb6  ACTUAL crc=0xb6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12711000: uvm_test_top.env.sb [sb] BYTE #448 (0x12): EXPECTED crc=0x75  ACTUAL crc=0x75  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12721000: uvm_test_top.env.sb [sb] BYTE #449 (0xa6): EXPECTED crc=0x37  ACTUAL crc=0x37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12731000: uvm_test_top.env.sb [sb] BYTE #450 (0x51): EXPECTED crc=0xb0  ACTUAL crc=0xb0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12771000: uvm_test_top.env.sb [sb] BYTE #451 (0xff): EXPECTED crc=0xea  ACTUAL crc=0xea  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12811000: uvm_test_top.env.sb [sb] BYTE #452 (0xc0): EXPECTED crc=0xd6  ACTUAL crc=0xd6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12851000: uvm_test_top.env.sb [sb] BYTE #453 (0x1a): EXPECTED crc=0x6a  ACTUAL crc=0x6a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12891000: uvm_test_top.env.sb [sb] BYTE #454 (0x95): EXPECTED crc=0xf3  ACTUAL crc=0xf3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12921000: uvm_test_top.env.sb [sb] BYTE #455 (0xa6): EXPECTED crc=0xac  ACTUAL crc=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12941000: uvm_test_top.env.sb [sb] BYTE #456 (0x91): EXPECTED crc=0xb3  ACTUAL crc=0xb3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 12951000: uvm_test_top.env.sb [sb] BYTE #457 (0x39): EXPECTED crc=0xbf  ACTUAL crc=0xbf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13021000: uvm_test_top.env.sb [sb] BYTE #458 (0x34): EXPECTED crc=0x8c  ACTUAL crc=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13061000: uvm_test_top.env.sb [sb] BYTE #459 (0xd4): EXPECTED crc=0x8f  ACTUAL crc=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13091000: uvm_test_top.env.sb [sb] BYTE #460 (0xd5): EXPECTED crc=0x81  ACTUAL crc=0x81  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13111000: uvm_test_top.env.sb [sb] BYTE #461 (0x1c): EXPECTED crc=0xda  ACTUAL crc=0xda  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13151000: uvm_test_top.env.sb [sb] BYTE #462 (0x81): EXPECTED crc=0x86  ACTUAL crc=0x86  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13171000: uvm_test_top.env.sb [sb] BYTE #463 (0x1a): EXPECTED crc=0xdd  ACTUAL crc=0xdd  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13201000: uvm_test_top.env.sb [sb] BYTE #464 (0x3d): EXPECTED crc=0xae  ACTUAL crc=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13241000: uvm_test_top.env.sb [sb] BYTE #465 (0x36): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13281000: uvm_test_top.env.sb [sb] BYTE #466 (0x21): EXPECTED crc=0xae  ACTUAL crc=0xae  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13361000: uvm_test_top.env.sb [sb] BYTE #467 (0x72): EXPECTED crc=0x59  ACTUAL crc=0x59  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13401000: uvm_test_top.env.sb [sb] BYTE #468 (0x30): EXPECTED crc=0x18  ACTUAL crc=0x18  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13431000: uvm_test_top.env.sb [sb] BYTE #469 (0xaf): EXPECTED crc=0x0c  ACTUAL crc=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13451000: uvm_test_top.env.sb [sb] BYTE #470 (0xe3): EXPECTED crc=0x83  ACTUAL crc=0x83  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13471000: uvm_test_top.env.sb [sb] BYTE #471 (0xcb): EXPECTED crc=0xff  ACTUAL crc=0xff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13481000: uvm_test_top.env.sb [sb] BYTE #472 (0x2c): EXPECTED crc=0x37  ACTUAL crc=0x37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13491000: uvm_test_top.env.sb [sb] BYTE #473 (0x40): EXPECTED crc=0x42  ACTUAL crc=0x42  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13501000: uvm_test_top.env.sb [sb] BYTE #474 (0x8f): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13521000: uvm_test_top.env.sb [sb] BYTE #475 (0x66): EXPECTED crc=0x31  ACTUAL crc=0x31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13551000: uvm_test_top.env.sb [sb] BYTE #476 (0x18): EXPECTED crc=0xdf  ACTUAL crc=0xdf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13641000: uvm_test_top.env.sb [sb] BYTE #477 (0x57): EXPECTED crc=0xa2  ACTUAL crc=0xa2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13681000: uvm_test_top.env.sb [sb] BYTE #478 (0xb8): EXPECTED crc=0x46  ACTUAL crc=0x46  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13711000: uvm_test_top.env.sb [sb] BYTE #479 (0xfa): EXPECTED crc=0x3d  ACTUAL crc=0x3d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13721000: uvm_test_top.env.sb [sb] BYTE #480 (0xf5): EXPECTED crc=0x76  ACTUAL crc=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13751000: uvm_test_top.env.sb [sb] BYTE #481 (0xd4): EXPECTED crc=0x67  ACTUAL crc=0x67  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13771000: uvm_test_top.env.sb [sb] BYTE #482 (0x55): EXPECTED crc=0x9e  ACTUAL crc=0x9e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13811000: uvm_test_top.env.sb [sb] BYTE #483 (0x95): EXPECTED crc=0x31  ACTUAL crc=0x31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13861000: uvm_test_top.env.sb [sb] BYTE #484 (0x7d): EXPECTED crc=0x74  ACTUAL crc=0x74  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13901000: uvm_test_top.env.sb [sb] BYTE #485 (0xe5): EXPECTED crc=0xfe  ACTUAL crc=0xfe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13941000: uvm_test_top.env.sb [sb] BYTE #486 (0x92): EXPECTED crc=0x03  ACTUAL crc=0x03  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 13981000: uvm_test_top.env.sb [sb] BYTE #487 (0x48): EXPECTED crc=0xf6  ACTUAL crc=0xf6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14011000: uvm_test_top.env.sb [sb] BYTE #488 (0x6c): EXPECTED crc=0xcf  ACTUAL crc=0xcf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14051000: uvm_test_top.env.sb [sb] BYTE #489 (0x78): EXPECTED crc=0x0c  ACTUAL crc=0x0c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14061000: uvm_test_top.env.sb [sb] BYTE #490 (0x74): EXPECTED crc=0x6f  ACTUAL crc=0x6f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14091000: uvm_test_top.env.sb [sb] BYTE #491 (0xf8): EXPECTED crc=0xec  ACTUAL crc=0xec  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14131000: uvm_test_top.env.sb [sb] BYTE #492 (0x57): EXPECTED crc=0x28  ACTUAL crc=0x28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14171000: uvm_test_top.env.sb [sb] BYTE #493 (0x66): EXPECTED crc=0xed  ACTUAL crc=0xed  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14201000: uvm_test_top.env.sb [sb] BYTE #494 (0x68): EXPECTED crc=0x92  ACTUAL crc=0x92  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14241000: uvm_test_top.env.sb [sb] BYTE #495 (0xa6): EXPECTED crc=0x8c  ACTUAL crc=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14271000: uvm_test_top.env.sb [sb] BYTE #496 (0x5e): EXPECTED crc=0x30  ACTUAL crc=0x30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14291000: uvm_test_top.env.sb [sb] BYTE #497 (0x53): EXPECTED crc=0x2e  ACTUAL crc=0x2e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14331000: uvm_test_top.env.sb [sb] BYTE #498 (0x26): EXPECTED crc=0x38  ACTUAL crc=0x38  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14361000: uvm_test_top.env.sb [sb] BYTE #499 (0x09): EXPECTED crc=0x3f  ACTUAL crc=0x3f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14371000: uvm_test_top.env.sb [sb] BYTE #500 (0xc6): EXPECTED crc=0xe1  ACTUAL crc=0xe1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14401000: uvm_test_top.env.sb [sb] BYTE #501 (0x45): EXPECTED crc=0x75  ACTUAL crc=0x75  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14411000: uvm_test_top.env.sb [sb] BYTE #502 (0x77): EXPECTED crc=0x0e  ACTUAL crc=0x0e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14481000: uvm_test_top.env.sb [sb] BYTE #503 (0x22): EXPECTED crc=0xee  ACTUAL crc=0xee  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14521000: uvm_test_top.env.sb [sb] BYTE #504 (0xd7): EXPECTED crc=0xaf  ACTUAL crc=0xaf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14591000: uvm_test_top.env.sb [sb] BYTE #505 (0x48): EXPECTED crc=0xff  ACTUAL crc=0xff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14601000: uvm_test_top.env.sb [sb] BYTE #506 (0x51): EXPECTED crc=0x43  ACTUAL crc=0x43  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14621000: uvm_test_top.env.sb [sb] BYTE #507 (0xd6): EXPECTED crc=0xe2  ACTUAL crc=0xe2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14631000: uvm_test_top.env.sb [sb] BYTE #508 (0xba): EXPECTED crc=0x8f  ACTUAL crc=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14641000: uvm_test_top.env.sb [sb] BYTE #509 (0x73): EXPECTED crc=0xfa  ACTUAL crc=0xfa  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14661000: uvm_test_top.env.sb [sb] BYTE #510 (0x03): EXPECTED crc=0xe1  ACTUAL crc=0xe1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14701000: uvm_test_top.env.sb [sb] BYTE #511 (0x69): EXPECTED crc=0xb1  ACTUAL crc=0xb1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14741000: uvm_test_top.env.sb [sb] BYTE #512 (0x7a): EXPECTED crc=0x7f  ACTUAL crc=0x7f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14761000: uvm_test_top.env.sb [sb] BYTE #513 (0xb2): EXPECTED crc=0x6d  ACTUAL crc=0x6d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14791000: uvm_test_top.env.sb [sb] BYTE #514 (0x4a): EXPECTED crc=0xf5  ACTUAL crc=0xf5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14801000: uvm_test_top.env.sb [sb] BYTE #515 (0x3d): EXPECTED crc=0x76  ACTUAL crc=0x76  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14831000: uvm_test_top.env.sb [sb] BYTE #516 (0xd9): EXPECTED crc=0x44  ACTUAL crc=0x44  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14901000: uvm_test_top.env.sb [sb] BYTE #517 (0xdd): EXPECTED crc=0x1d  ACTUAL crc=0x1d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14941000: uvm_test_top.env.sb [sb] BYTE #518 (0xe4): EXPECTED crc=0xe1  ACTUAL crc=0xe1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14951000: uvm_test_top.env.sb [sb] BYTE #519 (0xf4): EXPECTED crc=0x6b  ACTUAL crc=0x6b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14981000: uvm_test_top.env.sb [sb] BYTE #520 (0xce): EXPECTED crc=0x72  ACTUAL crc=0x72  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 14991000: uvm_test_top.env.sb [sb] BYTE #521 (0x86): EXPECTED crc=0xc2  ACTUAL crc=0xc2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15031000: uvm_test_top.env.sb [sb] BYTE #522 (0x1b): EXPECTED crc=0x01  ACTUAL crc=0x01  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15061000: uvm_test_top.env.sb [sb] BYTE #523 (0xb9): EXPECTED crc=0x21  ACTUAL crc=0x21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15081000: uvm_test_top.env.sb [sb] BYTE #524 (0xca): EXPECTED crc=0x9f  ACTUAL crc=0x9f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15121000: uvm_test_top.env.sb [sb] BYTE #525 (0x46): EXPECTED crc=0x01  ACTUAL crc=0x01  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15151000: uvm_test_top.env.sb [sb] BYTE #526 (0xd2): EXPECTED crc=0x37  ACTUAL crc=0x37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15241000: uvm_test_top.env.sb [sb] BYTE #527 (0x21): EXPECTED crc=0xe7  ACTUAL crc=0xe7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15271000: uvm_test_top.env.sb [sb] BYTE #528 (0x16): EXPECTED crc=0xd9  ACTUAL crc=0xd9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15291000: uvm_test_top.env.sb [sb] BYTE #529 (0x84): EXPECTED crc=0x94  ACTUAL crc=0x94  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15331000: uvm_test_top.env.sb [sb] BYTE #530 (0xca): EXPECTED crc=0x9d  ACTUAL crc=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15371000: uvm_test_top.env.sb [sb] BYTE #531 (0x9e): EXPECTED crc=0x09  ACTUAL crc=0x09  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15381000: uvm_test_top.env.sb [sb] BYTE #532 (0xb2): EXPECTED crc=0x28  ACTUAL crc=0x28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15411000: uvm_test_top.env.sb [sb] BYTE #533 (0x83): EXPECTED crc=0x58  ACTUAL crc=0x58  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15431000: uvm_test_top.env.sb [sb] BYTE #534 (0x71): EXPECTED crc=0xdf  ACTUAL crc=0xdf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15501000: uvm_test_top.env.sb [sb] BYTE #535 (0xe8): EXPECTED crc=0x96  ACTUAL crc=0x96  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15531000: uvm_test_top.env.sb [sb] BYTE #536 (0x09): EXPECTED crc=0xd4  ACTUAL crc=0xd4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15541000: uvm_test_top.env.sb [sb] BYTE #537 (0x8a): EXPECTED crc=0x9d  ACTUAL crc=0x9d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15551000: uvm_test_top.env.sb [sb] BYTE #538 (0x3c): EXPECTED crc=0x6e  ACTUAL crc=0x6e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15581000: uvm_test_top.env.sb [sb] BYTE #539 (0x70): EXPECTED crc=0x5a  ACTUAL crc=0x5a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15621000: uvm_test_top.env.sb [sb] BYTE #540 (0x71): EXPECTED crc=0xd1  ACTUAL crc=0xd1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15631000: uvm_test_top.env.sb [sb] BYTE #541 (0xd6): EXPECTED crc=0x15  ACTUAL crc=0x15  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15641000: uvm_test_top.env.sb [sb] BYTE #542 (0x4a): EXPECTED crc=0x9a  ACTUAL crc=0x9a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15681000: uvm_test_top.env.sb [sb] BYTE #543 (0x55): EXPECTED crc=0x63  ACTUAL crc=0x63  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15701000: uvm_test_top.env.sb [sb] BYTE #544 (0xdb): EXPECTED crc=0x21  ACTUAL crc=0x21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15761000: uvm_test_top.env.sb [sb] BYTE #545 (0xde): EXPECTED crc=0x14  ACTUAL crc=0x14  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15791000: uvm_test_top.env.sb [sb] BYTE #546 (0x47): EXPECTED crc=0xbe  ACTUAL crc=0xbe  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15821000: uvm_test_top.env.sb [sb] BYTE #547 (0xeb): EXPECTED crc=0xac  ACTUAL crc=0xac  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15861000: uvm_test_top.env.sb [sb] BYTE #548 (0xfa): EXPECTED crc=0xa5  ACTUAL crc=0xa5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15901000: uvm_test_top.env.sb [sb] BYTE #549 (0x6b): EXPECTED crc=0x64  ACTUAL crc=0x64  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15911000: uvm_test_top.env.sb [sb] BYTE #550 (0x01): EXPECTED crc=0x3c  ACTUAL crc=0x3c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15931000: uvm_test_top.env.sb [sb] BYTE #551 (0xbd): EXPECTED crc=0x8e  ACTUAL crc=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15961000: uvm_test_top.env.sb [sb] BYTE #552 (0xb6): EXPECTED crc=0x0b  ACTUAL crc=0x0b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 15991000: uvm_test_top.env.sb [sb] BYTE #553 (0x57): EXPECTED crc=0x93  ACTUAL crc=0x93  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16001000: uvm_test_top.env.sb [sb] BYTE #554 (0x38): EXPECTED crc=0x58  ACTUAL crc=0x58  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16071000: uvm_test_top.env.sb [sb] BYTE #555 (0x50): EXPECTED crc=0xb7  ACTUAL crc=0xb7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16081000: uvm_test_top.env.sb [sb] BYTE #556 (0x79): EXPECTED crc=0x64  ACTUAL crc=0x64  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16161000: uvm_test_top.env.sb [sb] BYTE #557 (0x82): EXPECTED crc=0x87  ACTUAL crc=0x87  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16191000: uvm_test_top.env.sb [sb] BYTE #558 (0xeb): EXPECTED crc=0x03  ACTUAL crc=0x03  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16221000: uvm_test_top.env.sb [sb] BYTE #559 (0x57): EXPECTED crc=0xab  ACTUAL crc=0xab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16251000: uvm_test_top.env.sb [sb] BYTE #560 (0x85): EXPECTED crc=0xca  ACTUAL crc=0xca  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16261000: uvm_test_top.env.sb [sb] BYTE #561 (0xc0): EXPECTED crc=0x36  ACTUAL crc=0x36  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16341000: uvm_test_top.env.sb [sb] BYTE #562 (0xe8): EXPECTED crc=0x96  ACTUAL crc=0x96  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16381000: uvm_test_top.env.sb [sb] BYTE #563 (0xb4): EXPECTED crc=0xee  ACTUAL crc=0xee  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16391000: uvm_test_top.env.sb [sb] BYTE #564 (0x29): EXPECTED crc=0x5b  ACTUAL crc=0x5b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16431000: uvm_test_top.env.sb [sb] BYTE #565 (0xf6): EXPECTED crc=0x4a  ACTUAL crc=0x4a  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16471000: uvm_test_top.env.sb [sb] BYTE #566 (0xa0): EXPECTED crc=0x98  ACTUAL crc=0x98  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16481000: uvm_test_top.env.sb [sb] BYTE #567 (0x9c): EXPECTED crc=0x1c  ACTUAL crc=0x1c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16521000: uvm_test_top.env.sb [sb] BYTE #568 (0xd8): EXPECTED crc=0x52  ACTUAL crc=0x52  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16551000: uvm_test_top.env.sb [sb] BYTE #569 (0x5a): EXPECTED crc=0x38  ACTUAL crc=0x38  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16581000: uvm_test_top.env.sb [sb] BYTE #570 (0x11): EXPECTED crc=0xdf  ACTUAL crc=0xdf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16621000: uvm_test_top.env.sb [sb] BYTE #571 (0xd0): EXPECTED crc=0x2d  ACTUAL crc=0x2d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16651000: uvm_test_top.env.sb [sb] BYTE #572 (0xa5): EXPECTED crc=0xb1  ACTUAL crc=0xb1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16721000: uvm_test_top.env.sb [sb] BYTE #573 (0xa2): EXPECTED crc=0x67  ACTUAL crc=0x67  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16751000: uvm_test_top.env.sb [sb] BYTE #574 (0xe6): EXPECTED crc=0x8e  ACTUAL crc=0x8e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16791000: uvm_test_top.env.sb [sb] BYTE #575 (0x70): EXPECTED crc=0xf4  ACTUAL crc=0xf4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16811000: uvm_test_top.env.sb [sb] BYTE #576 (0x6e): EXPECTED crc=0xcf  ACTUAL crc=0xcf  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16831000: uvm_test_top.env.sb [sb] BYTE #577 (0xd2): EXPECTED crc=0x53  ACTUAL crc=0x53  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16841000: uvm_test_top.env.sb [sb] BYTE #578 (0x71): EXPECTED crc=0xee  ACTUAL crc=0xee  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16881000: uvm_test_top.env.sb [sb] BYTE #579 (0x84): EXPECTED crc=0x11  ACTUAL crc=0x11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16911000: uvm_test_top.env.sb [sb] BYTE #580 (0x0e): EXPECTED crc=0x5d  ACTUAL crc=0x5d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16931000: uvm_test_top.env.sb [sb] BYTE #581 (0x05): EXPECTED crc=0x8f  ACTUAL crc=0x8f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16941000: uvm_test_top.env.sb [sb] BYTE #582 (0xa8): EXPECTED crc=0xf5  ACTUAL crc=0xf5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16951000: uvm_test_top.env.sb [sb] BYTE #583 (0x2c): EXPECTED crc=0x01  ACTUAL crc=0x01  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 16981000: uvm_test_top.env.sb [sb] BYTE #584 (0x99): EXPECTED crc=0xc1  ACTUAL crc=0xc1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 17001000: uvm_test_top.env.sb [sb] BYTE #585 (0xf5): EXPECTED crc=0x8c  ACTUAL crc=0x8c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(72) @ 17021000: uvm_test_top.env.sb [sb] BYTE #586 (0x77): EXPECTED crc=0xef  ACTUAL crc=0xef  MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 17181000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/crc8/tb/chk/cr_sb.sv(116) @ 17181000: uvm_test_top.env.sb [sb] summary: bytes=586 matched=586 mismatched=0 standard_vector_ok=2 standard_vector_bad=0 cg_crc=100.0% cg_len=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  593
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   589
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 17181 ns  Iteration: 55  Instance: /top
