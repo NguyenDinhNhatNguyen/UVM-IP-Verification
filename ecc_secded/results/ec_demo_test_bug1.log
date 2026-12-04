@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ec_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ec_cfg_pkg(fast)
+# Loading work.ec_tlm_pkg(fast)
+# Loading work.ec_seq_pkg(fast)
+# Loading work.ec_chk_pkg(fast)
+# Loading work.ec_agent_pkg(fast)
+# Loading work.ec_env_pkg(fast)
+# Loading work.ec_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.ec_if(fast)
+# Loading work.ecc_secded(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ec_demo_test...
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 161000: uvm_test_top.env.sb [sb] RESULT #1 ENC data=0x00000000: EXPECTED code=0x0000000000  ACTUAL code=0x0000000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 171000: uvm_test_top.env.sb [sb] RESULT #2 ENC data=0xffffffff: EXPECTED code=0x7effffffe8  ACTUAL code=0x7effffffe8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 181000: uvm_test_top.env.sb [sb] RESULT #3 ENC data=0xa5c35a3c: EXPECTED code=0x5370d646d5  ACTUAL code=0x5370d646d5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 191000: uvm_test_top.env.sb [sb] RESULT #4 ENC data=0x00000001: EXPECTED code=0x000000000f  ACTUAL code=0x000000000f  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 201000: uvm_test_top.env.sb [sb] RESULT #5 ENC data=0x00000002: EXPECTED code=0x0000000033  ACTUAL code=0x0000000033  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 211000: uvm_test_top.env.sb [sb] RESULT #6 ENC data=0x00000004: EXPECTED code=0x0000000055  ACTUAL code=0x0000000055  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 221000: uvm_test_top.env.sb [sb] RESULT #7 ENC data=0x00000008: EXPECTED code=0x0000000096  ACTUAL code=0x0000000096  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 231000: uvm_test_top.env.sb [sb] RESULT #8 ENC data=0x00000010: EXPECTED code=0x0000000303  ACTUAL code=0x0000000303  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 241000: uvm_test_top.env.sb [sb] RESULT #9 ENC data=0x00000020: EXPECTED code=0x0000000505  ACTUAL code=0x0000000505  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 251000: uvm_test_top.env.sb [sb] RESULT #10 ENC data=0x00000040: EXPECTED code=0x0000000906  ACTUAL code=0x0000000906  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 261000: uvm_test_top.env.sb [sb] RESULT #11 ENC data=0x00000080: EXPECTED code=0x0000001111  ACTUAL code=0x0000001111  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 271000: uvm_test_top.env.sb [sb] RESULT #12 ENC data=0x00000100: EXPECTED code=0x0000002112  ACTUAL code=0x0000002112  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 281000: uvm_test_top.env.sb [sb] RESULT #13 ENC data=0x00000200: EXPECTED code=0x0000004114  ACTUAL code=0x0000004114  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 291000: uvm_test_top.env.sb [sb] RESULT #14 ENC data=0x00000400: EXPECTED code=0x0000008117  ACTUAL code=0x0000008117  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 301000: uvm_test_top.env.sb [sb] RESULT #15 ENC data=0x00000800: EXPECTED code=0x0000030003  ACTUAL code=0x0000030003  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 311000: uvm_test_top.env.sb [sb] RESULT #16 ENC data=0x00001000: EXPECTED code=0x0000050005  ACTUAL code=0x0000050005  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 321000: uvm_test_top.env.sb [sb] RESULT #17 ENC data=0x00002000: EXPECTED code=0x0000090006  ACTUAL code=0x0000090006  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 331000: uvm_test_top.env.sb [sb] RESULT #18 ENC data=0x00004000: EXPECTED code=0x0000110011  ACTUAL code=0x0000110011  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 341000: uvm_test_top.env.sb [sb] RESULT #19 ENC data=0x00008000: EXPECTED code=0x0000210012  ACTUAL code=0x0000210012  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 351000: uvm_test_top.env.sb [sb] RESULT #20 ENC data=0x00010000: EXPECTED code=0x0000410014  ACTUAL code=0x0000410014  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 361000: uvm_test_top.env.sb [sb] RESULT #21 ENC data=0x00020000: EXPECTED code=0x0000810017  ACTUAL code=0x0000810017  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 371000: uvm_test_top.env.sb [sb] RESULT #22 ENC data=0x00040000: EXPECTED code=0x0001010101  ACTUAL code=0x0001010101  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 381000: uvm_test_top.env.sb [sb] RESULT #23 ENC data=0x00080000: EXPECTED code=0x0002010102  ACTUAL code=0x0002010102  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 391000: uvm_test_top.env.sb [sb] RESULT #24 ENC data=0x00100000: EXPECTED code=0x0004010104  ACTUAL code=0x0004010104  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 401000: uvm_test_top.env.sb [sb] RESULT #25 ENC data=0x00200000: EXPECTED code=0x0008010107  ACTUAL code=0x0008010107  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 411000: uvm_test_top.env.sb [sb] RESULT #26 ENC data=0x00400000: EXPECTED code=0x0010010110  ACTUAL code=0x0010010110  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 421000: uvm_test_top.env.sb [sb] RESULT #27 ENC data=0x00800000: EXPECTED code=0x0020010113  ACTUAL code=0x0020010113  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 431000: uvm_test_top.env.sb [sb] RESULT #28 ENC data=0x01000000: EXPECTED code=0x0040010115  ACTUAL code=0x0040010115  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 441000: uvm_test_top.env.sb [sb] RESULT #29 ENC data=0x02000000: EXPECTED code=0x0080010116  ACTUAL code=0x0080010116  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 451000: uvm_test_top.env.sb [sb] RESULT #30 ENC data=0x04000000: EXPECTED code=0x0300000003  ACTUAL code=0x0300000003  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 461000: uvm_test_top.env.sb [sb] RESULT #31 ENC data=0x08000000: EXPECTED code=0x0500000005  ACTUAL code=0x0500000005  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 471000: uvm_test_top.env.sb [sb] RESULT #32 ENC data=0x10000000: EXPECTED code=0x0900000006  ACTUAL code=0x0900000006  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 481000: uvm_test_top.env.sb [sb] RESULT #33 ENC data=0x20000000: EXPECTED code=0x1100000011  ACTUAL code=0x1100000011  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 491000: uvm_test_top.env.sb [sb] RESULT #34 ENC data=0x40000000: EXPECTED code=0x2100000012  ACTUAL code=0x2100000012  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 501000: uvm_test_top.env.sb [sb] RESULT #35 ENC data=0x80000000: EXPECTED code=0x4100000014  ACTUAL code=0x4100000014  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 531000: uvm_test_top.env.sb [sb] RESULT #36 DEC code=0x0000000000: EXPECTED data=0x00000000 sec=0 ded=0 pos=0  ACTUAL data=0x00000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 541000: uvm_test_top.env.sb [sb] RESULT #37 DEC code=0x7effffffe8: EXPECTED data=0xffffffff sec=0 ded=0 pos=0  ACTUAL data=0xffffffff sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 551000: uvm_test_top.env.sb [sb] RESULT #38 DEC code=0x5370d646d5: EXPECTED data=0xa5c35a3c sec=0 ded=0 pos=0  ACTUAL data=0xa5c35a3c sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 561000: uvm_test_top.env.sb [sb] RESULT #39 DEC code=0x000000000f: EXPECTED data=0x00000001 sec=0 ded=0 pos=0  ACTUAL data=0x00000001 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 571000: uvm_test_top.env.sb [sb] RESULT #40 DEC code=0x0000000033: EXPECTED data=0x00000002 sec=0 ded=0 pos=0  ACTUAL data=0x00000002 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 581000: uvm_test_top.env.sb [sb] RESULT #41 DEC code=0x0000000055: EXPECTED data=0x00000004 sec=0 ded=0 pos=0  ACTUAL data=0x00000004 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 591000: uvm_test_top.env.sb [sb] RESULT #42 DEC code=0x0000000096: EXPECTED data=0x00000008 sec=0 ded=0 pos=0  ACTUAL data=0x00000008 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 601000: uvm_test_top.env.sb [sb] RESULT #43 DEC code=0x0000000303: EXPECTED data=0x00000010 sec=0 ded=0 pos=0  ACTUAL data=0x00000010 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 611000: uvm_test_top.env.sb [sb] RESULT #44 DEC code=0x0000000505: EXPECTED data=0x00000020 sec=0 ded=0 pos=0  ACTUAL data=0x00000020 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 621000: uvm_test_top.env.sb [sb] RESULT #45 DEC code=0x0000000906: EXPECTED data=0x00000040 sec=0 ded=0 pos=0  ACTUAL data=0x00000040 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 631000: uvm_test_top.env.sb [sb] RESULT #46 DEC code=0x0000001111: EXPECTED data=0x00000080 sec=0 ded=0 pos=0  ACTUAL data=0x00000080 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 641000: uvm_test_top.env.sb [sb] RESULT #47 DEC code=0x0000002112: EXPECTED data=0x00000100 sec=0 ded=0 pos=0  ACTUAL data=0x00000100 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 651000: uvm_test_top.env.sb [sb] RESULT #48 DEC code=0x0000004114: EXPECTED data=0x00000200 sec=0 ded=0 pos=0  ACTUAL data=0x00000200 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 661000: uvm_test_top.env.sb [sb] RESULT #49 DEC code=0x0000008117: EXPECTED data=0x00000400 sec=0 ded=0 pos=0  ACTUAL data=0x00000400 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 671000: uvm_test_top.env.sb [sb] RESULT #50 DEC code=0x0000030003: EXPECTED data=0x00000800 sec=0 ded=0 pos=0  ACTUAL data=0x00000800 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 681000: uvm_test_top.env.sb [sb] RESULT #51 DEC code=0x0000050005: EXPECTED data=0x00001000 sec=0 ded=0 pos=0  ACTUAL data=0x00001000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 691000: uvm_test_top.env.sb [sb] RESULT #52 DEC code=0x0000090006: EXPECTED data=0x00002000 sec=0 ded=0 pos=0  ACTUAL data=0x00002000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 701000: uvm_test_top.env.sb [sb] RESULT #53 DEC code=0x0000110011: EXPECTED data=0x00004000 sec=0 ded=0 pos=0  ACTUAL data=0x00004000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 711000: uvm_test_top.env.sb [sb] RESULT #54 DEC code=0x0000210012: EXPECTED data=0x00008000 sec=0 ded=0 pos=0  ACTUAL data=0x00008000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 721000: uvm_test_top.env.sb [sb] RESULT #55 DEC code=0x0000410014: EXPECTED data=0x00010000 sec=0 ded=0 pos=0  ACTUAL data=0x00010000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 731000: uvm_test_top.env.sb [sb] RESULT #56 DEC code=0x0000810017: EXPECTED data=0x00020000 sec=0 ded=0 pos=0  ACTUAL data=0x00020000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 741000: uvm_test_top.env.sb [sb] RESULT #57 DEC code=0x0001010101: EXPECTED data=0x00040000 sec=0 ded=0 pos=0  ACTUAL data=0x00040000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 751000: uvm_test_top.env.sb [sb] RESULT #58 DEC code=0x0002010102: EXPECTED data=0x00080000 sec=0 ded=0 pos=0  ACTUAL data=0x00080000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 761000: uvm_test_top.env.sb [sb] RESULT #59 DEC code=0x0004010104: EXPECTED data=0x00100000 sec=0 ded=0 pos=0  ACTUAL data=0x00100000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 771000: uvm_test_top.env.sb [sb] RESULT #60 DEC code=0x0008010107: EXPECTED data=0x00200000 sec=0 ded=0 pos=0  ACTUAL data=0x00200000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 781000: uvm_test_top.env.sb [sb] RESULT #61 DEC code=0x0010010110: EXPECTED data=0x00400000 sec=0 ded=0 pos=0  ACTUAL data=0x00400000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 791000: uvm_test_top.env.sb [sb] RESULT #62 DEC code=0x0020010113: EXPECTED data=0x00800000 sec=0 ded=0 pos=0  ACTUAL data=0x00800000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 801000: uvm_test_top.env.sb [sb] RESULT #63 DEC code=0x0040010115: EXPECTED data=0x01000000 sec=0 ded=0 pos=0  ACTUAL data=0x01000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 811000: uvm_test_top.env.sb [sb] RESULT #64 DEC code=0x0080010116: EXPECTED data=0x02000000 sec=0 ded=0 pos=0  ACTUAL data=0x02000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 821000: uvm_test_top.env.sb [sb] RESULT #65 DEC code=0x0300000003: EXPECTED data=0x04000000 sec=0 ded=0 pos=0  ACTUAL data=0x04000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 831000: uvm_test_top.env.sb [sb] RESULT #66 DEC code=0x0500000005: EXPECTED data=0x08000000 sec=0 ded=0 pos=0  ACTUAL data=0x08000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 841000: uvm_test_top.env.sb [sb] RESULT #67 DEC code=0x0900000006: EXPECTED data=0x10000000 sec=0 ded=0 pos=0  ACTUAL data=0x10000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 851000: uvm_test_top.env.sb [sb] RESULT #68 DEC code=0x1100000011: EXPECTED data=0x20000000 sec=0 ded=0 pos=0  ACTUAL data=0x20000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 861000: uvm_test_top.env.sb [sb] RESULT #69 DEC code=0x2100000012: EXPECTED data=0x40000000 sec=0 ded=0 pos=0  ACTUAL data=0x40000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 871000: uvm_test_top.env.sb [sb] RESULT #70 DEC code=0x4100000014: EXPECTED data=0x80000000 sec=0 ded=0 pos=0  ACTUAL data=0x80000000 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 901000: uvm_test_top.env.sb [sb] RESULT #71 DEC code=0x0000000001: EXPECTED data=0x00000000 sec=1 ded=0 pos=0  ACTUAL data=0x00000000 sec=1 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 911000: uvm_test_top.env.sb [sb] RESULT #72 DEC code=0x0000000002: EXPECTED data=0x00000000 sec=1 ded=0 pos=1  ACTUAL data=0x00000000 sec=1 ded=0 pos=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 921000: uvm_test_top.env.sb [sb] RESULT #73 DEC code=0x0000000004: EXPECTED data=0x00000000 sec=1 ded=0 pos=2  ACTUAL data=0x00000000 sec=1 ded=0 pos=2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 931000: uvm_test_top.env.sb [sb] RESULT #74 DEC code=0x0000000008: EXPECTED data=0x00000000 sec=1 ded=0 pos=3  ACTUAL data=0x00000000 sec=1 ded=0 pos=3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 941000: uvm_test_top.env.sb [sb] RESULT #75 DEC code=0x0000000010: EXPECTED data=0x00000000 sec=1 ded=0 pos=4  ACTUAL data=0x00000000 sec=1 ded=0 pos=4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 951000: uvm_test_top.env.sb [sb] RESULT #76 DEC code=0x0000000020: EXPECTED data=0x00000000 sec=1 ded=0 pos=5  ACTUAL data=0x00000000 sec=1 ded=0 pos=5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 961000: uvm_test_top.env.sb [sb] RESULT #77 DEC code=0x0000000040: EXPECTED data=0x00000000 sec=1 ded=0 pos=6  ACTUAL data=0x00000000 sec=1 ded=0 pos=6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 971000: uvm_test_top.env.sb [sb] RESULT #78 DEC code=0x0000000080: EXPECTED data=0x00000000 sec=1 ded=0 pos=7  ACTUAL data=0x00000000 sec=1 ded=0 pos=7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 981000: uvm_test_top.env.sb [sb] RESULT #79 DEC code=0x0000000100: EXPECTED data=0x00000000 sec=1 ded=0 pos=8  ACTUAL data=0x00000000 sec=1 ded=0 pos=8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 991000: uvm_test_top.env.sb [sb] RESULT #80 DEC code=0x0000000200: EXPECTED data=0x00000000 sec=1 ded=0 pos=9  ACTUAL data=0x00000000 sec=1 ded=0 pos=9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1001000: uvm_test_top.env.sb [sb] RESULT #81 DEC code=0x0000000400: EXPECTED data=0x00000000 sec=1 ded=0 pos=10  ACTUAL data=0x00000000 sec=1 ded=0 pos=10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1011000: uvm_test_top.env.sb [sb] RESULT #82 DEC code=0x0000000800: EXPECTED data=0x00000000 sec=1 ded=0 pos=11  ACTUAL data=0x00000000 sec=1 ded=0 pos=11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1021000: uvm_test_top.env.sb [sb] RESULT #83 DEC code=0x0000001000: EXPECTED data=0x00000000 sec=1 ded=0 pos=12  ACTUAL data=0x00000000 sec=1 ded=0 pos=12  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1031000: uvm_test_top.env.sb [sb] RESULT #84 DEC code=0x0000002000: EXPECTED data=0x00000000 sec=1 ded=0 pos=13  ACTUAL data=0x00000000 sec=1 ded=0 pos=13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1041000: uvm_test_top.env.sb [sb] RESULT #85 DEC code=0x0000004000: EXPECTED data=0x00000000 sec=1 ded=0 pos=14  ACTUAL data=0x00000000 sec=1 ded=0 pos=14  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1051000: uvm_test_top.env.sb [sb] RESULT #86 DEC code=0x0000008000: EXPECTED data=0x00000000 sec=1 ded=0 pos=15  ACTUAL data=0x00000000 sec=1 ded=0 pos=15  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1061000: uvm_test_top.env.sb [sb] RESULT #87 DEC code=0x0000010000: EXPECTED data=0x00000000 sec=1 ded=0 pos=16  ACTUAL data=0x00000000 sec=1 ded=0 pos=16  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1071000: uvm_test_top.env.sb [sb] RESULT #88 DEC code=0x0000020000: EXPECTED data=0x00000000 sec=1 ded=0 pos=17  ACTUAL data=0x00000000 sec=1 ded=0 pos=17  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1081000: uvm_test_top.env.sb [sb] RESULT #89 DEC code=0x0000040000: EXPECTED data=0x00000000 sec=1 ded=0 pos=18  ACTUAL data=0x00000000 sec=1 ded=0 pos=18  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1091000: uvm_test_top.env.sb [sb] RESULT #90 DEC code=0x0000080000: EXPECTED data=0x00000000 sec=1 ded=0 pos=19  ACTUAL data=0x00000000 sec=1 ded=0 pos=19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1101000: uvm_test_top.env.sb [sb] RESULT #91 DEC code=0x0000100000: EXPECTED data=0x00000000 sec=1 ded=0 pos=20  ACTUAL data=0x00000000 sec=1 ded=0 pos=20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1111000: uvm_test_top.env.sb [sb] RESULT #92 DEC code=0x0000200000: EXPECTED data=0x00000000 sec=1 ded=0 pos=21  ACTUAL data=0x00000000 sec=1 ded=0 pos=21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1121000: uvm_test_top.env.sb [sb] RESULT #93 DEC code=0x0000400000: EXPECTED data=0x00000000 sec=1 ded=0 pos=22  ACTUAL data=0x00000000 sec=1 ded=0 pos=22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1131000: uvm_test_top.env.sb [sb] RESULT #94 DEC code=0x0000800000: EXPECTED data=0x00000000 sec=1 ded=0 pos=23  ACTUAL data=0x00000000 sec=1 ded=0 pos=23  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1141000: uvm_test_top.env.sb [sb] RESULT #95 DEC code=0x0001000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=24  ACTUAL data=0x00000000 sec=1 ded=0 pos=24  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1151000: uvm_test_top.env.sb [sb] RESULT #96 DEC code=0x0002000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=25  ACTUAL data=0x00000000 sec=1 ded=0 pos=25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1161000: uvm_test_top.env.sb [sb] RESULT #97 DEC code=0x0004000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=26  ACTUAL data=0x00000000 sec=1 ded=0 pos=26  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1171000: uvm_test_top.env.sb [sb] RESULT #98 DEC code=0x0008000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=27  ACTUAL data=0x00000000 sec=1 ded=0 pos=27  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1181000: uvm_test_top.env.sb [sb] RESULT #99 DEC code=0x0010000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=28  ACTUAL data=0x00000000 sec=1 ded=0 pos=28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1191000: uvm_test_top.env.sb [sb] RESULT #100 DEC code=0x0020000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=29  ACTUAL data=0x00000000 sec=1 ded=0 pos=29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1201000: uvm_test_top.env.sb [sb] RESULT #101 DEC code=0x0040000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=30  ACTUAL data=0x00000000 sec=1 ded=0 pos=30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1211000: uvm_test_top.env.sb [sb] RESULT #102 DEC code=0x0080000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=31  ACTUAL data=0x00000000 sec=1 ded=0 pos=31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1221000: uvm_test_top.env.sb [sb] RESULT #103 DEC code=0x0100000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=32  ACTUAL data=0x00000000 sec=1 ded=0 pos=32  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1231000: uvm_test_top.env.sb [sb] RESULT #104 DEC code=0x0200000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=33  ACTUAL data=0x00000000 sec=1 ded=0 pos=33  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1241000: uvm_test_top.env.sb [sb] RESULT #105 DEC code=0x0400000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=34  ACTUAL data=0x00000000 sec=1 ded=0 pos=34  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1251000: uvm_test_top.env.sb [sb] RESULT #106 DEC code=0x0800000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=35  ACTUAL data=0x00000000 sec=1 ded=0 pos=35  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1261000: uvm_test_top.env.sb [sb] RESULT #107 DEC code=0x1000000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=36  ACTUAL data=0x00000000 sec=1 ded=0 pos=36  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1271000: uvm_test_top.env.sb [sb] RESULT #108 DEC code=0x2000000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=37  ACTUAL data=0x00000000 sec=1 ded=0 pos=37  MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(80) @ 1281000: uvm_test_top.env.sb [sb] RESULT #109 DEC code=0x4000000000: EXPECTED data=0x00000000 sec=1 ded=0 pos=38  ACTUAL data=0x80000000 sec=1 ded=0 pos=38  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1291000: uvm_test_top.env.sb [sb] RESULT #110 DEC code=0x7effffffe9: EXPECTED data=0xffffffff sec=1 ded=0 pos=0  ACTUAL data=0xffffffff sec=1 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1301000: uvm_test_top.env.sb [sb] RESULT #111 DEC code=0x7effffffea: EXPECTED data=0xffffffff sec=1 ded=0 pos=1  ACTUAL data=0xffffffff sec=1 ded=0 pos=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1311000: uvm_test_top.env.sb [sb] RESULT #112 DEC code=0x7effffffec: EXPECTED data=0xffffffff sec=1 ded=0 pos=2  ACTUAL data=0xffffffff sec=1 ded=0 pos=2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1321000: uvm_test_top.env.sb [sb] RESULT #113 DEC code=0x7effffffe0: EXPECTED data=0xffffffff sec=1 ded=0 pos=3  ACTUAL data=0xffffffff sec=1 ded=0 pos=3  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1331000: uvm_test_top.env.sb [sb] RESULT #114 DEC code=0x7efffffff8: EXPECTED data=0xffffffff sec=1 ded=0 pos=4  ACTUAL data=0xffffffff sec=1 ded=0 pos=4  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1341000: uvm_test_top.env.sb [sb] RESULT #115 DEC code=0x7effffffc8: EXPECTED data=0xffffffff sec=1 ded=0 pos=5  ACTUAL data=0xffffffff sec=1 ded=0 pos=5  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1351000: uvm_test_top.env.sb [sb] RESULT #116 DEC code=0x7effffffa8: EXPECTED data=0xffffffff sec=1 ded=0 pos=6  ACTUAL data=0xffffffff sec=1 ded=0 pos=6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1361000: uvm_test_top.env.sb [sb] RESULT #117 DEC code=0x7effffff68: EXPECTED data=0xffffffff sec=1 ded=0 pos=7  ACTUAL data=0xffffffff sec=1 ded=0 pos=7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1371000: uvm_test_top.env.sb [sb] RESULT #118 DEC code=0x7efffffee8: EXPECTED data=0xffffffff sec=1 ded=0 pos=8  ACTUAL data=0xffffffff sec=1 ded=0 pos=8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1381000: uvm_test_top.env.sb [sb] RESULT #119 DEC code=0x7efffffde8: EXPECTED data=0xffffffff sec=1 ded=0 pos=9  ACTUAL data=0xffffffff sec=1 ded=0 pos=9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1391000: uvm_test_top.env.sb [sb] RESULT #120 DEC code=0x7efffffbe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=10  ACTUAL data=0xffffffff sec=1 ded=0 pos=10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1401000: uvm_test_top.env.sb [sb] RESULT #121 DEC code=0x7efffff7e8: EXPECTED data=0xffffffff sec=1 ded=0 pos=11  ACTUAL data=0xffffffff sec=1 ded=0 pos=11  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1411000: uvm_test_top.env.sb [sb] RESULT #122 DEC code=0x7effffefe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=12  ACTUAL data=0xffffffff sec=1 ded=0 pos=12  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1421000: uvm_test_top.env.sb [sb] RESULT #123 DEC code=0x7effffdfe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=13  ACTUAL data=0xffffffff sec=1 ded=0 pos=13  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1431000: uvm_test_top.env.sb [sb] RESULT #124 DEC code=0x7effffbfe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=14  ACTUAL data=0xffffffff sec=1 ded=0 pos=14  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1441000: uvm_test_top.env.sb [sb] RESULT #125 DEC code=0x7effff7fe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=15  ACTUAL data=0xffffffff sec=1 ded=0 pos=15  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1451000: uvm_test_top.env.sb [sb] RESULT #126 DEC code=0x7efffeffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=16  ACTUAL data=0xffffffff sec=1 ded=0 pos=16  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1461000: uvm_test_top.env.sb [sb] RESULT #127 DEC code=0x7efffdffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=17  ACTUAL data=0xffffffff sec=1 ded=0 pos=17  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1471000: uvm_test_top.env.sb [sb] RESULT #128 DEC code=0x7efffbffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=18  ACTUAL data=0xffffffff sec=1 ded=0 pos=18  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1481000: uvm_test_top.env.sb [sb] RESULT #129 DEC code=0x7efff7ffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=19  ACTUAL data=0xffffffff sec=1 ded=0 pos=19  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1491000: uvm_test_top.env.sb [sb] RESULT #130 DEC code=0x7effefffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=20  ACTUAL data=0xffffffff sec=1 ded=0 pos=20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1501000: uvm_test_top.env.sb [sb] RESULT #131 DEC code=0x7effdfffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=21  ACTUAL data=0xffffffff sec=1 ded=0 pos=21  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1511000: uvm_test_top.env.sb [sb] RESULT #132 DEC code=0x7effbfffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=22  ACTUAL data=0xffffffff sec=1 ded=0 pos=22  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1521000: uvm_test_top.env.sb [sb] RESULT #133 DEC code=0x7eff7fffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=23  ACTUAL data=0xffffffff sec=1 ded=0 pos=23  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1531000: uvm_test_top.env.sb [sb] RESULT #134 DEC code=0x7efeffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=24  ACTUAL data=0xffffffff sec=1 ded=0 pos=24  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1541000: uvm_test_top.env.sb [sb] RESULT #135 DEC code=0x7efdffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=25  ACTUAL data=0xffffffff sec=1 ded=0 pos=25  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1551000: uvm_test_top.env.sb [sb] RESULT #136 DEC code=0x7efbffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=26  ACTUAL data=0xffffffff sec=1 ded=0 pos=26  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1561000: uvm_test_top.env.sb [sb] RESULT #137 DEC code=0x7ef7ffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=27  ACTUAL data=0xffffffff sec=1 ded=0 pos=27  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1571000: uvm_test_top.env.sb [sb] RESULT #138 DEC code=0x7eefffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=28  ACTUAL data=0xffffffff sec=1 ded=0 pos=28  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1581000: uvm_test_top.env.sb [sb] RESULT #139 DEC code=0x7edfffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=29  ACTUAL data=0xffffffff sec=1 ded=0 pos=29  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1591000: uvm_test_top.env.sb [sb] RESULT #140 DEC code=0x7ebfffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=30  ACTUAL data=0xffffffff sec=1 ded=0 pos=30  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1601000: uvm_test_top.env.sb [sb] RESULT #141 DEC code=0x7e7fffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=31  ACTUAL data=0xffffffff sec=1 ded=0 pos=31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1611000: uvm_test_top.env.sb [sb] RESULT #142 DEC code=0x7fffffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=32  ACTUAL data=0xffffffff sec=1 ded=0 pos=32  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 1621000: uvm_test_top.env.sb [sb] RESULT #143 DEC code=0x7cffffffe8: EXPECTED data=0xffffffff sec=1 ded=0 pos=33  ACTUAL data=0xffffffff sec=1 ded=0 pos=33  MATCHED
+# ... [log trimmed for the repository: 1294 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13371000: uvm_test_top.env.sb [sb] RESULT #1198 DEC code=0x4161a766c3: EXPECTED data=0x81869b3c sec=0 ded=1 pos=0  ACTUAL data=0x81869b3c sec=0 ded=1 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13391000: uvm_test_top.env.sb [sb] RESULT #1199 DEC code=0x7dcc06a435: EXPECTED data=0xfb301f22 sec=1 ded=0 pos=14  ACTUAL data=0xfb301f22 sec=1 ded=0 pos=14  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13401000: uvm_test_top.env.sb [sb] RESULT #1200 DEC code=0x6097c22fd9: EXPECTED data=0xc25f097d sec=0 ded=0 pos=0  ACTUAL data=0xc25f097d sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13411000: uvm_test_top.env.sb [sb] RESULT #1201 DEC code=0x3fd6a20189: EXPECTED data=0x7f5a8809 sec=0 ded=0 pos=0  ACTUAL data=0x7f5a8809 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13421000: uvm_test_top.env.sb [sb] RESULT #1202 DEC code=0x1701839a01: EXPECTED data=0x2c060cd0 sec=1 ded=0 pos=8  ACTUAL data=0x2c060cd0 sec=1 ded=0 pos=8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 13431000: uvm_test_top.env.sb [sb] RESULT #1203 ENC data=0xcc356ae2: EXPECTED code=0x660d5b5d37  ACTUAL code=0x660d5b5d37  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13441000: uvm_test_top.env.sb [sb] RESULT #1204 DEC code=0x05e15055bb: EXPECTED data=0x0b8542ab sec=0 ded=0 pos=0  ACTUAL data=0x0b8542ab sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13451000: uvm_test_top.env.sb [sb] RESULT #1205 DEC code=0x17a09c7e0f: EXPECTED data=0x2e8273f1 sec=0 ded=0 pos=0  ACTUAL data=0x2e8273f1 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13461000: uvm_test_top.env.sb [sb] RESULT #1206 DEC code=0x112325f2d9: EXPECTED data=0x208c979d sec=0 ded=0 pos=0  ACTUAL data=0x208c979d sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 13471000: uvm_test_top.env.sb [sb] RESULT #1207 ENC data=0xbc34c398: EXPECTED code=0x5f0d317386  ACTUAL code=0x5f0d317386  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13481000: uvm_test_top.env.sb [sb] RESULT #1208 DEC code=0x4255cd7d6a: EXPECTED data=0x855733e7 sec=1 ded=0 pos=16  ACTUAL data=0x855733e7 sec=1 ded=0 pos=16  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13491000: uvm_test_top.env.sb [sb] RESULT #1209 DEC code=0x60656fde22: EXPECTED data=0xc195bef2 sec=0 ded=0 pos=0  ACTUAL data=0xc195bef2 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13501000: uvm_test_top.env.sb [sb] RESULT #1210 DEC code=0x78e148f377: EXPECTED data=0xf3852796 sec=0 ded=0 pos=0  ACTUAL data=0xf3852796 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13511000: uvm_test_top.env.sb [sb] RESULT #1211 DEC code=0x6c3600a0c6: EXPECTED data=0xd8d8050c sec=0 ded=0 pos=0  ACTUAL data=0xd8d8050c sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(61) @ 13521000: uvm_test_top.env.sb [sb] RESULT #1212 ENC data=0x2cc7c401: EXPECTED code=0x1731f1800d  ACTUAL code=0x1731f1800d  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13531000: uvm_test_top.env.sb [sb] RESULT #1213 DEC code=0x1ba548172d: EXPECTED data=0x369520b3 sec=0 ded=0 pos=0  ACTUAL data=0x369520b3 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13561000: uvm_test_top.env.sb [sb] RESULT #1214 DEC code=0x3c31adb529: EXPECTED data=0x78c6b5a3 sec=0 ded=0 pos=0  ACTUAL data=0x78c6b5a3 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13571000: uvm_test_top.env.sb [sb] RESULT #1215 DEC code=0x609779add3: EXPECTED data=0xc25de56c sec=0 ded=0 pos=0  ACTUAL data=0xc25de56c sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13581000: uvm_test_top.env.sb [sb] RESULT #1216 DEC code=0x412192d3ae: EXPECTED data=0x82864e9b sec=1 ded=0 pos=31  ACTUAL data=0x82864e9b sec=1 ded=0 pos=31  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13591000: uvm_test_top.env.sb [sb] RESULT #1217 DEC code=0x600cf57282: EXPECTED data=0xc033d398 sec=0 ded=0 pos=0  ACTUAL data=0xc033d398 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13601000: uvm_test_top.env.sb [sb] RESULT #1218 DEC code=0x17857ad0a5: EXPECTED data=0x2e15ee8a sec=1 ded=0 pos=2  ACTUAL data=0x2e15ee8a sec=1 ded=0 pos=2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13611000: uvm_test_top.env.sb [sb] RESULT #1219 DEC code=0x0084094436: EXPECTED data=0x02102222 sec=0 ded=0 pos=0  ACTUAL data=0x02102222 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(76) @ 13621000: uvm_test_top.env.sb [sb] RESULT #1220 DEC code=0x2ecba1835e: EXPECTED data=0x5f2e8415 sec=0 ded=0 pos=0  ACTUAL data=0x5f2e8415 sec=0 ded=0 pos=0  MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 13761000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/ecc_secded/tb/chk/ec_sb.sv(103) @ 13761000: uvm_test_top.env.sb [sb] summary: results=1220 matched=1217 mismatched=3 encodes=125 single_errors=166 double_errors=780 cg_ec=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO : 1222
+# UVM_WARNING :    0
+# UVM_ERROR :    3
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]  1221
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 13761 ns  Iteration: 55  Instance: /top
