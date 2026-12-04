@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=db_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.db_cfg_pkg(fast)
+# Loading work.db_tlm_pkg(fast)
+# Loading work.db_seq_pkg(fast)
+# Loading work.db_chk_pkg(fast)
+# Loading work.db_agent_pkg(fast)
+# Loading work.db_env_pkg(fast)
+# Loading work.db_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.db_if(fast)
+# Loading work.debouncer(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test db_demo_test...
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 41000: uvm_test_top.env.sb [sb] CLOCK #1 rst=1 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 51000: uvm_test_top.env.sb [sb] CLOCK #2 rst=1 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 61000: uvm_test_top.env.sb [sb] CLOCK #3 rst=1 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 71000: uvm_test_top.env.sb [sb] CLOCK #4 rst=1 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 81000: uvm_test_top.env.sb [sb] CLOCK #5 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 91000: uvm_test_top.env.sb [sb] CLOCK #6 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 101000: uvm_test_top.env.sb [sb] CLOCK #7 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 111000: uvm_test_top.env.sb [sb] CLOCK #8 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 121000: uvm_test_top.env.sb [sb] CLOCK #9 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 131000: uvm_test_top.env.sb [sb] CLOCK #10 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 141000: uvm_test_top.env.sb [sb] CLOCK #11 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 151000: uvm_test_top.env.sb [sb] CLOCK #12 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 161000: uvm_test_top.env.sb [sb] CLOCK #13 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 171000: uvm_test_top.env.sb [sb] CLOCK #14 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 181000: uvm_test_top.env.sb [sb] CLOCK #15 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 191000: uvm_test_top.env.sb [sb] CLOCK #16 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 201000: uvm_test_top.env.sb [sb] CLOCK #17 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 211000: uvm_test_top.env.sb [sb] CLOCK #18 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 221000: uvm_test_top.env.sb [sb] CLOCK #19 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 231000: uvm_test_top.env.sb [sb] CLOCK #20 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 241000: uvm_test_top.env.sb [sb] CLOCK #21 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 251000: uvm_test_top.env.sb [sb] CLOCK #22 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 261000: uvm_test_top.env.sb [sb] CLOCK #23 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 271000: uvm_test_top.env.sb [sb] CLOCK #24 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 281000: uvm_test_top.env.sb [sb] CLOCK #25 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 291000: uvm_test_top.env.sb [sb] CLOCK #26 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 301000: uvm_test_top.env.sb [sb] CLOCK #27 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 311000: uvm_test_top.env.sb [sb] CLOCK #28 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 321000: uvm_test_top.env.sb [sb] CLOCK #29 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 331000: uvm_test_top.env.sb [sb] CLOCK #30 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 341000: uvm_test_top.env.sb [sb] CLOCK #31 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 351000: uvm_test_top.env.sb [sb] CLOCK #32 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 361000: uvm_test_top.env.sb [sb] CLOCK #33 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 371000: uvm_test_top.env.sb [sb] CLOCK #34 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 381000: uvm_test_top.env.sb [sb] CLOCK #35 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 391000: uvm_test_top.env.sb [sb] CLOCK #36 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 401000: uvm_test_top.env.sb [sb] CLOCK #37 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 411000: uvm_test_top.env.sb [sb] CLOCK #38 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 421000: uvm_test_top.env.sb [sb] CLOCK #39 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 431000: uvm_test_top.env.sb [sb] CLOCK #40 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 441000: uvm_test_top.env.sb [sb] CLOCK #41 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 451000: uvm_test_top.env.sb [sb] CLOCK #42 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 461000: uvm_test_top.env.sb [sb] CLOCK #43 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 471000: uvm_test_top.env.sb [sb] CLOCK #44 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 481000: uvm_test_top.env.sb [sb] CLOCK #45 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 491000: uvm_test_top.env.sb [sb] CLOCK #46 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 501000: uvm_test_top.env.sb [sb] CLOCK #47 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 511000: uvm_test_top.env.sb [sb] CLOCK #48 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 521000: uvm_test_top.env.sb [sb] CLOCK #49 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 531000: uvm_test_top.env.sb [sb] CLOCK #50 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 541000: uvm_test_top.env.sb [sb] CLOCK #51 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 551000: uvm_test_top.env.sb [sb] CLOCK #52 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 561000: uvm_test_top.env.sb [sb] CLOCK #53 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 571000: uvm_test_top.env.sb [sb] CLOCK #54 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 581000: uvm_test_top.env.sb [sb] CLOCK #55 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 591000: uvm_test_top.env.sb [sb] CLOCK #56 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 601000: uvm_test_top.env.sb [sb] CLOCK #57 rst=0 din=1: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 611000: uvm_test_top.env.sb [sb] CLOCK #58 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 621000: uvm_test_top.env.sb [sb] CLOCK #59 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 631000: uvm_test_top.env.sb [sb] CLOCK #60 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 641000: uvm_test_top.env.sb [sb] CLOCK #61 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 651000: uvm_test_top.env.sb [sb] CLOCK #62 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 661000: uvm_test_top.env.sb [sb] CLOCK #63 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 671000: uvm_test_top.env.sb [sb] CLOCK #64 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 681000: uvm_test_top.env.sb [sb] CLOCK #65 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 691000: uvm_test_top.env.sb [sb] CLOCK #66 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 701000: uvm_test_top.env.sb [sb] CLOCK #67 rst=0 din=0: EXPECTED dout=1 rise=0 fall=0 ACTUAL dout=1 rise=0 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 711000: uvm_test_top.env.sb [sb] CLOCK #68 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 711 ns Started: 711 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 721000: uvm_test_top.env.sb [sb] CLOCK #69 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 731000: uvm_test_top.env.sb [sb] CLOCK #70 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 741000: uvm_test_top.env.sb [sb] CLOCK #71 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 751000: uvm_test_top.env.sb [sb] CLOCK #72 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 761000: uvm_test_top.env.sb [sb] CLOCK #73 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 771000: uvm_test_top.env.sb [sb] CLOCK #74 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 781000: uvm_test_top.env.sb [sb] CLOCK #75 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 791000: uvm_test_top.env.sb [sb] CLOCK #76 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 801000: uvm_test_top.env.sb [sb] CLOCK #77 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 811000: uvm_test_top.env.sb [sb] CLOCK #78 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 821000: uvm_test_top.env.sb [sb] CLOCK #79 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 831000: uvm_test_top.env.sb [sb] CLOCK #80 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 841000: uvm_test_top.env.sb [sb] CLOCK #81 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 851000: uvm_test_top.env.sb [sb] CLOCK #82 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 861000: uvm_test_top.env.sb [sb] CLOCK #83 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 871000: uvm_test_top.env.sb [sb] CLOCK #84 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 881000: uvm_test_top.env.sb [sb] CLOCK #85 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 891000: uvm_test_top.env.sb [sb] CLOCK #86 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 901000: uvm_test_top.env.sb [sb] CLOCK #87 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 911000: uvm_test_top.env.sb [sb] CLOCK #88 rst=0 din=1: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 921000: uvm_test_top.env.sb [sb] CLOCK #89 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 931000: uvm_test_top.env.sb [sb] CLOCK #90 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 941000: uvm_test_top.env.sb [sb] CLOCK #91 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 951000: uvm_test_top.env.sb [sb] CLOCK #92 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 961000: uvm_test_top.env.sb [sb] CLOCK #93 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 971000: uvm_test_top.env.sb [sb] CLOCK #94 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 981000: uvm_test_top.env.sb [sb] CLOCK #95 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 991000: uvm_test_top.env.sb [sb] CLOCK #96 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 1001000: uvm_test_top.env.sb [sb] CLOCK #97 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 1011000: uvm_test_top.env.sb [sb] CLOCK #98 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 1021000: uvm_test_top.env.sb [sb] CLOCK #99 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 1031000: uvm_test_top.env.sb [sb] CLOCK #100 rst=0 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 3391000: uvm_test_top.env.sb [sb] CLOCK #336 rst=0 din=0: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 3471000: uvm_test_top.env.sb [sb] CLOCK #344 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 3471 ns Started: 3471 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 3771000: uvm_test_top.env.sb [sb] CLOCK #374 rst=0 din=0: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 3861000: uvm_test_top.env.sb [sb] CLOCK #383 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 3861 ns Started: 3861 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 4161000: uvm_test_top.env.sb [sb] CLOCK #413 rst=0 din=0: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 4261000: uvm_test_top.env.sb [sb] CLOCK #423 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 4261 ns Started: 4261 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 4561000: uvm_test_top.env.sb [sb] CLOCK #453 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 4671000: uvm_test_top.env.sb [sb] CLOCK #464 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 4671 ns Started: 4671 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 4971000: uvm_test_top.env.sb [sb] CLOCK #494 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 5091000: uvm_test_top.env.sb [sb] CLOCK #506 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 5091 ns Started: 5091 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 5391000: uvm_test_top.env.sb [sb] CLOCK #536 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 8071000: uvm_test_top.env.sb [sb] CLOCK #804 rst=0 din=1: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 8071 ns Started: 8071 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 8151000: uvm_test_top.env.sb [sb] CLOCK #812 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 8451000: uvm_test_top.env.sb [sb] CLOCK #842 rst=0 din=1: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 8451 ns Started: 8451 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 8541000: uvm_test_top.env.sb [sb] CLOCK #851 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 8841000: uvm_test_top.env.sb [sb] CLOCK #881 rst=0 din=1: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 8841 ns Started: 8841 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 8941000: uvm_test_top.env.sb [sb] CLOCK #891 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 9241000: uvm_test_top.env.sb [sb] CLOCK #921 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 9241 ns Started: 9241 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 9351000: uvm_test_top.env.sb [sb] CLOCK #932 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 9651000: uvm_test_top.env.sb [sb] CLOCK #962 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 9651 ns Started: 9651 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 9771000: uvm_test_top.env.sb [sb] CLOCK #974 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# ... [log trimmed for the repository: 487 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 42991000: uvm_test_top.env.sb [sb] CLOCK #4296 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 42991 ns Started: 42991 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 43441000: uvm_test_top.env.sb [sb] CLOCK #4341 rst=0 din=0: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 43541000: uvm_test_top.env.sb [sb] CLOCK #4351 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 43541 ns Started: 43541 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 43571000: uvm_test_top.env.sb [sb] CLOCK #4354 rst=1 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 43581000: uvm_test_top.env.sb [sb] CLOCK #4355 rst=1 din=0: EXPECTED dout=0 rise=0 fall=0 ACTUAL dout=0 rise=0 fall=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 43701000: uvm_test_top.env.sb [sb] CLOCK #4367 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 44001000: uvm_test_top.env.sb [sb] CLOCK #4397 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 44001 ns Started: 44001 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(50) @ 44111000: uvm_test_top.env.sb [sb] CLOCK #4408 rst=0 din=1: EXPECTED dout=1 rise=1 fall=0 ACTUAL dout=1 rise=1 fall=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(54) @ 44351000: uvm_test_top.env.sb [sb] CLOCK #4432 rst=0 din=0: EXPECTED dout=0 rise=0 fall=1 ACTUAL dout=0 rise=0 fall=0 MISMATCHED
+# ** Error: A_FALL: fall is not exactly the clock where dout goes 1 to 0
+#    Time: 44351 ns Started: 44351 ns  Scope: top.db_if0.A_FALL File: D:/CE435/ip-verification/debouncer/inf/db_if.sv Line: 34
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 44631000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/debouncer/tb/chk/db_sb.sv(89) @ 44631000: uvm_test_top.env.sb [sb] summary: clocks_checked=4460 matched=4388 mismatched=72 resets=25 rises=73 falls=72 filtered=42 cg_filt=100.0% cg_acc=100.0% cg_rst=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  196
+# UVM_WARNING :    0
+# UVM_ERROR :   72
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   264
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 44631 ns  Iteration: 55  Instance: /top
+---- summary (db_demo_test)
+summary: clocks_checked=4460 matched=4388 mismatched=72 resets=25 rises=73 falls=72 filtered=42 cg_filt=100.0% cg_acc=100.0% cg_rst=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :   72
+# UVM_FATAL :    0
+simulator errors (assertion failures): 72
