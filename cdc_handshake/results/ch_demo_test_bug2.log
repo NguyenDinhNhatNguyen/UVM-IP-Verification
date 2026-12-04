@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ch_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ch_cfg_pkg(fast)
+# Loading work.ch_tlm_pkg(fast)
+# Loading work.ch_seq_pkg(fast)
+# Loading work.ch_chk_pkg(fast)
+# Loading work.ch_agent_pkg(fast)
+# Loading work.ch_env_pkg(fast)
+# Loading work.ch_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.ch_if(fast)
+# Loading work.cdc_handshake(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ch_demo_test...
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 215000: uvm_test_top.env.sb [sb] ACCEPT  #1 data=0x00000000 ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 245370: uvm_test_top.env.sb [sb] DELIVER #1: EXPECTED data=0x00000000  ACTUAL data=0x8d360522  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 285000: uvm_test_top.env.sb [sb] ACCEPT  #2 data=0xffffffff ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 315370: uvm_test_top.env.sb [sb] DELIVER #2: EXPECTED data=0xffffffff  ACTUAL data=0x09960007  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1105000: uvm_test_top.env.sb [sb] ACCEPT  #3 data=0xa5a55a5a ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 1135370: uvm_test_top.env.sb [sb] DELIVER #3: EXPECTED data=0xa5a55a5a  ACTUAL data=0x00000001  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1165000: uvm_test_top.env.sb [sb] ACCEPT  #4 data=0x00000001 ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 1195370: uvm_test_top.env.sb [sb] DELIVER #4: EXPECTED data=0x00000001  ACTUAL data=0x23c79580  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1225000: uvm_test_top.env.sb [sb] ACCEPT  #5 data=0x80000000 ratio_class=2 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1231370: uvm_test_top.env.sb [sb] DELIVER #5: EXPECTED data=0x80000000  ACTUAL data=0x80000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1265000: uvm_test_top.env.sb [sb] ACCEPT  #6 data=0x00000000 ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1271370: uvm_test_top.env.sb [sb] DELIVER #6: EXPECTED data=0x00000000  ACTUAL data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1305000: uvm_test_top.env.sb [sb] ACCEPT  #7 data=0xffffffff ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1311370: uvm_test_top.env.sb [sb] DELIVER #7: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1345000: uvm_test_top.env.sb [sb] ACCEPT  #8 data=0x1567a6f0 ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1351370: uvm_test_top.env.sb [sb] DELIVER #8: EXPECTED data=0x1567a6f0  ACTUAL data=0x1567a6f0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1385000: uvm_test_top.env.sb [sb] ACCEPT  #9 data=0x00000000 ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1391370: uvm_test_top.env.sb [sb] DELIVER #9: EXPECTED data=0x00000000  ACTUAL data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1425000: uvm_test_top.env.sb [sb] ACCEPT  #10 data=0xffffffff ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1431370: uvm_test_top.env.sb [sb] DELIVER #10: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1465000: uvm_test_top.env.sb [sb] ACCEPT  #11 data=0xe49a0471 ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1471370: uvm_test_top.env.sb [sb] DELIVER #11: EXPECTED data=0xe49a0471  ACTUAL data=0xe49a0471  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1535000: uvm_test_top.env.sb [sb] ACCEPT  #12 data=0x00000000 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1541370: uvm_test_top.env.sb [sb] DELIVER #12: EXPECTED data=0x00000000  ACTUAL data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1605000: uvm_test_top.env.sb [sb] ACCEPT  #13 data=0xffffffff ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1611370: uvm_test_top.env.sb [sb] DELIVER #13: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 1675000: uvm_test_top.env.sb [sb] ACCEPT  #14 data=0x7ce1e28b ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 1681370: uvm_test_top.env.sb [sb] DELIVER #14: EXPECTED data=0x7ce1e28b  ACTUAL data=0x7ce1e28b  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 2495000: uvm_test_top.env.sb [sb] ACCEPT  #15 data=0x00000000 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 2501370: uvm_test_top.env.sb [sb] DELIVER #15: EXPECTED data=0x00000000  ACTUAL data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 3315000: uvm_test_top.env.sb [sb] ACCEPT  #16 data=0xffffffff ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 3321370: uvm_test_top.env.sb [sb] DELIVER #16: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4135000: uvm_test_top.env.sb [sb] ACCEPT  #17 data=0x29a69096 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4147370: uvm_test_top.env.sb [sb] DELIVER #17: EXPECTED data=0x29a69096  ACTUAL data=0x29a69096  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4175000: uvm_test_top.env.sb [sb] ACCEPT  #18 data=0x00000000 ratio_class=1 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4187370: uvm_test_top.env.sb [sb] DELIVER #18: EXPECTED data=0x00000000  ACTUAL data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4215000: uvm_test_top.env.sb [sb] ACCEPT  #19 data=0xffffffff ratio_class=1 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4227370: uvm_test_top.env.sb [sb] DELIVER #19: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4255000: uvm_test_top.env.sb [sb] ACCEPT  #20 data=0x08c26af6 ratio_class=1 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4267370: uvm_test_top.env.sb [sb] DELIVER #20: EXPECTED data=0x08c26af6  ACTUAL data=0x08c26af6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4295000: uvm_test_top.env.sb [sb] ACCEPT  #21 data=0x00000000 ratio_class=1 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4307370: uvm_test_top.env.sb [sb] DELIVER #21: EXPECTED data=0x00000000  ACTUAL data=0x00000000  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4335000: uvm_test_top.env.sb [sb] ACCEPT  #22 data=0xffffffff ratio_class=1 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4347370: uvm_test_top.env.sb [sb] DELIVER #22: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4375000: uvm_test_top.env.sb [sb] ACCEPT  #23 data=0x93c72550 ratio_class=1 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4387370: uvm_test_top.env.sb [sb] DELIVER #23: EXPECTED data=0x93c72550  ACTUAL data=0x93c72550  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4445000: uvm_test_top.env.sb [sb] ACCEPT  #24 data=0x00000000 ratio_class=1 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 4459370: uvm_test_top.env.sb [sb] DELIVER #24: EXPECTED data=0x00000000  ACTUAL data=0xf6eeb654  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4515000: uvm_test_top.env.sb [sb] ACCEPT  #25 data=0xffffffff ratio_class=1 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 4527370: uvm_test_top.env.sb [sb] DELIVER #25: EXPECTED data=0xffffffff  ACTUAL data=0xffffffff  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 4585000: uvm_test_top.env.sb [sb] ACCEPT  #26 data=0xb736c083 ratio_class=1 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 4599370: uvm_test_top.env.sb [sb] DELIVER #26: EXPECTED data=0xb736c083  ACTUAL data=0x3b999d0d  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 5405000: uvm_test_top.env.sb [sb] ACCEPT  #27 data=0x00000000 ratio_class=1 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 5419370: uvm_test_top.env.sb [sb] DELIVER #27: EXPECTED data=0x00000000  ACTUAL data=0x0243ad10  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 6225000: uvm_test_top.env.sb [sb] ACCEPT  #28 data=0xffffffff ratio_class=1 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 6239370: uvm_test_top.env.sb [sb] DELIVER #28: EXPECTED data=0xffffffff  ACTUAL data=0xcd51bd56  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7045000: uvm_test_top.env.sb [sb] ACCEPT  #29 data=0xd2be7026 ratio_class=1 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7080370: uvm_test_top.env.sb [sb] DELIVER #29: EXPECTED data=0xd2be7026  ACTUAL data=0x00000000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7105000: uvm_test_top.env.sb [sb] ACCEPT  #30 data=0x00000000 ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7140370: uvm_test_top.env.sb [sb] DELIVER #30: EXPECTED data=0x00000000  ACTUAL data=0xffffffff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7165000: uvm_test_top.env.sb [sb] ACCEPT  #31 data=0xffffffff ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7200370: uvm_test_top.env.sb [sb] DELIVER #31: EXPECTED data=0xffffffff  ACTUAL data=0x34278866  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7225000: uvm_test_top.env.sb [sb] ACCEPT  #32 data=0x34278866 ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7260370: uvm_test_top.env.sb [sb] DELIVER #32: EXPECTED data=0x34278866  ACTUAL data=0xa4fe1fbe  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7285000: uvm_test_top.env.sb [sb] ACCEPT  #33 data=0x00000000 ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7320370: uvm_test_top.env.sb [sb] DELIVER #33: EXPECTED data=0x00000000  ACTUAL data=0x6e91a5e4  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7345000: uvm_test_top.env.sb [sb] ACCEPT  #34 data=0xffffffff ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7380370: uvm_test_top.env.sb [sb] DELIVER #34: EXPECTED data=0xffffffff  ACTUAL data=0xf68ce4a0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7405000: uvm_test_top.env.sb [sb] ACCEPT  #35 data=0x05e2f94b ratio_class=2 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7440370: uvm_test_top.env.sb [sb] DELIVER #35: EXPECTED data=0x05e2f94b  ACTUAL data=0x91489e81  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7475000: uvm_test_top.env.sb [sb] ACCEPT  #36 data=0x00000000 ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7510370: uvm_test_top.env.sb [sb] DELIVER #36: EXPECTED data=0x00000000  ACTUAL data=0xb0529a75  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7545000: uvm_test_top.env.sb [sb] ACCEPT  #37 data=0xffffffff ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7580370: uvm_test_top.env.sb [sb] DELIVER #37: EXPECTED data=0xffffffff  ACTUAL data=0x0e71fd28  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 7615000: uvm_test_top.env.sb [sb] ACCEPT  #38 data=0x6f52fb05 ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 7650370: uvm_test_top.env.sb [sb] DELIVER #38: EXPECTED data=0x6f52fb05  ACTUAL data=0xb8e1a7d6  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 8435000: uvm_test_top.env.sb [sb] ACCEPT  #39 data=0x00000000 ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 8470370: uvm_test_top.env.sb [sb] DELIVER #39: EXPECTED data=0x00000000  ACTUAL data=0x33ae1715  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 9255000: uvm_test_top.env.sb [sb] ACCEPT  #40 data=0xffffffff ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 9290370: uvm_test_top.env.sb [sb] DELIVER #40: EXPECTED data=0xffffffff  ACTUAL data=0xfe73b0a0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10075000: uvm_test_top.env.sb [sb] ACCEPT  #41 data=0xfbe57230 ratio_class=2 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10145370: uvm_test_top.env.sb [sb] DELIVER #41: EXPECTED data=0xfbe57230  ACTUAL data=0x00000000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10165000: uvm_test_top.env.sb [sb] ACCEPT  #42 data=0x00000000 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10225370: uvm_test_top.env.sb [sb] DELIVER #42: EXPECTED data=0x00000000  ACTUAL data=0xffffffff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10245000: uvm_test_top.env.sb [sb] ACCEPT  #43 data=0xffffffff ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10305370: uvm_test_top.env.sb [sb] DELIVER #43: EXPECTED data=0xffffffff  ACTUAL data=0xe5bce441  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10325000: uvm_test_top.env.sb [sb] ACCEPT  #44 data=0xe5bce441 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10385370: uvm_test_top.env.sb [sb] DELIVER #44: EXPECTED data=0xe5bce441  ACTUAL data=0x00000000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10405000: uvm_test_top.env.sb [sb] ACCEPT  #45 data=0x00000000 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10465370: uvm_test_top.env.sb [sb] DELIVER #45: EXPECTED data=0x00000000  ACTUAL data=0xffffffff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10485000: uvm_test_top.env.sb [sb] ACCEPT  #46 data=0xffffffff ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10545370: uvm_test_top.env.sb [sb] DELIVER #46: EXPECTED data=0xffffffff  ACTUAL data=0xd0d8d94f  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10565000: uvm_test_top.env.sb [sb] ACCEPT  #47 data=0xd0d8d94f ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10625370: uvm_test_top.env.sb [sb] DELIVER #47: EXPECTED data=0xd0d8d94f  ACTUAL data=0x6c054d54  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10645000: uvm_test_top.env.sb [sb] ACCEPT  #48 data=0x00000000 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10705370: uvm_test_top.env.sb [sb] DELIVER #48: EXPECTED data=0x00000000  ACTUAL data=0x2d032f79  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10725000: uvm_test_top.env.sb [sb] ACCEPT  #49 data=0xffffffff ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10785370: uvm_test_top.env.sb [sb] DELIVER #49: EXPECTED data=0xffffffff  ACTUAL data=0x9475a536  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 10805000: uvm_test_top.env.sb [sb] ACCEPT  #50 data=0xc2cf98c7 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 10865370: uvm_test_top.env.sb [sb] DELIVER #50: EXPECTED data=0xc2cf98c7  ACTUAL data=0xaa4f370b  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 11625000: uvm_test_top.env.sb [sb] ACCEPT  #51 data=0x00000000 ratio_class=3 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 11685370: uvm_test_top.env.sb [sb] DELIVER #51: EXPECTED data=0x00000000  ACTUAL data=0xa3ea37af  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 12445000: uvm_test_top.env.sb [sb] ACCEPT  #52 data=0xffffffff ratio_class=3 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 12505370: uvm_test_top.env.sb [sb] DELIVER #52: EXPECTED data=0xffffffff  ACTUAL data=0x1574d349  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13265000: uvm_test_top.env.sb [sb] ACCEPT  #53 data=0x8fcf44e9 ratio_class=3 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13385000: uvm_test_top.env.sb [sb] ACCEPT  #54 data=0x00000000 ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 13385370: uvm_test_top.env.sb [sb] DELIVER #53: EXPECTED data=0x8fcf44e9  ACTUAL data=0x00000000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13505000: uvm_test_top.env.sb [sb] ACCEPT  #55 data=0xffffffff ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 13505370: uvm_test_top.env.sb [sb] DELIVER #54: EXPECTED data=0x00000000  ACTUAL data=0xffffffff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13625000: uvm_test_top.env.sb [sb] ACCEPT  #56 data=0x3a22ac5c ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 13625370: uvm_test_top.env.sb [sb] DELIVER #55: EXPECTED data=0xffffffff  ACTUAL data=0x3a22ac5c  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13745000: uvm_test_top.env.sb [sb] ACCEPT  #57 data=0x00000000 ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 13745370: uvm_test_top.env.sb [sb] DELIVER #56: EXPECTED data=0x3a22ac5c  ACTUAL data=0x00000000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13865000: uvm_test_top.env.sb [sb] ACCEPT  #58 data=0xffffffff ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 13865370: uvm_test_top.env.sb [sb] DELIVER #57: EXPECTED data=0x00000000  ACTUAL data=0xffffffff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 13985000: uvm_test_top.env.sb [sb] ACCEPT  #59 data=0x6d5ca9a8 ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 13985370: uvm_test_top.env.sb [sb] DELIVER #58: EXPECTED data=0xffffffff  ACTUAL data=0x6d5ca9a8  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 14105000: uvm_test_top.env.sb [sb] ACCEPT  #60 data=0x00000000 ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 14105370: uvm_test_top.env.sb [sb] DELIVER #59: EXPECTED data=0x6d5ca9a8  ACTUAL data=0x00000000  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 14225000: uvm_test_top.env.sb [sb] ACCEPT  #61 data=0xffffffff ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 14225370: uvm_test_top.env.sb [sb] DELIVER #60: EXPECTED data=0x00000000  ACTUAL data=0xffffffff  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 14345000: uvm_test_top.env.sb [sb] ACCEPT  #62 data=0x7e9bd1a4 ratio_class=4 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 14345370: uvm_test_top.env.sb [sb] DELIVER #61: EXPECTED data=0xffffffff  ACTUAL data=0x7e9bd1a4  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 14465370: uvm_test_top.env.sb [sb] DELIVER #62: EXPECTED data=0x7e9bd1a4  ACTUAL data=0x7407d91a  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 15165000: uvm_test_top.env.sb [sb] ACCEPT  #63 data=0x00000000 ratio_class=4 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 15305370: uvm_test_top.env.sb [sb] DELIVER #63: EXPECTED data=0x00000000  ACTUAL data=0x4fe8206c  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 15985000: uvm_test_top.env.sb [sb] ACCEPT  #64 data=0xffffffff ratio_class=4 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 16105370: uvm_test_top.env.sb [sb] DELIVER #64: EXPECTED data=0xffffffff  ACTUAL data=0xa2ce0544  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 16805000: uvm_test_top.env.sb [sb] ACCEPT  #65 data=0x50718357 ratio_class=4 waited=0
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 16875370: uvm_test_top.env.sb [sb] DELIVER #65: EXPECTED data=0x50718357  ACTUAL data=0xc6600ad5  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 16895000: uvm_test_top.env.sb [sb] ACCEPT  #66 data=0xc6600ad5 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 16955370: uvm_test_top.env.sb [sb] DELIVER #66: EXPECTED data=0xc6600ad5  ACTUAL data=0xd866dac4  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 16975000: uvm_test_top.env.sb [sb] ACCEPT  #67 data=0xd866dac4 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 17035370: uvm_test_top.env.sb [sb] DELIVER #67: EXPECTED data=0xd866dac4  ACTUAL data=0xb5dc5340  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 17055000: uvm_test_top.env.sb [sb] ACCEPT  #68 data=0xb5dc5340 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 17115370: uvm_test_top.env.sb [sb] DELIVER #68: EXPECTED data=0xb5dc5340  ACTUAL data=0x37c6d78e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 17135000: uvm_test_top.env.sb [sb] ACCEPT  #69 data=0x37c6d78e ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 17195370: uvm_test_top.env.sb [sb] DELIVER #69: EXPECTED data=0x37c6d78e  ACTUAL data=0xc4733479  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 17215000: uvm_test_top.env.sb [sb] ACCEPT  #70 data=0xc4733479 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 17275370: uvm_test_top.env.sb [sb] DELIVER #70: EXPECTED data=0xc4733479  ACTUAL data=0x44c4211e  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 17295000: uvm_test_top.env.sb [sb] ACCEPT  #71 data=0x44c4211e ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 17355370: uvm_test_top.env.sb [sb] DELIVER #71: EXPECTED data=0x44c4211e  ACTUAL data=0x408a07d1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 17375000: uvm_test_top.env.sb [sb] ACCEPT  #72 data=0xf7fe23b4 ratio_class=3 waited=1
+# UVM_ERROR D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(60) @ 17435370: uvm_test_top.env.sb [sb] DELIVER #72: EXPECTED data=0xf7fe23b4  ACTUAL data=0x2b8153af  MISMATCHED
+# ... [log trimmed for the repository: 457 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 36087370: uvm_test_top.env.sb [sb] DELIVER #181: EXPECTED data=0xcc60f2aa  ACTUAL data=0xcc60f2aa  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 36821000: uvm_test_top.env.sb [sb] ACCEPT  #182 data=0x5fd15e90 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 36827370: uvm_test_top.env.sb [sb] DELIVER #182: EXPECTED data=0x5fd15e90  ACTUAL data=0x5fd15e90  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 37211000: uvm_test_top.env.sb [sb] ACCEPT  #183 data=0xe308f5ad ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 37217370: uvm_test_top.env.sb [sb] DELIVER #183: EXPECTED data=0xe308f5ad  ACTUAL data=0xe308f5ad  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 38216000: uvm_test_top.env.sb [sb] ACCEPT  #184 data=0xd59f2d48 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 38223370: uvm_test_top.env.sb [sb] DELIVER #184: EXPECTED data=0xd59f2d48  ACTUAL data=0xd59f2d48  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 38328000: uvm_test_top.env.sb [sb] ACCEPT  #185 data=0x039ba4a9 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 38335370: uvm_test_top.env.sb [sb] DELIVER #185: EXPECTED data=0x039ba4a9  ACTUAL data=0x039ba4a9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 38392000: uvm_test_top.env.sb [sb] ACCEPT  #186 data=0x9103f113 ratio_class=0 waited=1
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 38399370: uvm_test_top.env.sb [sb] DELIVER #186: EXPECTED data=0x9103f113  ACTUAL data=0x9103f113  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 38456000: uvm_test_top.env.sb [sb] ACCEPT  #187 data=0x1cbd7c20 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 38463370: uvm_test_top.env.sb [sb] DELIVER #187: EXPECTED data=0x1cbd7c20  ACTUAL data=0x1cbd7c20  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 39464000: uvm_test_top.env.sb [sb] ACCEPT  #188 data=0x243eb40c ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 39471370: uvm_test_top.env.sb [sb] DELIVER #188: EXPECTED data=0x243eb40c  ACTUAL data=0x243eb40c  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 39547000: uvm_test_top.env.sb [sb] ACCEPT  #189 data=0x9759a243 ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 39553370: uvm_test_top.env.sb [sb] DELIVER #189: EXPECTED data=0x9759a243  ACTUAL data=0x9759a243  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 39617000: uvm_test_top.env.sb [sb] ACCEPT  #190 data=0xa99f859e ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 39623370: uvm_test_top.env.sb [sb] DELIVER #190: EXPECTED data=0xa99f859e  ACTUAL data=0xa99f859e  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 39927000: uvm_test_top.env.sb [sb] ACCEPT  #191 data=0xe1f6d1ab ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 39933370: uvm_test_top.env.sb [sb] DELIVER #191: EXPECTED data=0xe1f6d1ab  ACTUAL data=0xe1f6d1ab  MATCHED
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(46) @ 40747000: uvm_test_top.env.sb [sb] ACCEPT  #192 data=0xc3f9f1fe ratio_class=0 waited=0
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(57) @ 40753370: uvm_test_top.env.sb [sb] DELIVER #192: EXPECTED data=0xc3f9f1fe  ACTUAL data=0xc3f9f1fe  MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 43747000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/cdc_handshake/tb/chk/ch_sb.sv(76) @ 43747000: uvm_test_top.env.sb [sb] summary: accepted=192 delivered=192 matched=45 mismatched=147 latency_errors=0 spurious=0 overlaps=0 cg_ch=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  242
+# UVM_WARNING :    0
+# UVM_ERROR :  147
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   385
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 43747 ns  Iteration: 55  Instance: /top
