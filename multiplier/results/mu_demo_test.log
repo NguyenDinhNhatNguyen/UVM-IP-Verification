@@ -1,0 +1,408 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=mu_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.mu_cfg_pkg(fast)
+# Loading work.mu_tlm_pkg(fast)
+# Loading work.mu_seq_pkg(fast)
+# Loading work.mu_chk_pkg(fast)
+# Loading work.mu_agent_pkg(fast)
+# Loading work.mu_env_pkg(fast)
+# Loading work.mu_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.mu_if(fast)
+# Loading work.multiplier(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test mu_demo_test...
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 181000: uvm_test_top.env.sb [sb] RESULT #1 a=0 b=0: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 191000: uvm_test_top.env.sb [sb] RESULT #2 a=0 b=1: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 201000: uvm_test_top.env.sb [sb] RESULT #3 a=0 b=-1: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 211000: uvm_test_top.env.sb [sb] RESULT #4 a=0 b=-32768: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 221000: uvm_test_top.env.sb [sb] RESULT #5 a=0 b=32767: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 231000: uvm_test_top.env.sb [sb] RESULT #6 a=0 b=1234: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 241000: uvm_test_top.env.sb [sb] RESULT #7 a=1 b=0: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 251000: uvm_test_top.env.sb [sb] RESULT #8 a=1 b=1: EXPECTED p=1 ACTUAL p=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 261000: uvm_test_top.env.sb [sb] RESULT #9 a=1 b=-1: EXPECTED p=-1 ACTUAL p=-1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 271000: uvm_test_top.env.sb [sb] RESULT #10 a=1 b=-32768: EXPECTED p=-32768 ACTUAL p=-32768 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 281000: uvm_test_top.env.sb [sb] RESULT #11 a=1 b=32767: EXPECTED p=32767 ACTUAL p=32767 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 291000: uvm_test_top.env.sb [sb] RESULT #12 a=1 b=1234: EXPECTED p=1234 ACTUAL p=1234 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 301000: uvm_test_top.env.sb [sb] RESULT #13 a=-1 b=0: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 311000: uvm_test_top.env.sb [sb] RESULT #14 a=-1 b=1: EXPECTED p=-1 ACTUAL p=-1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 321000: uvm_test_top.env.sb [sb] RESULT #15 a=-1 b=-1: EXPECTED p=1 ACTUAL p=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 331000: uvm_test_top.env.sb [sb] RESULT #16 a=-1 b=-32768: EXPECTED p=32768 ACTUAL p=32768 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 341000: uvm_test_top.env.sb [sb] RESULT #17 a=-1 b=32767: EXPECTED p=-32767 ACTUAL p=-32767 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 351000: uvm_test_top.env.sb [sb] RESULT #18 a=-1 b=1234: EXPECTED p=-1234 ACTUAL p=-1234 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 361000: uvm_test_top.env.sb [sb] RESULT #19 a=-32768 b=0: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 371000: uvm_test_top.env.sb [sb] RESULT #20 a=-32768 b=1: EXPECTED p=-32768 ACTUAL p=-32768 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 381000: uvm_test_top.env.sb [sb] RESULT #21 a=-32768 b=-1: EXPECTED p=32768 ACTUAL p=32768 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 391000: uvm_test_top.env.sb [sb] RESULT #22 a=-32768 b=-32768: EXPECTED p=1073741824 ACTUAL p=1073741824 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 401000: uvm_test_top.env.sb [sb] RESULT #23 a=-32768 b=32767: EXPECTED p=-1073709056 ACTUAL p=-1073709056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 411000: uvm_test_top.env.sb [sb] RESULT #24 a=-32768 b=1234: EXPECTED p=-40435712 ACTUAL p=-40435712 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 421000: uvm_test_top.env.sb [sb] RESULT #25 a=32767 b=0: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 431000: uvm_test_top.env.sb [sb] RESULT #26 a=32767 b=1: EXPECTED p=32767 ACTUAL p=32767 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 441000: uvm_test_top.env.sb [sb] RESULT #27 a=32767 b=-1: EXPECTED p=-32767 ACTUAL p=-32767 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 451000: uvm_test_top.env.sb [sb] RESULT #28 a=32767 b=-32768: EXPECTED p=-1073709056 ACTUAL p=-1073709056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 461000: uvm_test_top.env.sb [sb] RESULT #29 a=32767 b=32767: EXPECTED p=1073676289 ACTUAL p=1073676289 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 471000: uvm_test_top.env.sb [sb] RESULT #30 a=32767 b=1234: EXPECTED p=40434478 ACTUAL p=40434478 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 481000: uvm_test_top.env.sb [sb] RESULT #31 a=1234 b=0: EXPECTED p=0 ACTUAL p=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 491000: uvm_test_top.env.sb [sb] RESULT #32 a=1234 b=1: EXPECTED p=1234 ACTUAL p=1234 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 501000: uvm_test_top.env.sb [sb] RESULT #33 a=1234 b=-1: EXPECTED p=-1234 ACTUAL p=-1234 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 511000: uvm_test_top.env.sb [sb] RESULT #34 a=1234 b=-32768: EXPECTED p=-40435712 ACTUAL p=-40435712 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 521000: uvm_test_top.env.sb [sb] RESULT #35 a=1234 b=32767: EXPECTED p=40434478 ACTUAL p=40434478 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 531000: uvm_test_top.env.sb [sb] RESULT #36 a=1234 b=1234: EXPECTED p=1522756 ACTUAL p=1522756 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 581000: uvm_test_top.env.sb [sb] RESULT #37 a=7 b=9: EXPECTED p=63 ACTUAL p=63 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 591000: uvm_test_top.env.sb [sb] RESULT #38 a=-7 b=9: EXPECTED p=-63 ACTUAL p=-63 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 601000: uvm_test_top.env.sb [sb] RESULT #39 a=7 b=-9: EXPECTED p=-63 ACTUAL p=-63 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 611000: uvm_test_top.env.sb [sb] RESULT #40 a=-7 b=-9: EXPECTED p=63 ACTUAL p=63 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 621000: uvm_test_top.env.sb [sb] RESULT #41 a=-300 b=-300: EXPECTED p=90000 ACTUAL p=90000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 631000: uvm_test_top.env.sb [sb] RESULT #42 a=200 b=-200: EXPECTED p=-40000 ACTUAL p=-40000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 641000: uvm_test_top.env.sb [sb] RESULT #43 a=-32768 b=-32768: EXPECTED p=1073741824 ACTUAL p=1073741824 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 651000: uvm_test_top.env.sb [sb] RESULT #44 a=32767 b=-32768: EXPECTED p=-1073709056 ACTUAL p=-1073709056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 691000: uvm_test_top.env.sb [sb] RESULT #45 a=16179 b=-3894: EXPECTED p=-63001026 ACTUAL p=-63001026 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 711000: uvm_test_top.env.sb [sb] RESULT #46 a=18904 b=6935: EXPECTED p=131099240 ACTUAL p=131099240 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 741000: uvm_test_top.env.sb [sb] RESULT #47 a=-16553 b=7999: EXPECTED p=-132407447 ACTUAL p=-132407447 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 781000: uvm_test_top.env.sb [sb] RESULT #48 a=16692 b=-13855: EXPECTED p=-231267660 ACTUAL p=-231267660 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 831000: uvm_test_top.env.sb [sb] RESULT #49 a=-16079 b=20395: EXPECTED p=-327931205 ACTUAL p=-327931205 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 851000: uvm_test_top.env.sb [sb] RESULT #50 a=18812 b=8478: EXPECTED p=159488136 ACTUAL p=159488136 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 881000: uvm_test_top.env.sb [sb] RESULT #51 a=237 b=-8414: EXPECTED p=-1994118 ACTUAL p=-1994118 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 901000: uvm_test_top.env.sb [sb] RESULT #52 a=14049 b=30341: EXPECTED p=426260709 ACTUAL p=426260709 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 921000: uvm_test_top.env.sb [sb] RESULT #53 a=-987 b=29953: EXPECTED p=-29563611 ACTUAL p=-29563611 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 931000: uvm_test_top.env.sb [sb] RESULT #54 a=28593 b=13227: EXPECTED p=378199611 ACTUAL p=378199611 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 961000: uvm_test_top.env.sb [sb] RESULT #55 a=-1425 b=-27374: EXPECTED p=39007950 ACTUAL p=39007950 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1011000: uvm_test_top.env.sb [sb] RESULT #56 a=-16555 b=21933: EXPECTED p=-363100815 ACTUAL p=-363100815 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1031000: uvm_test_top.env.sb [sb] RESULT #57 a=20627 b=-16293: EXPECTED p=-336075711 ACTUAL p=-336075711 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1041000: uvm_test_top.env.sb [sb] RESULT #58 a=10856 b=-17326: EXPECTED p=-188091056 ACTUAL p=-188091056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1051000: uvm_test_top.env.sb [sb] RESULT #59 a=-30736 b=6359: EXPECTED p=-195450224 ACTUAL p=-195450224 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1061000: uvm_test_top.env.sb [sb] RESULT #60 a=-22172 b=16940: EXPECTED p=-375593680 ACTUAL p=-375593680 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1071000: uvm_test_top.env.sb [sb] RESULT #61 a=-26049 b=9083: EXPECTED p=-236603067 ACTUAL p=-236603067 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1081000: uvm_test_top.env.sb [sb] RESULT #62 a=31789 b=-5987: EXPECTED p=-190320743 ACTUAL p=-190320743 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1091000: uvm_test_top.env.sb [sb] RESULT #63 a=-16877 b=-16304: EXPECTED p=275162608 ACTUAL p=275162608 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1101000: uvm_test_top.env.sb [sb] RESULT #64 a=-14291 b=-28178: EXPECTED p=402691798 ACTUAL p=402691798 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1111000: uvm_test_top.env.sb [sb] RESULT #65 a=31410 b=-28568: EXPECTED p=-897320880 ACTUAL p=-897320880 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1121000: uvm_test_top.env.sb [sb] RESULT #66 a=23249 b=2411: EXPECTED p=56053339 ACTUAL p=56053339 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1141000: uvm_test_top.env.sb [sb] RESULT #67 a=-22726 b=8419: EXPECTED p=-191330194 ACTUAL p=-191330194 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1161000: uvm_test_top.env.sb [sb] RESULT #68 a=-26706 b=11514: EXPECTED p=-307492884 ACTUAL p=-307492884 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1181000: uvm_test_top.env.sb [sb] RESULT #69 a=-4122 b=-12903: EXPECTED p=53186166 ACTUAL p=53186166 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1221000: uvm_test_top.env.sb [sb] RESULT #70 a=-2674 b=-8588: EXPECTED p=22964312 ACTUAL p=22964312 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1231000: uvm_test_top.env.sb [sb] RESULT #71 a=-22862 b=2086: EXPECTED p=-47690132 ACTUAL p=-47690132 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1241000: uvm_test_top.env.sb [sb] RESULT #72 a=21677 b=6708: EXPECTED p=145409316 ACTUAL p=145409316 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1281000: uvm_test_top.env.sb [sb] RESULT #73 a=607 b=32265: EXPECTED p=19584855 ACTUAL p=19584855 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1311000: uvm_test_top.env.sb [sb] RESULT #74 a=4335 b=-28695: EXPECTED p=-124392825 ACTUAL p=-124392825 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1331000: uvm_test_top.env.sb [sb] RESULT #75 a=-20597 b=4207: EXPECTED p=-86651579 ACTUAL p=-86651579 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1351000: uvm_test_top.env.sb [sb] RESULT #76 a=-12702 b=19681: EXPECTED p=-249988062 ACTUAL p=-249988062 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1361000: uvm_test_top.env.sb [sb] RESULT #77 a=12088 b=-30309: EXPECTED p=-366375192 ACTUAL p=-366375192 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1391000: uvm_test_top.env.sb [sb] RESULT #78 a=2764 b=-20302: EXPECTED p=-56114728 ACTUAL p=-56114728 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1421000: uvm_test_top.env.sb [sb] RESULT #79 a=6588 b=25765: EXPECTED p=169739820 ACTUAL p=169739820 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1441000: uvm_test_top.env.sb [sb] RESULT #80 a=20199 b=24472: EXPECTED p=494309928 ACTUAL p=494309928 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1451000: uvm_test_top.env.sb [sb] RESULT #81 a=23373 b=10131: EXPECTED p=236791863 ACTUAL p=236791863 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1481000: uvm_test_top.env.sb [sb] RESULT #82 a=-18814 b=-13634: EXPECTED p=256510076 ACTUAL p=256510076 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1501000: uvm_test_top.env.sb [sb] RESULT #83 a=-25303 b=11248: EXPECTED p=-284608144 ACTUAL p=-284608144 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1511000: uvm_test_top.env.sb [sb] RESULT #84 a=29447 b=28456: EXPECTED p=837943832 ACTUAL p=837943832 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1521000: uvm_test_top.env.sb [sb] RESULT #85 a=-29068 b=-15992: EXPECTED p=464855456 ACTUAL p=464855456 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1561000: uvm_test_top.env.sb [sb] RESULT #86 a=-2305 b=-29265: EXPECTED p=67455825 ACTUAL p=67455825 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1591000: uvm_test_top.env.sb [sb] RESULT #87 a=-12326 b=31287: EXPECTED p=-385643562 ACTUAL p=-385643562 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1621000: uvm_test_top.env.sb [sb] RESULT #88 a=-115 b=144: EXPECTED p=-16560 ACTUAL p=-16560 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1671000: uvm_test_top.env.sb [sb] RESULT #89 a=385 b=18229: EXPECTED p=7018165 ACTUAL p=7018165 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1691000: uvm_test_top.env.sb [sb] RESULT #90 a=-29490 b=8834: EXPECTED p=-260514660 ACTUAL p=-260514660 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1721000: uvm_test_top.env.sb [sb] RESULT #91 a=-7988 b=7236: EXPECTED p=-57801168 ACTUAL p=-57801168 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1741000: uvm_test_top.env.sb [sb] RESULT #92 a=-11339 b=-22155: EXPECTED p=251215545 ACTUAL p=251215545 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1751000: uvm_test_top.env.sb [sb] RESULT #93 a=-7759 b=8147: EXPECTED p=-63212573 ACTUAL p=-63212573 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1771000: uvm_test_top.env.sb [sb] RESULT #94 a=-740 b=-17724: EXPECTED p=13115760 ACTUAL p=13115760 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1791000: uvm_test_top.env.sb [sb] RESULT #95 a=202 b=-25120: EXPECTED p=-5074240 ACTUAL p=-5074240 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1821000: uvm_test_top.env.sb [sb] RESULT #96 a=-2383 b=-10954: EXPECTED p=26103382 ACTUAL p=26103382 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1841000: uvm_test_top.env.sb [sb] RESULT #97 a=-25293 b=11816: EXPECTED p=-298862088 ACTUAL p=-298862088 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1861000: uvm_test_top.env.sb [sb] RESULT #98 a=9684 b=28899: EXPECTED p=279857916 ACTUAL p=279857916 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1871000: uvm_test_top.env.sb [sb] RESULT #99 a=7893 b=26695: EXPECTED p=210703635 ACTUAL p=210703635 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1901000: uvm_test_top.env.sb [sb] RESULT #100 a=26920 b=-8374: EXPECTED p=-225428080 ACTUAL p=-225428080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1921000: uvm_test_top.env.sb [sb] RESULT #101 a=22033 b=-24339: EXPECTED p=-536261187 ACTUAL p=-536261187 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1931000: uvm_test_top.env.sb [sb] RESULT #102 a=-3453 b=-9865: EXPECTED p=34063845 ACTUAL p=34063845 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1941000: uvm_test_top.env.sb [sb] RESULT #103 a=-23928 b=-17385: EXPECTED p=415988280 ACTUAL p=415988280 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 1981000: uvm_test_top.env.sb [sb] RESULT #104 a=-16908 b=29503: EXPECTED p=-498836724 ACTUAL p=-498836724 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2051000: uvm_test_top.env.sb [sb] RESULT #105 a=22528 b=31530: EXPECTED p=710307840 ACTUAL p=710307840 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2061000: uvm_test_top.env.sb [sb] RESULT #106 a=-14697 b=-23036: EXPECTED p=338560092 ACTUAL p=338560092 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2081000: uvm_test_top.env.sb [sb] RESULT #107 a=-19746 b=29696: EXPECTED p=-586377216 ACTUAL p=-586377216 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2091000: uvm_test_top.env.sb [sb] RESULT #108 a=17704 b=9984: EXPECTED p=176756736 ACTUAL p=176756736 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2111000: uvm_test_top.env.sb [sb] RESULT #109 a=24102 b=-6361: EXPECTED p=-153312822 ACTUAL p=-153312822 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2121000: uvm_test_top.env.sb [sb] RESULT #110 a=21793 b=7026: EXPECTED p=153117618 ACTUAL p=153117618 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2131000: uvm_test_top.env.sb [sb] RESULT #111 a=26349 b=30580: EXPECTED p=805752420 ACTUAL p=805752420 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2141000: uvm_test_top.env.sb [sb] RESULT #112 a=3340 b=-28396: EXPECTED p=-94842640 ACTUAL p=-94842640 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2151000: uvm_test_top.env.sb [sb] RESULT #113 a=-17029 b=19997: EXPECTED p=-340528913 ACTUAL p=-340528913 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2181000: uvm_test_top.env.sb [sb] RESULT #114 a=7397 b=-15701: EXPECTED p=-116140297 ACTUAL p=-116140297 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2191000: uvm_test_top.env.sb [sb] RESULT #115 a=6534 b=26648: EXPECTED p=174118032 ACTUAL p=174118032 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2201000: uvm_test_top.env.sb [sb] RESULT #116 a=10997 b=-2274: EXPECTED p=-25007178 ACTUAL p=-25007178 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2211000: uvm_test_top.env.sb [sb] RESULT #117 a=-4502 b=-13387: EXPECTED p=60268274 ACTUAL p=60268274 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2221000: uvm_test_top.env.sb [sb] RESULT #118 a=-24676 b=-14506: EXPECTED p=357950056 ACTUAL p=357950056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2241000: uvm_test_top.env.sb [sb] RESULT #119 a=-3847 b=-28449: EXPECTED p=109443303 ACTUAL p=109443303 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2261000: uvm_test_top.env.sb [sb] RESULT #120 a=5766 b=-25732: EXPECTED p=-148370712 ACTUAL p=-148370712 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2271000: uvm_test_top.env.sb [sb] RESULT #121 a=7012 b=4796: EXPECTED p=33629552 ACTUAL p=33629552 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2281000: uvm_test_top.env.sb [sb] RESULT #122 a=-16103 b=17352: EXPECTED p=-279419256 ACTUAL p=-279419256 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2311000: uvm_test_top.env.sb [sb] RESULT #123 a=-2027 b=-1554: EXPECTED p=3149958 ACTUAL p=3149958 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2331000: uvm_test_top.env.sb [sb] RESULT #124 a=21955 b=25812: EXPECTED p=566702460 ACTUAL p=566702460 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2341000: uvm_test_top.env.sb [sb] RESULT #125 a=19682 b=29826: EXPECTED p=587035332 ACTUAL p=587035332 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2351000: uvm_test_top.env.sb [sb] RESULT #126 a=-2786 b=-8051: EXPECTED p=22430086 ACTUAL p=22430086 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2361000: uvm_test_top.env.sb [sb] RESULT #127 a=-19444 b=2460: EXPECTED p=-47832240 ACTUAL p=-47832240 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2381000: uvm_test_top.env.sb [sb] RESULT #128 a=-23997 b=25521: EXPECTED p=-612427437 ACTUAL p=-612427437 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2401000: uvm_test_top.env.sb [sb] RESULT #129 a=2730 b=30104: EXPECTED p=82183920 ACTUAL p=82183920 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2411000: uvm_test_top.env.sb [sb] RESULT #130 a=-17619 b=5199: EXPECTED p=-91601181 ACTUAL p=-91601181 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2461000: uvm_test_top.env.sb [sb] RESULT #131 a=1472 b=-14711: EXPECTED p=-21654592 ACTUAL p=-21654592 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2481000: uvm_test_top.env.sb [sb] RESULT #132 a=11442 b=22366: EXPECTED p=255911772 ACTUAL p=255911772 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2491000: uvm_test_top.env.sb [sb] RESULT #133 a=23394 b=-12243: EXPECTED p=-286412742 ACTUAL p=-286412742 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2501000: uvm_test_top.env.sb [sb] RESULT #134 a=11272 b=-25559: EXPECTED p=-288101048 ACTUAL p=-288101048 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2551000: uvm_test_top.env.sb [sb] RESULT #135 a=-19015 b=-4028: EXPECTED p=76592420 ACTUAL p=76592420 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2561000: uvm_test_top.env.sb [sb] RESULT #136 a=14428 b=1555: EXPECTED p=22435540 ACTUAL p=22435540 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2571000: uvm_test_top.env.sb [sb] RESULT #137 a=-17840 b=7550: EXPECTED p=-134692000 ACTUAL p=-134692000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2601000: uvm_test_top.env.sb [sb] RESULT #138 a=12357 b=28861: EXPECTED p=356635377 ACTUAL p=356635377 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2611000: uvm_test_top.env.sb [sb] RESULT #139 a=5962 b=-26932: EXPECTED p=-160568584 ACTUAL p=-160568584 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2641000: uvm_test_top.env.sb [sb] RESULT #140 a=7623 b=9162: EXPECTED p=69841926 ACTUAL p=69841926 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2671000: uvm_test_top.env.sb [sb] RESULT #141 a=-18588 b=26386: EXPECTED p=-490462968 ACTUAL p=-490462968 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2691000: uvm_test_top.env.sb [sb] RESULT #142 a=-3495 b=15459: EXPECTED p=-54029205 ACTUAL p=-54029205 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2701000: uvm_test_top.env.sb [sb] RESULT #143 a=-21766 b=-16547: EXPECTED p=360162002 ACTUAL p=360162002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2731000: uvm_test_top.env.sb [sb] RESULT #144 a=-6832 b=-18624: EXPECTED p=127239168 ACTUAL p=127239168 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2761000: uvm_test_top.env.sb [sb] RESULT #145 a=-1726 b=-31321: EXPECTED p=54060046 ACTUAL p=54060046 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2771000: uvm_test_top.env.sb [sb] RESULT #146 a=698 b=-24614: EXPECTED p=-17180572 ACTUAL p=-17180572 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2791000: uvm_test_top.env.sb [sb] RESULT #147 a=-16509 b=-5510: EXPECTED p=90964590 ACTUAL p=90964590 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2821000: uvm_test_top.env.sb [sb] RESULT #148 a=17607 b=-8234: EXPECTED p=-144976038 ACTUAL p=-144976038 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2851000: uvm_test_top.env.sb [sb] RESULT #149 a=-13084 b=29775: EXPECTED p=-389576100 ACTUAL p=-389576100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2861000: uvm_test_top.env.sb [sb] RESULT #150 a=-16055 b=-8684: EXPECTED p=139421620 ACTUAL p=139421620 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2871000: uvm_test_top.env.sb [sb] RESULT #151 a=29514 b=-3993: EXPECTED p=-117849402 ACTUAL p=-117849402 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2881000: uvm_test_top.env.sb [sb] RESULT #152 a=-4176 b=31352: EXPECTED p=-130925952 ACTUAL p=-130925952 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2891000: uvm_test_top.env.sb [sb] RESULT #153 a=31657 b=12967: EXPECTED p=410496319 ACTUAL p=410496319 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2901000: uvm_test_top.env.sb [sb] RESULT #154 a=7984 b=-17973: EXPECTED p=-143496432 ACTUAL p=-143496432 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2911000: uvm_test_top.env.sb [sb] RESULT #155 a=7219 b=11998: EXPECTED p=86613562 ACTUAL p=86613562 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2921000: uvm_test_top.env.sb [sb] RESULT #156 a=-4159 b=-991: EXPECTED p=4121569 ACTUAL p=4121569 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2941000: uvm_test_top.env.sb [sb] RESULT #157 a=16405 b=22662: EXPECTED p=371770110 ACTUAL p=371770110 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2951000: uvm_test_top.env.sb [sb] RESULT #158 a=16921 b=-17897: EXPECTED p=-302835137 ACTUAL p=-302835137 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2961000: uvm_test_top.env.sb [sb] RESULT #159 a=-15133 b=-20961: EXPECTED p=317202813 ACTUAL p=317202813 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2971000: uvm_test_top.env.sb [sb] RESULT #160 a=22328 b=15430: EXPECTED p=344521040 ACTUAL p=344521040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 2991000: uvm_test_top.env.sb [sb] RESULT #161 a=18654 b=-20680: EXPECTED p=-385764720 ACTUAL p=-385764720 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3001000: uvm_test_top.env.sb [sb] RESULT #162 a=26505 b=5793: EXPECTED p=153543465 ACTUAL p=153543465 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3021000: uvm_test_top.env.sb [sb] RESULT #163 a=-2245 b=-19872: EXPECTED p=44612640 ACTUAL p=44612640 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3031000: uvm_test_top.env.sb [sb] RESULT #164 a=-10133 b=8077: EXPECTED p=-81844241 ACTUAL p=-81844241 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3041000: uvm_test_top.env.sb [sb] RESULT #165 a=12726 b=-700: EXPECTED p=-8908200 ACTUAL p=-8908200 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3051000: uvm_test_top.env.sb [sb] RESULT #166 a=21740 b=-30104: EXPECTED p=-654460960 ACTUAL p=-654460960 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3061000: uvm_test_top.env.sb [sb] RESULT #167 a=-1202 b=-27030: EXPECTED p=32490060 ACTUAL p=32490060 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3091000: uvm_test_top.env.sb [sb] RESULT #168 a=-5139 b=25835: EXPECTED p=-132766065 ACTUAL p=-132766065 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3101000: uvm_test_top.env.sb [sb] RESULT #169 a=25411 b=24155: EXPECTED p=613802705 ACTUAL p=613802705 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3111000: uvm_test_top.env.sb [sb] RESULT #170 a=-20593 b=22805: EXPECTED p=-469623365 ACTUAL p=-469623365 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3131000: uvm_test_top.env.sb [sb] RESULT #171 a=8976 b=-1107: EXPECTED p=-9936432 ACTUAL p=-9936432 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3151000: uvm_test_top.env.sb [sb] RESULT #172 a=19292 b=19784: EXPECTED p=381672928 ACTUAL p=381672928 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3161000: uvm_test_top.env.sb [sb] RESULT #173 a=15900 b=29767: EXPECTED p=473295300 ACTUAL p=473295300 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3171000: uvm_test_top.env.sb [sb] RESULT #174 a=1426 b=8354: EXPECTED p=11912804 ACTUAL p=11912804 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3181000: uvm_test_top.env.sb [sb] RESULT #175 a=15141 b=-7534: EXPECTED p=-114072294 ACTUAL p=-114072294 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3191000: uvm_test_top.env.sb [sb] RESULT #176 a=-30174 b=22946: EXPECTED p=-692372604 ACTUAL p=-692372604 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3201000: uvm_test_top.env.sb [sb] RESULT #177 a=-29370 b=-27603: EXPECTED p=810700110 ACTUAL p=810700110 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3221000: uvm_test_top.env.sb [sb] RESULT #178 a=31491 b=546: EXPECTED p=17194086 ACTUAL p=17194086 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3231000: uvm_test_top.env.sb [sb] RESULT #179 a=26301 b=-31914: EXPECTED p=-839370114 ACTUAL p=-839370114 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3241000: uvm_test_top.env.sb [sb] RESULT #180 a=-25223 b=-8563: EXPECTED p=215984549 ACTUAL p=215984549 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3251000: uvm_test_top.env.sb [sb] RESULT #181 a=24740 b=10863: EXPECTED p=268750620 ACTUAL p=268750620 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3261000: uvm_test_top.env.sb [sb] RESULT #182 a=-10586 b=7297: EXPECTED p=-77246042 ACTUAL p=-77246042 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3271000: uvm_test_top.env.sb [sb] RESULT #183 a=-23813 b=21973: EXPECTED p=-523243049 ACTUAL p=-523243049 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3281000: uvm_test_top.env.sb [sb] RESULT #184 a=-9374 b=-8089: EXPECTED p=75826286 ACTUAL p=75826286 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3291000: uvm_test_top.env.sb [sb] RESULT #185 a=9351 b=18565: EXPECTED p=173601315 ACTUAL p=173601315 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3301000: uvm_test_top.env.sb [sb] RESULT #186 a=15096 b=24991: EXPECTED p=377264136 ACTUAL p=377264136 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3311000: uvm_test_top.env.sb [sb] RESULT #187 a=-12897 b=-31819: EXPECTED p=410369643 ACTUAL p=410369643 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3321000: uvm_test_top.env.sb [sb] RESULT #188 a=4794 b=28619: EXPECTED p=137199486 ACTUAL p=137199486 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3331000: uvm_test_top.env.sb [sb] RESULT #189 a=670 b=-5012: EXPECTED p=-3358040 ACTUAL p=-3358040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3341000: uvm_test_top.env.sb [sb] RESULT #190 a=2709 b=-14325: EXPECTED p=-38806425 ACTUAL p=-38806425 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3361000: uvm_test_top.env.sb [sb] RESULT #191 a=-11428 b=-32162: EXPECTED p=367547336 ACTUAL p=367547336 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3371000: uvm_test_top.env.sb [sb] RESULT #192 a=5557 b=-16436: EXPECTED p=-91334852 ACTUAL p=-91334852 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3381000: uvm_test_top.env.sb [sb] RESULT #193 a=-32524 b=-1510: EXPECTED p=49111240 ACTUAL p=49111240 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3391000: uvm_test_top.env.sb [sb] RESULT #194 a=22049 b=-25004: EXPECTED p=-551313196 ACTUAL p=-551313196 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3401000: uvm_test_top.env.sb [sb] RESULT #195 a=-27426 b=8019: EXPECTED p=-219929094 ACTUAL p=-219929094 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3411000: uvm_test_top.env.sb [sb] RESULT #196 a=-33 b=-21812: EXPECTED p=719796 ACTUAL p=719796 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3421000: uvm_test_top.env.sb [sb] RESULT #197 a=-23242 b=-5988: EXPECTED p=139173096 ACTUAL p=139173096 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3431000: uvm_test_top.env.sb [sb] RESULT #198 a=-12221 b=-12732: EXPECTED p=155597772 ACTUAL p=155597772 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3441000: uvm_test_top.env.sb [sb] RESULT #199 a=5763 b=8925: EXPECTED p=51434775 ACTUAL p=51434775 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3451000: uvm_test_top.env.sb [sb] RESULT #200 a=3936 b=20619: EXPECTED p=81156384 ACTUAL p=81156384 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3461000: uvm_test_top.env.sb [sb] RESULT #201 a=-19517 b=-1130: EXPECTED p=22054210 ACTUAL p=22054210 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3471000: uvm_test_top.env.sb [sb] RESULT #202 a=-907 b=9817: EXPECTED p=-8904019 ACTUAL p=-8904019 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3481000: uvm_test_top.env.sb [sb] RESULT #203 a=-147 b=9090: EXPECTED p=-1336230 ACTUAL p=-1336230 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3501000: uvm_test_top.env.sb [sb] RESULT #204 a=24628 b=18742: EXPECTED p=461577976 ACTUAL p=461577976 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3511000: uvm_test_top.env.sb [sb] RESULT #205 a=14248 b=-7048: EXPECTED p=-100419904 ACTUAL p=-100419904 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3521000: uvm_test_top.env.sb [sb] RESULT #206 a=17228 b=31036: EXPECTED p=534688208 ACTUAL p=534688208 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3531000: uvm_test_top.env.sb [sb] RESULT #207 a=14241 b=25676: EXPECTED p=365651916 ACTUAL p=365651916 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3541000: uvm_test_top.env.sb [sb] RESULT #208 a=-1203 b=4091: EXPECTED p=-4921473 ACTUAL p=-4921473 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3551000: uvm_test_top.env.sb [sb] RESULT #209 a=10035 b=-8906: EXPECTED p=-89371710 ACTUAL p=-89371710 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3561000: uvm_test_top.env.sb [sb] RESULT #210 a=-21391 b=29706: EXPECTED p=-635441046 ACTUAL p=-635441046 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3571000: uvm_test_top.env.sb [sb] RESULT #211 a=-5869 b=8136: EXPECTED p=-47750184 ACTUAL p=-47750184 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3581000: uvm_test_top.env.sb [sb] RESULT #212 a=-1651 b=17094: EXPECTED p=-28222194 ACTUAL p=-28222194 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3601000: uvm_test_top.env.sb [sb] RESULT #213 a=17907 b=24744: EXPECTED p=443090808 ACTUAL p=443090808 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3611000: uvm_test_top.env.sb [sb] RESULT #214 a=-22328 b=4409: EXPECTED p=-98444152 ACTUAL p=-98444152 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3621000: uvm_test_top.env.sb [sb] RESULT #215 a=15516 b=28811: EXPECTED p=447031476 ACTUAL p=447031476 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3631000: uvm_test_top.env.sb [sb] RESULT #216 a=-10487 b=-2645: EXPECTED p=27738115 ACTUAL p=27738115 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3641000: uvm_test_top.env.sb [sb] RESULT #217 a=1271 b=-2878: EXPECTED p=-3657938 ACTUAL p=-3657938 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3651000: uvm_test_top.env.sb [sb] RESULT #218 a=-5090 b=26088: EXPECTED p=-132787920 ACTUAL p=-132787920 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3661000: uvm_test_top.env.sb [sb] RESULT #219 a=-23675 b=3779: EXPECTED p=-89467825 ACTUAL p=-89467825 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3671000: uvm_test_top.env.sb [sb] RESULT #220 a=26294 b=10131: EXPECTED p=266384514 ACTUAL p=266384514 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3681000: uvm_test_top.env.sb [sb] RESULT #221 a=-32116 b=9333: EXPECTED p=-299738628 ACTUAL p=-299738628 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3691000: uvm_test_top.env.sb [sb] RESULT #222 a=-187 b=-10238: EXPECTED p=1914506 ACTUAL p=1914506 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3701000: uvm_test_top.env.sb [sb] RESULT #223 a=30130 b=11538: EXPECTED p=347639940 ACTUAL p=347639940 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3711000: uvm_test_top.env.sb [sb] RESULT #224 a=26734 b=-31643: EXPECTED p=-845943962 ACTUAL p=-845943962 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3721000: uvm_test_top.env.sb [sb] RESULT #225 a=-29401 b=-934: EXPECTED p=27460534 ACTUAL p=27460534 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3731000: uvm_test_top.env.sb [sb] RESULT #226 a=32741 b=-5576: EXPECTED p=-182563816 ACTUAL p=-182563816 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3741000: uvm_test_top.env.sb [sb] RESULT #227 a=1113 b=-19380: EXPECTED p=-21569940 ACTUAL p=-21569940 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3751000: uvm_test_top.env.sb [sb] RESULT #228 a=1979 b=11254: EXPECTED p=22271666 ACTUAL p=22271666 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3761000: uvm_test_top.env.sb [sb] RESULT #229 a=-11004 b=-9765: EXPECTED p=107454060 ACTUAL p=107454060 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3771000: uvm_test_top.env.sb [sb] RESULT #230 a=11360 b=13177: EXPECTED p=149690720 ACTUAL p=149690720 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3781000: uvm_test_top.env.sb [sb] RESULT #231 a=22266 b=-22392: EXPECTED p=-498580272 ACTUAL p=-498580272 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3791000: uvm_test_top.env.sb [sb] RESULT #232 a=-26029 b=-23196: EXPECTED p=603768684 ACTUAL p=603768684 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3801000: uvm_test_top.env.sb [sb] RESULT #233 a=595 b=-8631: EXPECTED p=-5135445 ACTUAL p=-5135445 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3811000: uvm_test_top.env.sb [sb] RESULT #234 a=8853 b=-27715: EXPECTED p=-245360895 ACTUAL p=-245360895 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3821000: uvm_test_top.env.sb [sb] RESULT #235 a=27384 b=-19653: EXPECTED p=-538177752 ACTUAL p=-538177752 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3831000: uvm_test_top.env.sb [sb] RESULT #236 a=12614 b=-2391: EXPECTED p=-30160074 ACTUAL p=-30160074 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3851000: uvm_test_top.env.sb [sb] RESULT #237 a=27562 b=-4321: EXPECTED p=-119095402 ACTUAL p=-119095402 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3861000: uvm_test_top.env.sb [sb] RESULT #238 a=-16442 b=6964: EXPECTED p=-114502088 ACTUAL p=-114502088 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3871000: uvm_test_top.env.sb [sb] RESULT #239 a=25003 b=20320: EXPECTED p=508060960 ACTUAL p=508060960 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3891000: uvm_test_top.env.sb [sb] RESULT #240 a=29580 b=23128: EXPECTED p=684126240 ACTUAL p=684126240 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3911000: uvm_test_top.env.sb [sb] RESULT #241 a=-3402 b=-17309: EXPECTED p=58885218 ACTUAL p=58885218 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3921000: uvm_test_top.env.sb [sb] RESULT #242 a=8520 b=-19384: EXPECTED p=-165151680 ACTUAL p=-165151680 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3931000: uvm_test_top.env.sb [sb] RESULT #243 a=-22557 b=-13108: EXPECTED p=295677156 ACTUAL p=295677156 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3941000: uvm_test_top.env.sb [sb] RESULT #244 a=30322 b=-19091: EXPECTED p=-578877302 ACTUAL p=-578877302 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3951000: uvm_test_top.env.sb [sb] RESULT #245 a=26996 b=21096: EXPECTED p=569507616 ACTUAL p=569507616 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3961000: uvm_test_top.env.sb [sb] RESULT #246 a=18329 b=-27061: EXPECTED p=-496001069 ACTUAL p=-496001069 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3971000: uvm_test_top.env.sb [sb] RESULT #247 a=-31349 b=-2316: EXPECTED p=72604284 ACTUAL p=72604284 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3981000: uvm_test_top.env.sb [sb] RESULT #248 a=-8100 b=-4261: EXPECTED p=34514100 ACTUAL p=34514100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 3991000: uvm_test_top.env.sb [sb] RESULT #249 a=6801 b=502: EXPECTED p=3414102 ACTUAL p=3414102 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4001000: uvm_test_top.env.sb [sb] RESULT #250 a=-12810 b=11732: EXPECTED p=-150286920 ACTUAL p=-150286920 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4011000: uvm_test_top.env.sb [sb] RESULT #251 a=-29928 b=-10270: EXPECTED p=307360560 ACTUAL p=307360560 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4021000: uvm_test_top.env.sb [sb] RESULT #252 a=3125 b=-25844: EXPECTED p=-80762500 ACTUAL p=-80762500 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4031000: uvm_test_top.env.sb [sb] RESULT #253 a=22958 b=13454: EXPECTED p=308876932 ACTUAL p=308876932 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4041000: uvm_test_top.env.sb [sb] RESULT #254 a=6679 b=-22139: EXPECTED p=-147866381 ACTUAL p=-147866381 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4051000: uvm_test_top.env.sb [sb] RESULT #255 a=-19880 b=-26168: EXPECTED p=520219840 ACTUAL p=520219840 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4061000: uvm_test_top.env.sb [sb] RESULT #256 a=-995 b=18156: EXPECTED p=-18065220 ACTUAL p=-18065220 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4081000: uvm_test_top.env.sb [sb] RESULT #257 a=-17999 b=-21991: EXPECTED p=395816009 ACTUAL p=395816009 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4091000: uvm_test_top.env.sb [sb] RESULT #258 a=-25309 b=27614: EXPECTED p=-698882726 ACTUAL p=-698882726 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4101000: uvm_test_top.env.sb [sb] RESULT #259 a=-13739 b=27949: EXPECTED p=-383991311 ACTUAL p=-383991311 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4111000: uvm_test_top.env.sb [sb] RESULT #260 a=-15812 b=20753: EXPECTED p=-328146436 ACTUAL p=-328146436 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4121000: uvm_test_top.env.sb [sb] RESULT #261 a=28285 b=25308: EXPECTED p=715836780 ACTUAL p=715836780 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4131000: uvm_test_top.env.sb [sb] RESULT #262 a=-30095 b=-12266: EXPECTED p=369145270 ACTUAL p=369145270 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4141000: uvm_test_top.env.sb [sb] RESULT #263 a=15371 b=-30275: EXPECTED p=-465357025 ACTUAL p=-465357025 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4151000: uvm_test_top.env.sb [sb] RESULT #264 a=-27145 b=-28517: EXPECTED p=774093965 ACTUAL p=774093965 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4161000: uvm_test_top.env.sb [sb] RESULT #265 a=32659 b=-17438: EXPECTED p=-569507642 ACTUAL p=-569507642 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4171000: uvm_test_top.env.sb [sb] RESULT #266 a=-14321 b=7963: EXPECTED p=-114038123 ACTUAL p=-114038123 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4181000: uvm_test_top.env.sb [sb] RESULT #267 a=24894 b=-28518: EXPECTED p=-709927092 ACTUAL p=-709927092 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4201000: uvm_test_top.env.sb [sb] RESULT #268 a=-10107 b=29080: EXPECTED p=-293911560 ACTUAL p=-293911560 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4211000: uvm_test_top.env.sb [sb] RESULT #269 a=18061 b=-16954: EXPECTED p=-306206194 ACTUAL p=-306206194 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4221000: uvm_test_top.env.sb [sb] RESULT #270 a=27614 b=17121: EXPECTED p=472779294 ACTUAL p=472779294 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4231000: uvm_test_top.env.sb [sb] RESULT #271 a=-24719 b=14030: EXPECTED p=-346807570 ACTUAL p=-346807570 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4241000: uvm_test_top.env.sb [sb] RESULT #272 a=-9943 b=-10776: EXPECTED p=107145768 ACTUAL p=107145768 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4251000: uvm_test_top.env.sb [sb] RESULT #273 a=-13873 b=-10109: EXPECTED p=140242157 ACTUAL p=140242157 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4261000: uvm_test_top.env.sb [sb] RESULT #274 a=-5863 b=-14348: EXPECTED p=84122324 ACTUAL p=84122324 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4271000: uvm_test_top.env.sb [sb] RESULT #275 a=-22798 b=452: EXPECTED p=-10304696 ACTUAL p=-10304696 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4291000: uvm_test_top.env.sb [sb] RESULT #276 a=-23630 b=-1663: EXPECTED p=39296690 ACTUAL p=39296690 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4311000: uvm_test_top.env.sb [sb] RESULT #277 a=9771 b=27956: EXPECTED p=273158076 ACTUAL p=273158076 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4321000: uvm_test_top.env.sb [sb] RESULT #278 a=3923 b=24668: EXPECTED p=96772564 ACTUAL p=96772564 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4331000: uvm_test_top.env.sb [sb] RESULT #279 a=-30829 b=-10288: EXPECTED p=317168752 ACTUAL p=317168752 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4341000: uvm_test_top.env.sb [sb] RESULT #280 a=-6117 b=32055: EXPECTED p=-196080435 ACTUAL p=-196080435 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4351000: uvm_test_top.env.sb [sb] RESULT #281 a=-6278 b=-4766: EXPECTED p=29920948 ACTUAL p=29920948 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4361000: uvm_test_top.env.sb [sb] RESULT #282 a=-27570 b=-4259: EXPECTED p=117420630 ACTUAL p=117420630 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4371000: uvm_test_top.env.sb [sb] RESULT #283 a=-24131 b=28131: EXPECTED p=-678829161 ACTUAL p=-678829161 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4381000: uvm_test_top.env.sb [sb] RESULT #284 a=-14044 b=-6633: EXPECTED p=93153852 ACTUAL p=93153852 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4391000: uvm_test_top.env.sb [sb] RESULT #285 a=-25189 b=-22353: EXPECTED p=563049717 ACTUAL p=563049717 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4401000: uvm_test_top.env.sb [sb] RESULT #286 a=-14119 b=25620: EXPECTED p=-361728780 ACTUAL p=-361728780 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4411000: uvm_test_top.env.sb [sb] RESULT #287 a=-7926 b=-18588: EXPECTED p=147328488 ACTUAL p=147328488 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4421000: uvm_test_top.env.sb [sb] RESULT #288 a=-28154 b=-25989: EXPECTED p=731694306 ACTUAL p=731694306 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4431000: uvm_test_top.env.sb [sb] RESULT #289 a=22374 b=18977: EXPECTED p=424591398 ACTUAL p=424591398 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4451000: uvm_test_top.env.sb [sb] RESULT #290 a=-6598 b=8125: EXPECTED p=-53608750 ACTUAL p=-53608750 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4461000: uvm_test_top.env.sb [sb] RESULT #291 a=27074 b=28009: EXPECTED p=758315666 ACTUAL p=758315666 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4471000: uvm_test_top.env.sb [sb] RESULT #292 a=9895 b=-21089: EXPECTED p=-208675655 ACTUAL p=-208675655 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4481000: uvm_test_top.env.sb [sb] RESULT #293 a=-15028 b=351: EXPECTED p=-5274828 ACTUAL p=-5274828 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4491000: uvm_test_top.env.sb [sb] RESULT #294 a=-23037 b=4035: EXPECTED p=-92954295 ACTUAL p=-92954295 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4511000: uvm_test_top.env.sb [sb] RESULT #295 a=10310 b=-27482: EXPECTED p=-283339420 ACTUAL p=-283339420 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4521000: uvm_test_top.env.sb [sb] RESULT #296 a=-27313 b=-29159: EXPECTED p=796419767 ACTUAL p=796419767 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4531000: uvm_test_top.env.sb [sb] RESULT #297 a=-21130 b=-18499: EXPECTED p=390883870 ACTUAL p=390883870 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4541000: uvm_test_top.env.sb [sb] RESULT #298 a=21112 b=-2976: EXPECTED p=-62829312 ACTUAL p=-62829312 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4551000: uvm_test_top.env.sb [sb] RESULT #299 a=-8619 b=11192: EXPECTED p=-96463848 ACTUAL p=-96463848 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4561000: uvm_test_top.env.sb [sb] RESULT #300 a=31156 b=22256: EXPECTED p=693407936 ACTUAL p=693407936 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4571000: uvm_test_top.env.sb [sb] RESULT #301 a=5034 b=-25533: EXPECTED p=-128533122 ACTUAL p=-128533122 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4581000: uvm_test_top.env.sb [sb] RESULT #302 a=-23444 b=-10158: EXPECTED p=238144152 ACTUAL p=238144152 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4591000: uvm_test_top.env.sb [sb] RESULT #303 a=-7926 b=-29780: EXPECTED p=236036280 ACTUAL p=236036280 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4601000: uvm_test_top.env.sb [sb] RESULT #304 a=26968 b=19619: EXPECTED p=529085192 ACTUAL p=529085192 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4611000: uvm_test_top.env.sb [sb] RESULT #305 a=-30453 b=15653: EXPECTED p=-476680809 ACTUAL p=-476680809 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4621000: uvm_test_top.env.sb [sb] RESULT #306 a=-18477 b=-25915: EXPECTED p=478831455 ACTUAL p=478831455 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4641000: uvm_test_top.env.sb [sb] RESULT #307 a=-13231 b=13740: EXPECTED p=-181793940 ACTUAL p=-181793940 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4661000: uvm_test_top.env.sb [sb] RESULT #308 a=7884 b=26811: EXPECTED p=211377924 ACTUAL p=211377924 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4671000: uvm_test_top.env.sb [sb] RESULT #309 a=30288 b=5027: EXPECTED p=152257776 ACTUAL p=152257776 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4681000: uvm_test_top.env.sb [sb] RESULT #310 a=18961 b=-29290: EXPECTED p=-555367690 ACTUAL p=-555367690 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4691000: uvm_test_top.env.sb [sb] RESULT #311 a=-18484 b=-14951: EXPECTED p=276354284 ACTUAL p=276354284 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4701000: uvm_test_top.env.sb [sb] RESULT #312 a=8745 b=8622: EXPECTED p=75399390 ACTUAL p=75399390 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4711000: uvm_test_top.env.sb [sb] RESULT #313 a=662 b=-25011: EXPECTED p=-16557282 ACTUAL p=-16557282 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4721000: uvm_test_top.env.sb [sb] RESULT #314 a=-26910 b=27251: EXPECTED p=-733324410 ACTUAL p=-733324410 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4731000: uvm_test_top.env.sb [sb] RESULT #315 a=-26409 b=-7536: EXPECTED p=199018224 ACTUAL p=199018224 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4741000: uvm_test_top.env.sb [sb] RESULT #316 a=-28064 b=15354: EXPECTED p=-430894656 ACTUAL p=-430894656 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4751000: uvm_test_top.env.sb [sb] RESULT #317 a=-27259 b=-14691: EXPECTED p=400461969 ACTUAL p=400461969 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4761000: uvm_test_top.env.sb [sb] RESULT #318 a=9009 b=22295: EXPECTED p=200855655 ACTUAL p=200855655 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4771000: uvm_test_top.env.sb [sb] RESULT #319 a=13621 b=-6632: EXPECTED p=-90334472 ACTUAL p=-90334472 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4791000: uvm_test_top.env.sb [sb] RESULT #320 a=-26622 b=-30184: EXPECTED p=803558448 ACTUAL p=803558448 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4801000: uvm_test_top.env.sb [sb] RESULT #321 a=26909 b=-20899: EXPECTED p=-562371191 ACTUAL p=-562371191 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4811000: uvm_test_top.env.sb [sb] RESULT #322 a=28586 b=-15297: EXPECTED p=-437280042 ACTUAL p=-437280042 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4821000: uvm_test_top.env.sb [sb] RESULT #323 a=-11386 b=31155: EXPECTED p=-354730830 ACTUAL p=-354730830 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4831000: uvm_test_top.env.sb [sb] RESULT #324 a=-7426 b=-24069: EXPECTED p=178736394 ACTUAL p=178736394 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4841000: uvm_test_top.env.sb [sb] RESULT #325 a=14305 b=5922: EXPECTED p=84714210 ACTUAL p=84714210 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4851000: uvm_test_top.env.sb [sb] RESULT #326 a=15227 b=7241: EXPECTED p=110258707 ACTUAL p=110258707 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4861000: uvm_test_top.env.sb [sb] RESULT #327 a=1724 b=-8860: EXPECTED p=-15274640 ACTUAL p=-15274640 MATCHED
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(67) @ 4871000: uvm_test_top.env.sb [sb] RESULT #328 a=32644 b=4770: EXPECTED p=155711880 ACTUAL p=155711880 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 4991000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/multiplier/tb/chk/mu_sb.sv(85) @ 4991000: uvm_test_top.env.sb [sb] summary: results=328 matched=328 mismatched=0 cg_mu=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  333
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   329
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 4991 ns  Iteration: 55  Instance: /top
+---- summary (mu_demo_test)
+summary: results=328 matched=328 mismatched=0 cg_mu=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
