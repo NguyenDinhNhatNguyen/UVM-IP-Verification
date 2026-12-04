@@ -1,0 +1,797 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=dv_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.dv_cfg_pkg(fast)
+# Loading work.dv_tlm_pkg(fast)
+# Loading work.dv_seq_pkg(fast)
+# Loading work.dv_chk_pkg(fast)
+# Loading work.dv_agent_pkg(fast)
+# Loading work.dv_env_pkg(fast)
+# Loading work.dv_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.dv_if(fast)
+# Loading work.divider(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test dv_demo_test...
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41000: uvm_test_top.env.sb [sb] CLOCK #1 rst=1 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 51000: uvm_test_top.env.sb [sb] CLOCK #2 rst=1 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 61000: uvm_test_top.env.sb [sb] CLOCK #3 rst=1 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 71000: uvm_test_top.env.sb [sb] CLOCK #4 rst=1 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 81000: uvm_test_top.env.sb [sb] CLOCK #5 rst=0 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 91000: uvm_test_top.env.sb [sb] CLOCK #6 rst=0 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 101000: uvm_test_top.env.sb [sb] CLOCK #7 rst=0 start=0 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 111000: uvm_test_top.env.sb [sb] CLOCK #8 rst=0 start=0 a=35297 b=53319: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 121000: uvm_test_top.env.sb [sb] CLOCK #9 rst=0 start=0 a=60515 b=6741: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 131000: uvm_test_top.env.sb [sb] CLOCK #10 rst=0 start=0 a=15448 b=43241: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 141000: uvm_test_top.env.sb [sb] CLOCK #11 rst=0 start=1 a=100 b=7: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 151000: uvm_test_top.env.sb [sb] CLOCK #12 rst=0 start=0 a=50022 b=43453: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 161000: uvm_test_top.env.sb [sb] CLOCK #13 rst=0 start=0 a=9526 b=8181: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 171000: uvm_test_top.env.sb [sb] CLOCK #14 rst=0 start=0 a=55786 b=31260: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 181000: uvm_test_top.env.sb [sb] CLOCK #15 rst=0 start=0 a=44980 b=34308: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 191000: uvm_test_top.env.sb [sb] CLOCK #16 rst=0 start=0 a=39652 b=36335: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 201000: uvm_test_top.env.sb [sb] CLOCK #17 rst=0 start=0 a=1137 b=16644: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 211000: uvm_test_top.env.sb [sb] CLOCK #18 rst=0 start=0 a=58750 b=39823: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 221000: uvm_test_top.env.sb [sb] CLOCK #19 rst=0 start=0 a=63783 b=12909: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 231000: uvm_test_top.env.sb [sb] CLOCK #20 rst=0 start=0 a=48027 b=39822: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 241000: uvm_test_top.env.sb [sb] CLOCK #21 rst=0 start=0 a=37963 b=41711: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 251000: uvm_test_top.env.sb [sb] CLOCK #22 rst=0 start=0 a=34345 b=40768: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 261000: uvm_test_top.env.sb [sb] CLOCK #23 rst=0 start=0 a=31758 b=46733: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 271000: uvm_test_top.env.sb [sb] CLOCK #24 rst=0 start=0 a=46077 b=36610: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 281000: uvm_test_top.env.sb [sb] CLOCK #25 rst=0 start=0 a=35283 b=5391: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 291000: uvm_test_top.env.sb [sb] CLOCK #26 rst=0 start=0 a=15353 b=40874: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 301000: uvm_test_top.env.sb [sb] CLOCK #27 rst=0 start=0 a=17838 b=57649: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 311000: uvm_test_top.env.sb [sb] CLOCK #28 rst=0 start=0 a=7565 b=194: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 311000: uvm_test_top.env.sb [sb] RESULT #1: EXPECTED q=14 r=2 div0=0 ACTUAL q=14 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 321000: uvm_test_top.env.sb [sb] CLOCK #29 rst=0 start=1 a=0 b=5: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 331000: uvm_test_top.env.sb [sb] CLOCK #30 rst=0 start=0 a=31608 b=56934: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 341000: uvm_test_top.env.sb [sb] CLOCK #31 rst=0 start=0 a=32535 b=8713: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 351000: uvm_test_top.env.sb [sb] CLOCK #32 rst=0 start=0 a=21317 b=22654: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 361000: uvm_test_top.env.sb [sb] CLOCK #33 rst=0 start=0 a=59665 b=28597: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 371000: uvm_test_top.env.sb [sb] CLOCK #34 rst=0 start=0 a=35993 b=45942: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 381000: uvm_test_top.env.sb [sb] CLOCK #35 rst=0 start=0 a=57791 b=38100: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 391000: uvm_test_top.env.sb [sb] CLOCK #36 rst=0 start=0 a=4695 b=41469: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 401000: uvm_test_top.env.sb [sb] CLOCK #37 rst=0 start=0 a=63819 b=34835: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 411000: uvm_test_top.env.sb [sb] CLOCK #38 rst=0 start=0 a=42270 b=44838: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 421000: uvm_test_top.env.sb [sb] CLOCK #39 rst=0 start=0 a=39808 b=57954: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 431000: uvm_test_top.env.sb [sb] CLOCK #40 rst=0 start=0 a=43690 b=25111: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 441000: uvm_test_top.env.sb [sb] CLOCK #41 rst=0 start=0 a=57765 b=60649: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 451000: uvm_test_top.env.sb [sb] CLOCK #42 rst=0 start=0 a=53643 b=59655: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 461000: uvm_test_top.env.sb [sb] CLOCK #43 rst=0 start=0 a=61776 b=14275: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 471000: uvm_test_top.env.sb [sb] CLOCK #44 rst=0 start=0 a=17510 b=11868: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 481000: uvm_test_top.env.sb [sb] CLOCK #45 rst=0 start=0 a=48112 b=23585: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 491000: uvm_test_top.env.sb [sb] CLOCK #46 rst=0 start=0 a=60092 b=52750: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 491000: uvm_test_top.env.sb [sb] RESULT #2: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 501000: uvm_test_top.env.sb [sb] CLOCK #47 rst=0 start=1 a=7 b=7: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 511000: uvm_test_top.env.sb [sb] CLOCK #48 rst=0 start=0 a=19011 b=47499: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 521000: uvm_test_top.env.sb [sb] CLOCK #49 rst=0 start=0 a=1320 b=53022: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 531000: uvm_test_top.env.sb [sb] CLOCK #50 rst=0 start=0 a=52855 b=14227: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 541000: uvm_test_top.env.sb [sb] CLOCK #51 rst=0 start=0 a=47217 b=37156: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 551000: uvm_test_top.env.sb [sb] CLOCK #52 rst=0 start=0 a=54432 b=19968: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 561000: uvm_test_top.env.sb [sb] CLOCK #53 rst=0 start=0 a=16604 b=58280: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 571000: uvm_test_top.env.sb [sb] CLOCK #54 rst=0 start=0 a=44423 b=28069: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 581000: uvm_test_top.env.sb [sb] CLOCK #55 rst=0 start=0 a=41307 b=62277: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 591000: uvm_test_top.env.sb [sb] CLOCK #56 rst=0 start=0 a=41541 b=25808: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 601000: uvm_test_top.env.sb [sb] CLOCK #57 rst=0 start=0 a=43432 b=8520: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 611000: uvm_test_top.env.sb [sb] CLOCK #58 rst=0 start=0 a=58662 b=61131: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 621000: uvm_test_top.env.sb [sb] CLOCK #59 rst=0 start=0 a=22436 b=16647: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 631000: uvm_test_top.env.sb [sb] CLOCK #60 rst=0 start=0 a=30338 b=59147: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 641000: uvm_test_top.env.sb [sb] CLOCK #61 rst=0 start=0 a=47540 b=11681: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 651000: uvm_test_top.env.sb [sb] CLOCK #62 rst=0 start=0 a=31252 b=43488: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 661000: uvm_test_top.env.sb [sb] CLOCK #63 rst=0 start=0 a=7138 b=2773: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 671000: uvm_test_top.env.sb [sb] CLOCK #64 rst=0 start=0 a=56004 b=24205: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 671000: uvm_test_top.env.sb [sb] RESULT #3: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 681000: uvm_test_top.env.sb [sb] CLOCK #65 rst=0 start=1 a=1000 b=10: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 691000: uvm_test_top.env.sb [sb] CLOCK #66 rst=0 start=0 a=55182 b=49037: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 701000: uvm_test_top.env.sb [sb] CLOCK #67 rst=0 start=0 a=12219 b=20992: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 711000: uvm_test_top.env.sb [sb] CLOCK #68 rst=0 start=0 a=27587 b=61305: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 721000: uvm_test_top.env.sb [sb] CLOCK #69 rst=0 start=0 a=12695 b=25948: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 731000: uvm_test_top.env.sb [sb] CLOCK #70 rst=0 start=0 a=38183 b=38633: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 741000: uvm_test_top.env.sb [sb] CLOCK #71 rst=0 start=0 a=61732 b=26294: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 751000: uvm_test_top.env.sb [sb] CLOCK #72 rst=0 start=0 a=38190 b=54333: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 761000: uvm_test_top.env.sb [sb] CLOCK #73 rst=0 start=0 a=14049 b=30341: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 771000: uvm_test_top.env.sb [sb] CLOCK #74 rst=0 start=0 a=40365 b=42633: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 781000: uvm_test_top.env.sb [sb] CLOCK #75 rst=0 start=0 a=49828 b=3211: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 791000: uvm_test_top.env.sb [sb] CLOCK #76 rst=0 start=0 a=54981 b=24713: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 801000: uvm_test_top.env.sb [sb] CLOCK #77 rst=0 start=0 a=48141 b=20672: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 811000: uvm_test_top.env.sb [sb] CLOCK #78 rst=0 start=0 a=30797 b=40638: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 821000: uvm_test_top.env.sb [sb] CLOCK #79 rst=0 start=0 a=47985 b=45975: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 831000: uvm_test_top.env.sb [sb] CLOCK #80 rst=0 start=0 a=38162 b=60786: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 841000: uvm_test_top.env.sb [sb] CLOCK #81 rst=0 start=0 a=56511 b=59953: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 851000: uvm_test_top.env.sb [sb] CLOCK #82 rst=0 start=0 a=27344 b=36130: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 851000: uvm_test_top.env.sb [sb] RESULT #4: EXPECTED q=100 r=0 div0=0 ACTUAL q=100 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 861000: uvm_test_top.env.sb [sb] CLOCK #83 rst=0 start=1 a=6 b=3: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 871000: uvm_test_top.env.sb [sb] CLOCK #84 rst=0 start=0 a=38085 b=31591: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 881000: uvm_test_top.env.sb [sb] CLOCK #85 rst=0 start=0 a=63925 b=40071: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 891000: uvm_test_top.env.sb [sb] CLOCK #86 rst=0 start=0 a=21933 b=21741: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 901000: uvm_test_top.env.sb [sb] CLOCK #87 rst=0 start=0 a=32626 b=23820: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 911000: uvm_test_top.env.sb [sb] CLOCK #88 rst=0 start=0 a=8988 b=20627: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 921000: uvm_test_top.env.sb [sb] CLOCK #89 rst=0 start=0 a=14719 b=27130: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 931000: uvm_test_top.env.sb [sb] CLOCK #90 rst=0 start=0 a=52582 b=39385: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 941000: uvm_test_top.env.sb [sb] CLOCK #91 rst=0 start=0 a=44205 b=9293: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 951000: uvm_test_top.env.sb [sb] CLOCK #92 rst=0 start=0 a=46646 b=49382: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 961000: uvm_test_top.env.sb [sb] CLOCK #93 rst=0 start=0 a=15672 b=63544: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 971000: uvm_test_top.env.sb [sb] CLOCK #94 rst=0 start=0 a=59549 b=62130: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 981000: uvm_test_top.env.sb [sb] CLOCK #95 rst=0 start=0 a=48659 b=49232: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 991000: uvm_test_top.env.sb [sb] CLOCK #96 rst=0 start=0 a=30727 b=51245: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1001000: uvm_test_top.env.sb [sb] CLOCK #97 rst=0 start=0 a=31803 b=39134: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1011000: uvm_test_top.env.sb [sb] CLOCK #98 rst=0 start=0 a=56917 b=3370: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1021000: uvm_test_top.env.sb [sb] CLOCK #99 rst=0 start=0 a=15830 b=33245: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1031000: uvm_test_top.env.sb [sb] CLOCK #100 rst=0 start=0 a=52646 b=54409: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 1031000: uvm_test_top.env.sb [sb] RESULT #5: EXPECTED q=2 r=0 div0=0 ACTUAL q=2 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1041000: uvm_test_top.env.sb [sb] CLOCK #101 rst=0 start=1 a=12 b=4: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1211000: uvm_test_top.env.sb [sb] CLOCK #118 rst=0 start=0 a=55458 b=39560: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 1211000: uvm_test_top.env.sb [sb] RESULT #6: EXPECTED q=3 r=0 div0=0 ACTUAL q=3 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1221000: uvm_test_top.env.sb [sb] CLOCK #119 rst=0 start=1 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1231000: uvm_test_top.env.sb [sb] CLOCK #120 rst=0 start=0 a=18440 b=4086: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 1231000: uvm_test_top.env.sb [sb] RESULT #7: EXPECTED q=65535 r=0 div0=1 ACTUAL q=65535 r=0 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1391000: uvm_test_top.env.sb [sb] CLOCK #136 rst=0 start=1 a=0 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1561000: uvm_test_top.env.sb [sb] CLOCK #153 rst=0 start=1 a=0 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 1561000: uvm_test_top.env.sb [sb] RESULT #8: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1731000: uvm_test_top.env.sb [sb] CLOCK #170 rst=0 start=1 a=0 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 1731000: uvm_test_top.env.sb [sb] RESULT #9: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 1901000: uvm_test_top.env.sb [sb] CLOCK #187 rst=0 start=1 a=0 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 1901000: uvm_test_top.env.sb [sb] RESULT #10: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2071000: uvm_test_top.env.sb [sb] CLOCK #204 rst=0 start=1 a=0 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2071000: uvm_test_top.env.sb [sb] RESULT #11: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2241000: uvm_test_top.env.sb [sb] CLOCK #221 rst=0 start=1 a=0 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2241000: uvm_test_top.env.sb [sb] RESULT #12: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2411000: uvm_test_top.env.sb [sb] CLOCK #238 rst=0 start=1 a=0 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2411000: uvm_test_top.env.sb [sb] RESULT #13: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2581000: uvm_test_top.env.sb [sb] CLOCK #255 rst=0 start=1 a=0 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2581000: uvm_test_top.env.sb [sb] RESULT #14: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2751000: uvm_test_top.env.sb [sb] CLOCK #272 rst=0 start=1 a=0 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2751000: uvm_test_top.env.sb [sb] RESULT #15: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2921000: uvm_test_top.env.sb [sb] CLOCK #289 rst=0 start=1 a=1 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2921000: uvm_test_top.env.sb [sb] RESULT #16: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 2931000: uvm_test_top.env.sb [sb] CLOCK #290 rst=0 start=0 a=54594 b=2655: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 2931000: uvm_test_top.env.sb [sb] RESULT #17: EXPECTED q=65535 r=1 div0=1 ACTUAL q=65535 r=1 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 3091000: uvm_test_top.env.sb [sb] CLOCK #306 rst=0 start=1 a=1 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 3261000: uvm_test_top.env.sb [sb] CLOCK #323 rst=0 start=1 a=1 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 3261000: uvm_test_top.env.sb [sb] RESULT #18: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 3431000: uvm_test_top.env.sb [sb] CLOCK #340 rst=0 start=1 a=1 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 3431000: uvm_test_top.env.sb [sb] RESULT #19: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 3601000: uvm_test_top.env.sb [sb] CLOCK #357 rst=0 start=1 a=1 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 3601000: uvm_test_top.env.sb [sb] RESULT #20: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 3771000: uvm_test_top.env.sb [sb] CLOCK #374 rst=0 start=1 a=1 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 3771000: uvm_test_top.env.sb [sb] RESULT #21: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 3941000: uvm_test_top.env.sb [sb] CLOCK #391 rst=0 start=1 a=1 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 3941000: uvm_test_top.env.sb [sb] RESULT #22: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4111000: uvm_test_top.env.sb [sb] CLOCK #408 rst=0 start=1 a=1 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 4111000: uvm_test_top.env.sb [sb] RESULT #23: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4281000: uvm_test_top.env.sb [sb] CLOCK #425 rst=0 start=1 a=1 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 4281000: uvm_test_top.env.sb [sb] RESULT #24: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4451000: uvm_test_top.env.sb [sb] CLOCK #442 rst=0 start=1 a=1 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 4451000: uvm_test_top.env.sb [sb] RESULT #25: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4621000: uvm_test_top.env.sb [sb] CLOCK #459 rst=0 start=1 a=2 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 4621000: uvm_test_top.env.sb [sb] RESULT #26: EXPECTED q=0 r=1 div0=0 ACTUAL q=0 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4631000: uvm_test_top.env.sb [sb] CLOCK #460 rst=0 start=0 a=7738 b=40817: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 4631000: uvm_test_top.env.sb [sb] RESULT #27: EXPECTED q=65535 r=2 div0=1 ACTUAL q=65535 r=2 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4791000: uvm_test_top.env.sb [sb] CLOCK #476 rst=0 start=1 a=2 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 4961000: uvm_test_top.env.sb [sb] CLOCK #493 rst=0 start=1 a=2 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 4961000: uvm_test_top.env.sb [sb] RESULT #28: EXPECTED q=2 r=0 div0=0 ACTUAL q=2 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 5131000: uvm_test_top.env.sb [sb] CLOCK #510 rst=0 start=1 a=2 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 5131000: uvm_test_top.env.sb [sb] RESULT #29: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 5301000: uvm_test_top.env.sb [sb] CLOCK #527 rst=0 start=1 a=2 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 5301000: uvm_test_top.env.sb [sb] RESULT #30: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 5471000: uvm_test_top.env.sb [sb] CLOCK #544 rst=0 start=1 a=2 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 5471000: uvm_test_top.env.sb [sb] RESULT #31: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 5641000: uvm_test_top.env.sb [sb] CLOCK #561 rst=0 start=1 a=2 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 5641000: uvm_test_top.env.sb [sb] RESULT #32: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 5811000: uvm_test_top.env.sb [sb] CLOCK #578 rst=0 start=1 a=2 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 5811000: uvm_test_top.env.sb [sb] RESULT #33: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 5981000: uvm_test_top.env.sb [sb] CLOCK #595 rst=0 start=1 a=2 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 5981000: uvm_test_top.env.sb [sb] RESULT #34: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 6151000: uvm_test_top.env.sb [sb] CLOCK #612 rst=0 start=1 a=2 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 6151000: uvm_test_top.env.sb [sb] RESULT #35: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 6321000: uvm_test_top.env.sb [sb] CLOCK #629 rst=0 start=1 a=3 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 6321000: uvm_test_top.env.sb [sb] RESULT #36: EXPECTED q=0 r=2 div0=0 ACTUAL q=0 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 6331000: uvm_test_top.env.sb [sb] CLOCK #630 rst=0 start=0 a=23838 b=43003: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 6331000: uvm_test_top.env.sb [sb] RESULT #37: EXPECTED q=65535 r=3 div0=1 ACTUAL q=65535 r=3 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 6491000: uvm_test_top.env.sb [sb] CLOCK #646 rst=0 start=1 a=3 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 6661000: uvm_test_top.env.sb [sb] CLOCK #663 rst=0 start=1 a=3 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 6661000: uvm_test_top.env.sb [sb] RESULT #38: EXPECTED q=3 r=0 div0=0 ACTUAL q=3 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 6831000: uvm_test_top.env.sb [sb] CLOCK #680 rst=0 start=1 a=3 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 6831000: uvm_test_top.env.sb [sb] RESULT #39: EXPECTED q=1 r=1 div0=0 ACTUAL q=1 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 7001000: uvm_test_top.env.sb [sb] CLOCK #697 rst=0 start=1 a=3 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 7001000: uvm_test_top.env.sb [sb] RESULT #40: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 7171000: uvm_test_top.env.sb [sb] CLOCK #714 rst=0 start=1 a=3 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 7171000: uvm_test_top.env.sb [sb] RESULT #41: EXPECTED q=0 r=3 div0=0 ACTUAL q=0 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 7341000: uvm_test_top.env.sb [sb] CLOCK #731 rst=0 start=1 a=3 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 7341000: uvm_test_top.env.sb [sb] RESULT #42: EXPECTED q=0 r=3 div0=0 ACTUAL q=0 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 7511000: uvm_test_top.env.sb [sb] CLOCK #748 rst=0 start=1 a=3 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 7511000: uvm_test_top.env.sb [sb] RESULT #43: EXPECTED q=0 r=3 div0=0 ACTUAL q=0 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 7681000: uvm_test_top.env.sb [sb] CLOCK #765 rst=0 start=1 a=3 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 7681000: uvm_test_top.env.sb [sb] RESULT #44: EXPECTED q=0 r=3 div0=0 ACTUAL q=0 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 7851000: uvm_test_top.env.sb [sb] CLOCK #782 rst=0 start=1 a=3 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 7851000: uvm_test_top.env.sb [sb] RESULT #45: EXPECTED q=0 r=3 div0=0 ACTUAL q=0 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8021000: uvm_test_top.env.sb [sb] CLOCK #799 rst=0 start=1 a=255 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 8021000: uvm_test_top.env.sb [sb] RESULT #46: EXPECTED q=0 r=3 div0=0 ACTUAL q=0 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8031000: uvm_test_top.env.sb [sb] CLOCK #800 rst=0 start=0 a=2270 b=184: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 8031000: uvm_test_top.env.sb [sb] RESULT #47: EXPECTED q=65535 r=255 div0=1 ACTUAL q=65535 r=255 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8191000: uvm_test_top.env.sb [sb] CLOCK #816 rst=0 start=1 a=255 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8361000: uvm_test_top.env.sb [sb] CLOCK #833 rst=0 start=1 a=255 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 8361000: uvm_test_top.env.sb [sb] RESULT #48: EXPECTED q=255 r=0 div0=0 ACTUAL q=255 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8531000: uvm_test_top.env.sb [sb] CLOCK #850 rst=0 start=1 a=255 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 8531000: uvm_test_top.env.sb [sb] RESULT #49: EXPECTED q=127 r=1 div0=0 ACTUAL q=127 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8701000: uvm_test_top.env.sb [sb] CLOCK #867 rst=0 start=1 a=255 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 8701000: uvm_test_top.env.sb [sb] RESULT #50: EXPECTED q=85 r=0 div0=0 ACTUAL q=85 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 8871000: uvm_test_top.env.sb [sb] CLOCK #884 rst=0 start=1 a=255 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 8871000: uvm_test_top.env.sb [sb] RESULT #51: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9041000: uvm_test_top.env.sb [sb] CLOCK #901 rst=0 start=1 a=255 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 9041000: uvm_test_top.env.sb [sb] RESULT #52: EXPECTED q=0 r=255 div0=0 ACTUAL q=0 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9211000: uvm_test_top.env.sb [sb] CLOCK #918 rst=0 start=1 a=255 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 9211000: uvm_test_top.env.sb [sb] RESULT #53: EXPECTED q=0 r=255 div0=0 ACTUAL q=0 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9381000: uvm_test_top.env.sb [sb] CLOCK #935 rst=0 start=1 a=255 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 9381000: uvm_test_top.env.sb [sb] RESULT #54: EXPECTED q=0 r=255 div0=0 ACTUAL q=0 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9551000: uvm_test_top.env.sb [sb] CLOCK #952 rst=0 start=1 a=255 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 9551000: uvm_test_top.env.sb [sb] RESULT #55: EXPECTED q=0 r=255 div0=0 ACTUAL q=0 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9721000: uvm_test_top.env.sb [sb] CLOCK #969 rst=0 start=1 a=256 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 9721000: uvm_test_top.env.sb [sb] RESULT #56: EXPECTED q=0 r=255 div0=0 ACTUAL q=0 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9731000: uvm_test_top.env.sb [sb] CLOCK #970 rst=0 start=0 a=37674 b=4529: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 9731000: uvm_test_top.env.sb [sb] RESULT #57: EXPECTED q=65535 r=256 div0=1 ACTUAL q=65535 r=256 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 9891000: uvm_test_top.env.sb [sb] CLOCK #986 rst=0 start=1 a=256 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 10061000: uvm_test_top.env.sb [sb] CLOCK #1003 rst=0 start=1 a=256 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 10061000: uvm_test_top.env.sb [sb] RESULT #58: EXPECTED q=256 r=0 div0=0 ACTUAL q=256 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 10231000: uvm_test_top.env.sb [sb] CLOCK #1020 rst=0 start=1 a=256 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 10231000: uvm_test_top.env.sb [sb] RESULT #59: EXPECTED q=128 r=0 div0=0 ACTUAL q=128 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 10401000: uvm_test_top.env.sb [sb] CLOCK #1037 rst=0 start=1 a=256 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 10401000: uvm_test_top.env.sb [sb] RESULT #60: EXPECTED q=85 r=1 div0=0 ACTUAL q=85 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 10571000: uvm_test_top.env.sb [sb] CLOCK #1054 rst=0 start=1 a=256 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 10571000: uvm_test_top.env.sb [sb] RESULT #61: EXPECTED q=1 r=1 div0=0 ACTUAL q=1 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 10741000: uvm_test_top.env.sb [sb] CLOCK #1071 rst=0 start=1 a=256 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 10741000: uvm_test_top.env.sb [sb] RESULT #62: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 10911000: uvm_test_top.env.sb [sb] CLOCK #1088 rst=0 start=1 a=256 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 10911000: uvm_test_top.env.sb [sb] RESULT #63: EXPECTED q=0 r=256 div0=0 ACTUAL q=0 r=256 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11081000: uvm_test_top.env.sb [sb] CLOCK #1105 rst=0 start=1 a=256 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 11081000: uvm_test_top.env.sb [sb] RESULT #64: EXPECTED q=0 r=256 div0=0 ACTUAL q=0 r=256 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11251000: uvm_test_top.env.sb [sb] CLOCK #1122 rst=0 start=1 a=256 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 11251000: uvm_test_top.env.sb [sb] RESULT #65: EXPECTED q=0 r=256 div0=0 ACTUAL q=0 r=256 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11421000: uvm_test_top.env.sb [sb] CLOCK #1139 rst=0 start=1 a=32767 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 11421000: uvm_test_top.env.sb [sb] RESULT #66: EXPECTED q=0 r=256 div0=0 ACTUAL q=0 r=256 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11431000: uvm_test_top.env.sb [sb] CLOCK #1140 rst=0 start=0 a=9444 b=63645: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 11431000: uvm_test_top.env.sb [sb] RESULT #67: EXPECTED q=65535 r=32767 div0=1 ACTUAL q=65535 r=32767 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11591000: uvm_test_top.env.sb [sb] CLOCK #1156 rst=0 start=1 a=32767 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11761000: uvm_test_top.env.sb [sb] CLOCK #1173 rst=0 start=1 a=32767 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 11761000: uvm_test_top.env.sb [sb] RESULT #68: EXPECTED q=32767 r=0 div0=0 ACTUAL q=32767 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 11931000: uvm_test_top.env.sb [sb] CLOCK #1190 rst=0 start=1 a=32767 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 11931000: uvm_test_top.env.sb [sb] RESULT #69: EXPECTED q=16383 r=1 div0=0 ACTUAL q=16383 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 12101000: uvm_test_top.env.sb [sb] CLOCK #1207 rst=0 start=1 a=32767 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 12101000: uvm_test_top.env.sb [sb] RESULT #70: EXPECTED q=10922 r=1 div0=0 ACTUAL q=10922 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 12271000: uvm_test_top.env.sb [sb] CLOCK #1224 rst=0 start=1 a=32767 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 12271000: uvm_test_top.env.sb [sb] RESULT #71: EXPECTED q=128 r=127 div0=0 ACTUAL q=128 r=127 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 12441000: uvm_test_top.env.sb [sb] CLOCK #1241 rst=0 start=1 a=32767 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 12441000: uvm_test_top.env.sb [sb] RESULT #72: EXPECTED q=127 r=255 div0=0 ACTUAL q=127 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 12611000: uvm_test_top.env.sb [sb] CLOCK #1258 rst=0 start=1 a=32767 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 12611000: uvm_test_top.env.sb [sb] RESULT #73: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 12781000: uvm_test_top.env.sb [sb] CLOCK #1275 rst=0 start=1 a=32767 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 12781000: uvm_test_top.env.sb [sb] RESULT #74: EXPECTED q=0 r=32767 div0=0 ACTUAL q=0 r=32767 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 12951000: uvm_test_top.env.sb [sb] CLOCK #1292 rst=0 start=1 a=32767 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 12951000: uvm_test_top.env.sb [sb] RESULT #75: EXPECTED q=0 r=32767 div0=0 ACTUAL q=0 r=32767 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13121000: uvm_test_top.env.sb [sb] CLOCK #1309 rst=0 start=1 a=32768 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 13121000: uvm_test_top.env.sb [sb] RESULT #76: EXPECTED q=0 r=32767 div0=0 ACTUAL q=0 r=32767 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13131000: uvm_test_top.env.sb [sb] CLOCK #1310 rst=0 start=0 a=57653 b=24248: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 13131000: uvm_test_top.env.sb [sb] RESULT #77: EXPECTED q=65535 r=32768 div0=1 ACTUAL q=65535 r=32768 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13291000: uvm_test_top.env.sb [sb] CLOCK #1326 rst=0 start=1 a=32768 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13461000: uvm_test_top.env.sb [sb] CLOCK #1343 rst=0 start=1 a=32768 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 13461000: uvm_test_top.env.sb [sb] RESULT #78: EXPECTED q=32768 r=0 div0=0 ACTUAL q=32768 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13631000: uvm_test_top.env.sb [sb] CLOCK #1360 rst=0 start=1 a=32768 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 13631000: uvm_test_top.env.sb [sb] RESULT #79: EXPECTED q=16384 r=0 div0=0 ACTUAL q=16384 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13801000: uvm_test_top.env.sb [sb] CLOCK #1377 rst=0 start=1 a=32768 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 13801000: uvm_test_top.env.sb [sb] RESULT #80: EXPECTED q=10922 r=2 div0=0 ACTUAL q=10922 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 13971000: uvm_test_top.env.sb [sb] CLOCK #1394 rst=0 start=1 a=32768 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 13971000: uvm_test_top.env.sb [sb] RESULT #81: EXPECTED q=128 r=128 div0=0 ACTUAL q=128 r=128 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14141000: uvm_test_top.env.sb [sb] CLOCK #1411 rst=0 start=1 a=32768 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 14141000: uvm_test_top.env.sb [sb] RESULT #82: EXPECTED q=128 r=0 div0=0 ACTUAL q=128 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14311000: uvm_test_top.env.sb [sb] CLOCK #1428 rst=0 start=1 a=32768 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 14311000: uvm_test_top.env.sb [sb] RESULT #83: EXPECTED q=1 r=1 div0=0 ACTUAL q=1 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14481000: uvm_test_top.env.sb [sb] CLOCK #1445 rst=0 start=1 a=32768 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 14481000: uvm_test_top.env.sb [sb] RESULT #84: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14651000: uvm_test_top.env.sb [sb] CLOCK #1462 rst=0 start=1 a=32768 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 14651000: uvm_test_top.env.sb [sb] RESULT #85: EXPECTED q=0 r=32768 div0=0 ACTUAL q=0 r=32768 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14821000: uvm_test_top.env.sb [sb] CLOCK #1479 rst=0 start=1 a=65534 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 14821000: uvm_test_top.env.sb [sb] RESULT #86: EXPECTED q=0 r=32768 div0=0 ACTUAL q=0 r=32768 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14831000: uvm_test_top.env.sb [sb] CLOCK #1480 rst=0 start=0 a=55465 b=1940: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 14831000: uvm_test_top.env.sb [sb] RESULT #87: EXPECTED q=65535 r=65534 div0=1 ACTUAL q=65535 r=65534 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 14991000: uvm_test_top.env.sb [sb] CLOCK #1496 rst=0 start=1 a=65534 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 15161000: uvm_test_top.env.sb [sb] CLOCK #1513 rst=0 start=1 a=65534 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 15161000: uvm_test_top.env.sb [sb] RESULT #88: EXPECTED q=65534 r=0 div0=0 ACTUAL q=65534 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 15331000: uvm_test_top.env.sb [sb] CLOCK #1530 rst=0 start=1 a=65534 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 15331000: uvm_test_top.env.sb [sb] RESULT #89: EXPECTED q=32767 r=0 div0=0 ACTUAL q=32767 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 15501000: uvm_test_top.env.sb [sb] CLOCK #1547 rst=0 start=1 a=65534 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 15501000: uvm_test_top.env.sb [sb] RESULT #90: EXPECTED q=21844 r=2 div0=0 ACTUAL q=21844 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 15671000: uvm_test_top.env.sb [sb] CLOCK #1564 rst=0 start=1 a=65534 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 15671000: uvm_test_top.env.sb [sb] RESULT #91: EXPECTED q=256 r=254 div0=0 ACTUAL q=256 r=254 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 15841000: uvm_test_top.env.sb [sb] CLOCK #1581 rst=0 start=1 a=65534 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 15841000: uvm_test_top.env.sb [sb] RESULT #92: EXPECTED q=255 r=254 div0=0 ACTUAL q=255 r=254 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16011000: uvm_test_top.env.sb [sb] CLOCK #1598 rst=0 start=1 a=65534 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 16011000: uvm_test_top.env.sb [sb] RESULT #93: EXPECTED q=2 r=0 div0=0 ACTUAL q=2 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16181000: uvm_test_top.env.sb [sb] CLOCK #1615 rst=0 start=1 a=65534 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 16181000: uvm_test_top.env.sb [sb] RESULT #94: EXPECTED q=1 r=32766 div0=0 ACTUAL q=1 r=32766 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16351000: uvm_test_top.env.sb [sb] CLOCK #1632 rst=0 start=1 a=65534 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 16351000: uvm_test_top.env.sb [sb] RESULT #95: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16521000: uvm_test_top.env.sb [sb] CLOCK #1649 rst=0 start=1 a=65535 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 16521000: uvm_test_top.env.sb [sb] RESULT #96: EXPECTED q=0 r=65534 div0=0 ACTUAL q=0 r=65534 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16531000: uvm_test_top.env.sb [sb] CLOCK #1650 rst=0 start=0 a=58560 b=56520: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 16531000: uvm_test_top.env.sb [sb] RESULT #97: EXPECTED q=65535 r=65535 div0=1 ACTUAL q=65535 r=65535 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16691000: uvm_test_top.env.sb [sb] CLOCK #1666 rst=0 start=1 a=65535 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 16861000: uvm_test_top.env.sb [sb] CLOCK #1683 rst=0 start=1 a=65535 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 16861000: uvm_test_top.env.sb [sb] RESULT #98: EXPECTED q=65535 r=0 div0=0 ACTUAL q=65535 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 17031000: uvm_test_top.env.sb [sb] CLOCK #1700 rst=0 start=1 a=65535 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 17031000: uvm_test_top.env.sb [sb] RESULT #99: EXPECTED q=32767 r=1 div0=0 ACTUAL q=32767 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 17201000: uvm_test_top.env.sb [sb] CLOCK #1717 rst=0 start=1 a=65535 b=255: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 17201000: uvm_test_top.env.sb [sb] RESULT #100: EXPECTED q=21845 r=0 div0=0 ACTUAL q=21845 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 17371000: uvm_test_top.env.sb [sb] CLOCK #1734 rst=0 start=1 a=65535 b=256: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 17371000: uvm_test_top.env.sb [sb] RESULT #101: EXPECTED q=257 r=0 div0=0 ACTUAL q=257 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 17541000: uvm_test_top.env.sb [sb] CLOCK #1751 rst=0 start=1 a=65535 b=32767: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 17541000: uvm_test_top.env.sb [sb] RESULT #102: EXPECTED q=255 r=255 div0=0 ACTUAL q=255 r=255 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 17711000: uvm_test_top.env.sb [sb] CLOCK #1768 rst=0 start=1 a=65535 b=32768: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 17711000: uvm_test_top.env.sb [sb] RESULT #103: EXPECTED q=2 r=1 div0=0 ACTUAL q=2 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 17881000: uvm_test_top.env.sb [sb] CLOCK #1785 rst=0 start=1 a=65535 b=65534: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 17881000: uvm_test_top.env.sb [sb] RESULT #104: EXPECTED q=1 r=32767 div0=0 ACTUAL q=1 r=32767 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18051000: uvm_test_top.env.sb [sb] CLOCK #1802 rst=0 start=1 a=65535 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18051000: uvm_test_top.env.sb [sb] RESULT #105: EXPECTED q=1 r=1 div0=0 ACTUAL q=1 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18221000: uvm_test_top.env.sb [sb] CLOCK #1819 rst=0 start=0 a=24502 b=39585: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18221000: uvm_test_top.env.sb [sb] RESULT #106: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18421000: uvm_test_top.env.sb [sb] CLOCK #1839 rst=0 start=1 a=123 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18431000: uvm_test_top.env.sb [sb] CLOCK #1840 rst=0 start=0 a=26124 b=35378: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18431000: uvm_test_top.env.sb [sb] RESULT #107: EXPECTED q=65535 r=123 div0=1 ACTUAL q=65535 r=123 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18461000: uvm_test_top.env.sb [sb] CLOCK #1843 rst=0 start=1 a=100 b=3: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18631000: uvm_test_top.env.sb [sb] CLOCK #1860 rst=0 start=0 a=61 b=27494: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18631000: uvm_test_top.env.sb [sb] RESULT #108: EXPECTED q=33 r=1 div0=0 ACTUAL q=33 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18641000: uvm_test_top.env.sb [sb] CLOCK #1861 rst=0 start=1 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18651000: uvm_test_top.env.sb [sb] CLOCK #1862 rst=0 start=0 a=27650 b=22405: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18651000: uvm_test_top.env.sb [sb] RESULT #109: EXPECTED q=65535 r=0 div0=1 ACTUAL q=65535 r=0 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18671000: uvm_test_top.env.sb [sb] CLOCK #1864 rst=0 start=1 a=65535 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18681000: uvm_test_top.env.sb [sb] CLOCK #1865 rst=0 start=0 a=25312 b=51755: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18681000: uvm_test_top.env.sb [sb] RESULT #110: EXPECTED q=65535 r=65535 div0=1 ACTUAL q=65535 r=65535 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18701000: uvm_test_top.env.sb [sb] CLOCK #1867 rst=0 start=1 a=50 b=7: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18871000: uvm_test_top.env.sb [sb] CLOCK #1884 rst=0 start=0 a=53825 b=59961: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 18871000: uvm_test_top.env.sb [sb] RESULT #111: EXPECTED q=7 r=1 div0=0 ACTUAL q=7 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18881000: uvm_test_top.env.sb [sb] CLOCK #1885 rst=0 start=1 a=1000 b=7: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18891000: uvm_test_top.env.sb [sb] CLOCK #1886 rst=0 start=1 a=34660 b=6440: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18901000: uvm_test_top.env.sb [sb] CLOCK #1887 rst=0 start=1 a=898 b=44314: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18911000: uvm_test_top.env.sb [sb] CLOCK #1888 rst=0 start=1 a=18246 b=65161: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18921000: uvm_test_top.env.sb [sb] CLOCK #1889 rst=0 start=1 a=45080 b=13531: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18931000: uvm_test_top.env.sb [sb] CLOCK #1890 rst=0 start=1 a=57557 b=21659: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 18941000: uvm_test_top.env.sb [sb] CLOCK #1891 rst=0 start=1 a=27390 b=54650: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19051000: uvm_test_top.env.sb [sb] CLOCK #1902 rst=0 start=1 a=65535 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 19051000: uvm_test_top.env.sb [sb] RESULT #112: EXPECTED q=142 r=6 div0=0 ACTUAL q=142 r=6 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19061000: uvm_test_top.env.sb [sb] CLOCK #1903 rst=0 start=1 a=54291 b=37813: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19071000: uvm_test_top.env.sb [sb] CLOCK #1904 rst=0 start=1 a=22316 b=63068: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19081000: uvm_test_top.env.sb [sb] CLOCK #1905 rst=0 start=1 a=24058 b=47504: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19091000: uvm_test_top.env.sb [sb] CLOCK #1906 rst=0 start=1 a=16459 b=48355: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19101000: uvm_test_top.env.sb [sb] CLOCK #1907 rst=0 start=1 a=64201 b=9942: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19111000: uvm_test_top.env.sb [sb] CLOCK #1908 rst=0 start=1 a=38235 b=33542: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19121000: uvm_test_top.env.sb [sb] CLOCK #1909 rst=0 start=1 a=12851 b=15834: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19131000: uvm_test_top.env.sb [sb] CLOCK #1910 rst=0 start=1 a=43440 b=12006: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19141000: uvm_test_top.env.sb [sb] CLOCK #1911 rst=0 start=1 a=7130 b=31031: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19151000: uvm_test_top.env.sb [sb] CLOCK #1912 rst=0 start=1 a=13220 b=39586: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19161000: uvm_test_top.env.sb [sb] CLOCK #1913 rst=0 start=1 a=9558 b=7168: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19171000: uvm_test_top.env.sb [sb] CLOCK #1914 rst=0 start=1 a=32585 b=36860: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19181000: uvm_test_top.env.sb [sb] CLOCK #1915 rst=0 start=1 a=8114 b=2086: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19191000: uvm_test_top.env.sb [sb] CLOCK #1916 rst=0 start=1 a=56455 b=5399: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19201000: uvm_test_top.env.sb [sb] CLOCK #1917 rst=0 start=1 a=64272 b=14755: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19211000: uvm_test_top.env.sb [sb] CLOCK #1918 rst=0 start=1 a=2816 b=57241: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19221000: uvm_test_top.env.sb [sb] CLOCK #1919 rst=0 start=0 a=18546 b=10890: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 19221000: uvm_test_top.env.sb [sb] RESULT #113: EXPECTED q=32767 r=1 div0=0 ACTUAL q=32767 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19251000: uvm_test_top.env.sb [sb] CLOCK #1922 rst=0 start=1 a=500 b=9: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19311000: uvm_test_top.env.sb [sb] CLOCK #1928 rst=1 start=0 a=41945 b=61267: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19321000: uvm_test_top.env.sb [sb] CLOCK #1929 rst=1 start=0 a=41945 b=61267: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19541000: uvm_test_top.env.sb [sb] CLOCK #1951 rst=0 start=1 a=500 b=9: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19711000: uvm_test_top.env.sb [sb] CLOCK #1968 rst=0 start=0 a=4361 b=30622: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 19711000: uvm_test_top.env.sb [sb] RESULT #114: EXPECTED q=55 r=5 div0=0 ACTUAL q=55 r=5 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19721000: uvm_test_top.env.sb [sb] CLOCK #1969 rst=1 start=1 a=9 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19731000: uvm_test_top.env.sb [sb] CLOCK #1970 rst=1 start=1 a=9 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19741000: uvm_test_top.env.sb [sb] CLOCK #1971 rst=0 start=1 a=9 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19751000: uvm_test_top.env.sb [sb] CLOCK #1972 rst=0 start=0 a=40954 b=57216: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 19751000: uvm_test_top.env.sb [sb] RESULT #115: EXPECTED q=65535 r=9 div0=1 ACTUAL q=65535 r=9 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19781000: uvm_test_top.env.sb [sb] CLOCK #1975 rst=0 start=1 a=9764 b=12744: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 19951000: uvm_test_top.env.sb [sb] CLOCK #1992 rst=0 start=1 a=6764 b=14: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 19951000: uvm_test_top.env.sb [sb] RESULT #116: EXPECTED q=0 r=9764 div0=0 ACTUAL q=0 r=9764 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20121000: uvm_test_top.env.sb [sb] CLOCK #2009 rst=0 start=0 a=63010 b=54686: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 20121000: uvm_test_top.env.sb [sb] RESULT #117: EXPECTED q=483 r=2 div0=0 ACTUAL q=483 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20131000: uvm_test_top.env.sb [sb] CLOCK #2010 rst=0 start=1 a=16011 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20301000: uvm_test_top.env.sb [sb] CLOCK #2027 rst=0 start=0 a=15450 b=27127: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 20301000: uvm_test_top.env.sb [sb] RESULT #118: EXPECTED q=16011 r=0 div0=0 ACTUAL q=16011 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20381000: uvm_test_top.env.sb [sb] CLOCK #2035 rst=0 start=1 a=12384 b=6690: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20551000: uvm_test_top.env.sb [sb] CLOCK #2052 rst=0 start=1 a=35458 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 20551000: uvm_test_top.env.sb [sb] RESULT #119: EXPECTED q=1 r=5694 div0=0 ACTUAL q=1 r=5694 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20721000: uvm_test_top.env.sb [sb] CLOCK #2069 rst=0 start=1 a=0 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 20721000: uvm_test_top.env.sb [sb] RESULT #120: EXPECTED q=11819 r=1 div0=0 ACTUAL q=11819 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 20891000: uvm_test_top.env.sb [sb] CLOCK #2086 rst=0 start=1 a=32823 b=32823: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 20891000: uvm_test_top.env.sb [sb] RESULT #121: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21061000: uvm_test_top.env.sb [sb] CLOCK #2103 rst=0 start=0 a=13640 b=28191: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 21061000: uvm_test_top.env.sb [sb] RESULT #122: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21071000: uvm_test_top.env.sb [sb] CLOCK #2104 rst=0 start=1 a=10269 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21211000: uvm_test_top.env.sb [sb] CLOCK #2118 rst=0 start=1 a=21346 b=21346: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21241000: uvm_test_top.env.sb [sb] CLOCK #2121 rst=0 start=0 a=59875 b=26706: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 21241000: uvm_test_top.env.sb [sb] RESULT #123: EXPECTED q=10269 r=0 div0=0 ACTUAL q=10269 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21381000: uvm_test_top.env.sb [sb] CLOCK #2135 rst=0 start=1 a=65535 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21501000: uvm_test_top.env.sb [sb] CLOCK #2147 rst=0 start=1 a=65535 b=4: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21551000: uvm_test_top.env.sb [sb] CLOCK #2152 rst=0 start=0 a=10455 b=20425: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 21551000: uvm_test_top.env.sb [sb] RESULT #124: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21671000: uvm_test_top.env.sb [sb] CLOCK #2164 rst=0 start=1 a=32614 b=15: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21841000: uvm_test_top.env.sb [sb] CLOCK #2181 rst=0 start=0 a=11525 b=57149: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 21841000: uvm_test_top.env.sb [sb] RESULT #125: EXPECTED q=2174 r=4 div0=0 ACTUAL q=2174 r=4 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21851000: uvm_test_top.env.sb [sb] CLOCK #2182 rst=0 start=1 a=59093 b=63374: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 21951000: uvm_test_top.env.sb [sb] CLOCK #2192 rst=0 start=1 a=20940 b=9324: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22021000: uvm_test_top.env.sb [sb] CLOCK #2199 rst=0 start=0 a=6317 b=6206: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 22021000: uvm_test_top.env.sb [sb] RESULT #126: EXPECTED q=0 r=59093 div0=0 ACTUAL q=0 r=59093 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22131000: uvm_test_top.env.sb [sb] CLOCK #2210 rst=0 start=1 a=23563 b=9: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22301000: uvm_test_top.env.sb [sb] CLOCK #2227 rst=0 start=1 a=42546 b=11: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 22301000: uvm_test_top.env.sb [sb] RESULT #127: EXPECTED q=2618 r=1 div0=0 ACTUAL q=2618 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22471000: uvm_test_top.env.sb [sb] CLOCK #2244 rst=0 start=1 a=49407 b=15570: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 22471000: uvm_test_top.env.sb [sb] RESULT #128: EXPECTED q=3867 r=9 div0=0 ACTUAL q=3867 r=9 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22641000: uvm_test_top.env.sb [sb] CLOCK #2261 rst=0 start=0 a=54658 b=41271: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 22641000: uvm_test_top.env.sb [sb] RESULT #129: EXPECTED q=3 r=2697 div0=0 ACTUAL q=3 r=2697 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22651000: uvm_test_top.env.sb [sb] CLOCK #2262 rst=0 start=1 a=19301 b=15: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22821000: uvm_test_top.env.sb [sb] CLOCK #2279 rst=0 start=0 a=9820 b=19553: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 22821000: uvm_test_top.env.sb [sb] RESULT #130: EXPECTED q=1286 r=11 div0=0 ACTUAL q=1286 r=11 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22851000: uvm_test_top.env.sb [sb] CLOCK #2282 rst=0 start=1 a=50936 b=43726: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 22901000: uvm_test_top.env.sb [sb] CLOCK #2287 rst=0 start=1 a=21694 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23021000: uvm_test_top.env.sb [sb] CLOCK #2299 rst=0 start=0 a=14401 b=51247: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 23021000: uvm_test_top.env.sb [sb] RESULT #131: EXPECTED q=1 r=7210 div0=0 ACTUAL q=1 r=7210 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23071000: uvm_test_top.env.sb [sb] CLOCK #2304 rst=0 start=1 a=39926 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23241000: uvm_test_top.env.sb [sb] CLOCK #2321 rst=0 start=1 a=60875 b=1: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 23241000: uvm_test_top.env.sb [sb] RESULT #132: EXPECTED q=0 r=39926 div0=0 ACTUAL q=0 r=39926 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23411000: uvm_test_top.env.sb [sb] CLOCK #2338 rst=0 start=0 a=25020 b=8162: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 23411000: uvm_test_top.env.sb [sb] RESULT #133: EXPECTED q=60875 r=0 div0=0 ACTUAL q=60875 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23511000: uvm_test_top.env.sb [sb] CLOCK #2348 rst=0 start=1 a=33230 b=3: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23681000: uvm_test_top.env.sb [sb] CLOCK #2365 rst=0 start=1 a=35967 b=1: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 23681000: uvm_test_top.env.sb [sb] RESULT #134: EXPECTED q=11076 r=2 div0=0 ACTUAL q=11076 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23711000: uvm_test_top.env.sb [sb] CLOCK #2368 rst=0 start=1 a=23333 b=23333: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23851000: uvm_test_top.env.sb [sb] CLOCK #2382 rst=0 start=0 a=54230 b=6724: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 23851000: uvm_test_top.env.sb [sb] RESULT #135: EXPECTED q=35967 r=0 div0=0 ACTUAL q=35967 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23881000: uvm_test_top.env.sb [sb] CLOCK #2385 rst=0 start=1 a=0 b=21238: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 23891000: uvm_test_top.env.sb [sb] CLOCK #2386 rst=0 start=1 a=47857 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24051000: uvm_test_top.env.sb [sb] CLOCK #2402 rst=0 start=0 a=54345 b=11667: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 24051000: uvm_test_top.env.sb [sb] RESULT #136: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24071000: uvm_test_top.env.sb [sb] CLOCK #2404 rst=0 start=1 a=55721 b=15: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24141000: uvm_test_top.env.sb [sb] CLOCK #2411 rst=0 start=1 a=4286 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24241000: uvm_test_top.env.sb [sb] CLOCK #2421 rst=0 start=0 a=56163 b=20658: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 24241000: uvm_test_top.env.sb [sb] RESULT #137: EXPECTED q=3714 r=11 div0=0 ACTUAL q=3714 r=11 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24311000: uvm_test_top.env.sb [sb] CLOCK #2428 rst=0 start=1 a=230 b=13: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24401000: uvm_test_top.env.sb [sb] CLOCK #2437 rst=0 start=1 a=32825 b=62280: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24481000: uvm_test_top.env.sb [sb] CLOCK #2445 rst=0 start=0 a=37610 b=47787: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 24481000: uvm_test_top.env.sb [sb] RESULT #138: EXPECTED q=17 r=9 div0=0 ACTUAL q=17 r=9 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24571000: uvm_test_top.env.sb [sb] CLOCK #2454 rst=0 start=1 a=28128 b=20622: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24741000: uvm_test_top.env.sb [sb] CLOCK #2471 rst=0 start=1 a=11414 b=1: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 24741000: uvm_test_top.env.sb [sb] RESULT #139: EXPECTED q=1 r=7506 div0=0 ACTUAL q=1 r=7506 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24911000: uvm_test_top.env.sb [sb] CLOCK #2488 rst=0 start=1 a=34616 b=0: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 24911000: uvm_test_top.env.sb [sb] RESULT #140: EXPECTED q=11414 r=0 div0=0 ACTUAL q=11414 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 24921000: uvm_test_top.env.sb [sb] CLOCK #2489 rst=0 start=0 a=38608 b=7438: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 24921000: uvm_test_top.env.sb [sb] RESULT #141: EXPECTED q=65535 r=34616 div0=1 ACTUAL q=65535 r=34616 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25091000: uvm_test_top.env.sb [sb] CLOCK #2506 rst=0 start=1 a=47813 b=7147: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25201000: uvm_test_top.env.sb [sb] CLOCK #2517 rst=0 start=1 a=17564 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25251000: uvm_test_top.env.sb [sb] CLOCK #2522 rst=0 start=1 a=11793 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25261000: uvm_test_top.env.sb [sb] CLOCK #2523 rst=0 start=0 a=8594 b=36125: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 25261000: uvm_test_top.env.sb [sb] RESULT #142: EXPECTED q=6 r=4931 div0=0 ACTUAL q=6 r=4931 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25421000: uvm_test_top.env.sb [sb] CLOCK #2539 rst=0 start=1 a=22790 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25591000: uvm_test_top.env.sb [sb] CLOCK #2556 rst=0 start=0 a=58923 b=47830: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 25591000: uvm_test_top.env.sb [sb] RESULT #143: EXPECTED q=22790 r=0 div0=0 ACTUAL q=22790 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25701000: uvm_test_top.env.sb [sb] CLOCK #2567 rst=0 start=1 a=26159 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25711000: uvm_test_top.env.sb [sb] CLOCK #2568 rst=0 start=0 a=36814 b=26601: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 25711000: uvm_test_top.env.sb [sb] RESULT #144: EXPECTED q=65535 r=26159 div0=1 ACTUAL q=65535 r=26159 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 25881000: uvm_test_top.env.sb [sb] CLOCK #2585 rst=0 start=1 a=5104 b=21450: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26031000: uvm_test_top.env.sb [sb] CLOCK #2600 rst=0 start=1 a=45166 b=24134: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26051000: uvm_test_top.env.sb [sb] CLOCK #2602 rst=0 start=0 a=53677 b=5954: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 26051000: uvm_test_top.env.sb [sb] RESULT #145: EXPECTED q=0 r=5104 div0=0 ACTUAL q=0 r=5104 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26211000: uvm_test_top.env.sb [sb] CLOCK #2618 rst=0 start=1 a=19311 b=53199: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26281000: uvm_test_top.env.sb [sb] CLOCK #2625 rst=0 start=1 a=51649 b=443: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26381000: uvm_test_top.env.sb [sb] CLOCK #2635 rst=0 start=0 a=36078 b=61859: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 26381000: uvm_test_top.env.sb [sb] RESULT #146: EXPECTED q=0 r=19311 div0=0 ACTUAL q=0 r=19311 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26521000: uvm_test_top.env.sb [sb] CLOCK #2649 rst=0 start=1 a=20738 b=807: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26691000: uvm_test_top.env.sb [sb] CLOCK #2666 rst=0 start=1 a=46532 b=5308: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 26691000: uvm_test_top.env.sb [sb] RESULT #147: EXPECTED q=25 r=563 div0=0 ACTUAL q=25 r=563 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26861000: uvm_test_top.env.sb [sb] CLOCK #2683 rst=0 start=0 a=28053 b=44792: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 26861000: uvm_test_top.env.sb [sb] RESULT #148: EXPECTED q=8 r=4068 div0=0 ACTUAL q=8 r=4068 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 26871000: uvm_test_top.env.sb [sb] CLOCK #2684 rst=0 start=1 a=26791 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27021000: uvm_test_top.env.sb [sb] CLOCK #2699 rst=0 start=1 a=40493 b=24548: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27041000: uvm_test_top.env.sb [sb] CLOCK #2701 rst=0 start=0 a=24931 b=3536: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 27041000: uvm_test_top.env.sb [sb] RESULT #149: EXPECTED q=0 r=26791 div0=0 ACTUAL q=0 r=26791 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27201000: uvm_test_top.env.sb [sb] CLOCK #2717 rst=0 start=1 a=56849 b=7: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27361000: uvm_test_top.env.sb [sb] CLOCK #2733 rst=0 start=1 a=4989 b=65535: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27371000: uvm_test_top.env.sb [sb] CLOCK #2734 rst=0 start=0 a=48624 b=55373: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 27371000: uvm_test_top.env.sb [sb] RESULT #150: EXPECTED q=8121 r=2 div0=0 ACTUAL q=8121 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27451000: uvm_test_top.env.sb [sb] CLOCK #2742 rst=1 start=0 a=16310 b=46340: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27461000: uvm_test_top.env.sb [sb] CLOCK #2743 rst=1 start=0 a=16310 b=46340: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27481000: uvm_test_top.env.sb [sb] CLOCK #2745 rst=0 start=1 a=0 b=43158: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27621000: uvm_test_top.env.sb [sb] CLOCK #2759 rst=0 start=1 a=32984 b=5: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27651000: uvm_test_top.env.sb [sb] CLOCK #2762 rst=0 start=0 a=14276 b=40943: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 27651000: uvm_test_top.env.sb [sb] RESULT #151: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27791000: uvm_test_top.env.sb [sb] CLOCK #2776 rst=0 start=1 a=65264 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27801000: uvm_test_top.env.sb [sb] CLOCK #2777 rst=0 start=1 a=34508 b=34508: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27961000: uvm_test_top.env.sb [sb] CLOCK #2793 rst=0 start=0 a=26865 b=29940: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 27961000: uvm_test_top.env.sb [sb] RESULT #152: EXPECTED q=65264 r=0 div0=0 ACTUAL q=65264 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 27971000: uvm_test_top.env.sb [sb] CLOCK #2794 rst=0 start=1 a=55195 b=2026: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28141000: uvm_test_top.env.sb [sb] CLOCK #2811 rst=0 start=1 a=55234 b=55234: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 28141000: uvm_test_top.env.sb [sb] RESULT #153: EXPECTED q=27 r=493 div0=0 ACTUAL q=27 r=493 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28261000: uvm_test_top.env.sb [sb] CLOCK #2823 rst=0 start=1 a=0 b=39469: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28311000: uvm_test_top.env.sb [sb] CLOCK #2828 rst=0 start=0 a=5132 b=49671: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 28311000: uvm_test_top.env.sb [sb] RESULT #154: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28381000: uvm_test_top.env.sb [sb] CLOCK #2835 rst=0 start=1 a=60028 b=10726: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28551000: uvm_test_top.env.sb [sb] CLOCK #2852 rst=0 start=0 a=2625 b=47790: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 28551000: uvm_test_top.env.sb [sb] RESULT #155: EXPECTED q=5 r=6398 div0=0 ACTUAL q=5 r=6398 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28591000: uvm_test_top.env.sb [sb] CLOCK #2856 rst=0 start=1 a=42008 b=42849: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28761000: uvm_test_top.env.sb [sb] CLOCK #2873 rst=0 start=0 a=18375 b=64327: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 28761000: uvm_test_top.env.sb [sb] RESULT #156: EXPECTED q=0 r=42008 div0=0 ACTUAL q=0 r=42008 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28771000: uvm_test_top.env.sb [sb] CLOCK #2874 rst=0 start=1 a=54415 b=6: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28941000: uvm_test_top.env.sb [sb] CLOCK #2891 rst=0 start=0 a=4816 b=16513: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 28941000: uvm_test_top.env.sb [sb] RESULT #157: EXPECTED q=9069 r=1 div0=0 ACTUAL q=9069 r=1 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 28951000: uvm_test_top.env.sb [sb] CLOCK #2892 rst=0 start=1 a=50831 b=18266: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29121000: uvm_test_top.env.sb [sb] CLOCK #2909 rst=0 start=0 a=30365 b=44609: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 29121000: uvm_test_top.env.sb [sb] RESULT #158: EXPECTED q=2 r=14299 div0=0 ACTUAL q=2 r=14299 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29131000: uvm_test_top.env.sb [sb] CLOCK #2910 rst=0 start=1 a=41872 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29301000: uvm_test_top.env.sb [sb] CLOCK #2927 rst=0 start=0 a=7196 b=30985: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 29301000: uvm_test_top.env.sb [sb] RESULT #159: EXPECTED q=41872 r=0 div0=0 ACTUAL q=41872 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29311000: uvm_test_top.env.sb [sb] CLOCK #2928 rst=0 start=1 a=39478 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29481000: uvm_test_top.env.sb [sb] CLOCK #2945 rst=0 start=0 a=37137 b=12896: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 29481000: uvm_test_top.env.sb [sb] RESULT #160: EXPECTED q=39478 r=0 div0=0 ACTUAL q=39478 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29541000: uvm_test_top.env.sb [sb] CLOCK #2951 rst=0 start=1 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29551000: uvm_test_top.env.sb [sb] CLOCK #2952 rst=0 start=0 a=46504 b=45301: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 29551000: uvm_test_top.env.sb [sb] RESULT #161: EXPECTED q=65535 r=0 div0=1 ACTUAL q=65535 r=0 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29721000: uvm_test_top.env.sb [sb] CLOCK #2969 rst=0 start=1 a=14551 b=55961: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29851000: uvm_test_top.env.sb [sb] CLOCK #2982 rst=0 start=1 a=0 b=30604: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 29891000: uvm_test_top.env.sb [sb] CLOCK #2986 rst=0 start=0 a=27717 b=32323: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 29891000: uvm_test_top.env.sb [sb] RESULT #162: EXPECTED q=0 r=14551 div0=0 ACTUAL q=0 r=14551 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30031000: uvm_test_top.env.sb [sb] CLOCK #3000 rst=0 start=1 a=49584 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30201000: uvm_test_top.env.sb [sb] CLOCK #3017 rst=0 start=1 a=59080 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 30201000: uvm_test_top.env.sb [sb] RESULT #163: EXPECTED q=49584 r=0 div0=0 ACTUAL q=49584 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30371000: uvm_test_top.env.sb [sb] CLOCK #3034 rst=0 start=0 a=16344 b=13211: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 30371000: uvm_test_top.env.sb [sb] RESULT #164: EXPECTED q=29540 r=0 div0=0 ACTUAL q=29540 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30381000: uvm_test_top.env.sb [sb] CLOCK #3035 rst=0 start=1 a=36806 b=48149: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30541000: uvm_test_top.env.sb [sb] CLOCK #3051 rst=1 start=0 a=29383 b=43353: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30551000: uvm_test_top.env.sb [sb] CLOCK #3052 rst=1 start=0 a=29383 b=43353: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30571000: uvm_test_top.env.sb [sb] CLOCK #3054 rst=0 start=1 a=65535 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30741000: uvm_test_top.env.sb [sb] CLOCK #3071 rst=0 start=1 a=0 b=1: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 30741000: uvm_test_top.env.sb [sb] RESULT #165: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30911000: uvm_test_top.env.sb [sb] CLOCK #3088 rst=0 start=0 a=19099 b=43546: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 30911000: uvm_test_top.env.sb [sb] RESULT #166: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 30921000: uvm_test_top.env.sb [sb] CLOCK #3089 rst=0 start=1 a=15897 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31091000: uvm_test_top.env.sb [sb] CLOCK #3106 rst=0 start=0 a=51339 b=37810: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 31091000: uvm_test_top.env.sb [sb] RESULT #167: EXPECTED q=15897 r=0 div0=0 ACTUAL q=15897 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31101000: uvm_test_top.env.sb [sb] CLOCK #3107 rst=0 start=1 a=54161 b=11748: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31271000: uvm_test_top.env.sb [sb] CLOCK #3124 rst=0 start=1 a=8747 b=26046: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 31271000: uvm_test_top.env.sb [sb] RESULT #168: EXPECTED q=4 r=7169 div0=0 ACTUAL q=4 r=7169 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31441000: uvm_test_top.env.sb [sb] CLOCK #3141 rst=0 start=0 a=16166 b=23196: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 31441000: uvm_test_top.env.sb [sb] RESULT #169: EXPECTED q=0 r=8747 div0=0 ACTUAL q=0 r=8747 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31451000: uvm_test_top.env.sb [sb] CLOCK #3142 rst=0 start=1 a=26155 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31461000: uvm_test_top.env.sb [sb] CLOCK #3143 rst=0 start=0 a=30676 b=11996: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 31461000: uvm_test_top.env.sb [sb] RESULT #170: EXPECTED q=65535 r=26155 div0=1 ACTUAL q=65535 r=26155 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31631000: uvm_test_top.env.sb [sb] CLOCK #3160 rst=0 start=1 a=65535 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31801000: uvm_test_top.env.sb [sb] CLOCK #3177 rst=0 start=0 a=50626 b=20082: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 31801000: uvm_test_top.env.sb [sb] RESULT #171: EXPECTED q=65535 r=0 div0=0 ACTUAL q=65535 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31811000: uvm_test_top.env.sb [sb] CLOCK #3178 rst=0 start=1 a=65535 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31821000: uvm_test_top.env.sb [sb] CLOCK #3179 rst=0 start=0 a=18901 b=46975: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 31821000: uvm_test_top.env.sb [sb] RESULT #172: EXPECTED q=65535 r=65535 div0=1 ACTUAL q=65535 r=65535 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 31991000: uvm_test_top.env.sb [sb] CLOCK #3196 rst=0 start=1 a=59869 b=59869: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32161000: uvm_test_top.env.sb [sb] CLOCK #3213 rst=0 start=0 a=34732 b=57945: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 32161000: uvm_test_top.env.sb [sb] RESULT #173: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32171000: uvm_test_top.env.sb [sb] CLOCK #3214 rst=0 start=1 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32181000: uvm_test_top.env.sb [sb] CLOCK #3215 rst=0 start=0 a=27344 b=1565: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 32181000: uvm_test_top.env.sb [sb] RESULT #174: EXPECTED q=65535 r=0 div0=1 ACTUAL q=65535 r=0 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32341000: uvm_test_top.env.sb [sb] CLOCK #3231 rst=0 start=1 a=65535 b=45540: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32511000: uvm_test_top.env.sb [sb] CLOCK #3248 rst=0 start=0 a=64553 b=39211: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 32511000: uvm_test_top.env.sb [sb] RESULT #175: EXPECTED q=1 r=19995 div0=0 ACTUAL q=1 r=19995 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32521000: uvm_test_top.env.sb [sb] CLOCK #3249 rst=0 start=1 a=9073 b=3841: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32691000: uvm_test_top.env.sb [sb] CLOCK #3266 rst=0 start=0 a=62626 b=6465: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 32691000: uvm_test_top.env.sb [sb] RESULT #176: EXPECTED q=2 r=1391 div0=0 ACTUAL q=2 r=1391 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32701000: uvm_test_top.env.sb [sb] CLOCK #3267 rst=0 start=1 a=17839 b=8607: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32771000: uvm_test_top.env.sb [sb] CLOCK #3274 rst=0 start=1 a=0 b=4: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32871000: uvm_test_top.env.sb [sb] CLOCK #3284 rst=0 start=0 a=37408 b=49877: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 32871000: uvm_test_top.env.sb [sb] RESULT #177: EXPECTED q=2 r=625 div0=0 ACTUAL q=2 r=625 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 32941000: uvm_test_top.env.sb [sb] CLOCK #3291 rst=0 start=1 a=48322 b=12: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33111000: uvm_test_top.env.sb [sb] CLOCK #3308 rst=0 start=0 a=32794 b=32707: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 33111000: uvm_test_top.env.sb [sb] RESULT #178: EXPECTED q=4026 r=10 div0=0 ACTUAL q=4026 r=10 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33121000: uvm_test_top.env.sb [sb] CLOCK #3309 rst=0 start=1 a=3304 b=15207: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33291000: uvm_test_top.env.sb [sb] CLOCK #3326 rst=0 start=0 a=37589 b=63359: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 33291000: uvm_test_top.env.sb [sb] RESULT #179: EXPECTED q=0 r=3304 div0=0 ACTUAL q=0 r=3304 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33301000: uvm_test_top.env.sb [sb] CLOCK #3327 rst=0 start=1 a=9703 b=12: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33471000: uvm_test_top.env.sb [sb] CLOCK #3344 rst=1 start=0 a=51752 b=4443: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 33471000: uvm_test_top.env.sb [sb] RESULT #180: EXPECTED q=808 r=7 div0=0 ACTUAL q=808 r=7 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33481000: uvm_test_top.env.sb [sb] CLOCK #3345 rst=1 start=0 a=51752 b=4443: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33501000: uvm_test_top.env.sb [sb] CLOCK #3347 rst=0 start=1 a=65535 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33611000: uvm_test_top.env.sb [sb] CLOCK #3358 rst=0 start=1 a=22658 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33671000: uvm_test_top.env.sb [sb] CLOCK #3364 rst=0 start=0 a=56855 b=5090: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 33671000: uvm_test_top.env.sb [sb] RESULT #181: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33741000: uvm_test_top.env.sb [sb] CLOCK #3371 rst=0 start=1 a=0 b=11958: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33851000: uvm_test_top.env.sb [sb] CLOCK #3382 rst=0 start=1 a=34865 b=65282: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 33911000: uvm_test_top.env.sb [sb] CLOCK #3388 rst=0 start=0 a=43327 b=49679: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 33911000: uvm_test_top.env.sb [sb] RESULT #182: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34031000: uvm_test_top.env.sb [sb] CLOCK #3400 rst=0 start=1 a=32256 b=8043: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34201000: uvm_test_top.env.sb [sb] CLOCK #3417 rst=0 start=1 a=0 b=62319: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 34201000: uvm_test_top.env.sb [sb] RESULT #183: EXPECTED q=4 r=84 div0=0 ACTUAL q=4 r=84 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34241000: uvm_test_top.env.sb [sb] CLOCK #3421 rst=0 start=1 a=53544 b=38118: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34371000: uvm_test_top.env.sb [sb] CLOCK #3434 rst=0 start=0 a=44175 b=21899: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 34371000: uvm_test_top.env.sb [sb] RESULT #184: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34411000: uvm_test_top.env.sb [sb] CLOCK #3438 rst=0 start=1 a=55357 b=15885: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34581000: uvm_test_top.env.sb [sb] CLOCK #3455 rst=0 start=1 a=5934 b=65535: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 34581000: uvm_test_top.env.sb [sb] RESULT #185: EXPECTED q=3 r=7702 div0=0 ACTUAL q=3 r=7702 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34751000: uvm_test_top.env.sb [sb] CLOCK #3472 rst=0 start=0 a=10935 b=39722: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 34751000: uvm_test_top.env.sb [sb] RESULT #186: EXPECTED q=0 r=5934 div0=0 ACTUAL q=0 r=5934 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34761000: uvm_test_top.env.sb [sb] CLOCK #3473 rst=0 start=1 a=32279 b=58473: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 34931000: uvm_test_top.env.sb [sb] CLOCK #3490 rst=0 start=1 a=54336 b=2: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 34931000: uvm_test_top.env.sb [sb] RESULT #187: EXPECTED q=0 r=32279 div0=0 ACTUAL q=0 r=32279 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35071000: uvm_test_top.env.sb [sb] CLOCK #3504 rst=0 start=1 a=11791 b=4606: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35101000: uvm_test_top.env.sb [sb] CLOCK #3507 rst=0 start=0 a=43268 b=18113: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 35101000: uvm_test_top.env.sb [sb] RESULT #188: EXPECTED q=27168 r=0 div0=0 ACTUAL q=27168 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35241000: uvm_test_top.env.sb [sb] CLOCK #3521 rst=0 start=1 a=62664 b=62664: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35411000: uvm_test_top.env.sb [sb] CLOCK #3538 rst=0 start=1 a=38258 b=44736: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 35411000: uvm_test_top.env.sb [sb] RESULT #189: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35501000: uvm_test_top.env.sb [sb] CLOCK #3547 rst=0 start=1 a=6675 b=60066: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35581000: uvm_test_top.env.sb [sb] CLOCK #3555 rst=0 start=0 a=14171 b=42595: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 35581000: uvm_test_top.env.sb [sb] RESULT #190: EXPECTED q=0 r=38258 div0=0 ACTUAL q=0 r=38258 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35681000: uvm_test_top.env.sb [sb] CLOCK #3565 rst=0 start=1 a=54364 b=11: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35821000: uvm_test_top.env.sb [sb] CLOCK #3579 rst=0 start=1 a=0 b=50572: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35851000: uvm_test_top.env.sb [sb] CLOCK #3582 rst=0 start=0 a=28728 b=23240: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 35851000: uvm_test_top.env.sb [sb] RESULT #191: EXPECTED q=4942 r=2 div0=0 ACTUAL q=4942 r=2 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35911000: uvm_test_top.env.sb [sb] CLOCK #3588 rst=0 start=1 a=17167 b=17167: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 35991000: uvm_test_top.env.sb [sb] CLOCK #3596 rst=0 start=1 a=18126 b=0: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36041000: uvm_test_top.env.sb [sb] CLOCK #3601 rst=0 start=1 a=29343 b=25022: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36081000: uvm_test_top.env.sb [sb] CLOCK #3605 rst=0 start=0 a=44169 b=3212: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 36081000: uvm_test_top.env.sb [sb] RESULT #192: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36281000: uvm_test_top.env.sb [sb] CLOCK #3625 rst=0 start=1 a=61108 b=61111: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36451000: uvm_test_top.env.sb [sb] CLOCK #3642 rst=0 start=0 a=30214 b=57642: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 36451000: uvm_test_top.env.sb [sb] RESULT #193: EXPECTED q=0 r=61108 div0=0 ACTUAL q=0 r=61108 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36561000: uvm_test_top.env.sb [sb] CLOCK #3653 rst=0 start=1 a=46672 b=30993: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36731000: uvm_test_top.env.sb [sb] CLOCK #3670 rst=0 start=0 a=32508 b=22387: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 36731000: uvm_test_top.env.sb [sb] RESULT #194: EXPECTED q=1 r=15679 div0=0 ACTUAL q=1 r=15679 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36741000: uvm_test_top.env.sb [sb] CLOCK #3671 rst=0 start=1 a=36870 b=14: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36881000: uvm_test_top.env.sb [sb] CLOCK #3685 rst=0 start=1 a=20928 b=61247: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 36911000: uvm_test_top.env.sb [sb] CLOCK #3688 rst=0 start=0 a=65182 b=63664: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 36911000: uvm_test_top.env.sb [sb] RESULT #195: EXPECTED q=2633 r=8 div0=0 ACTUAL q=2633 r=8 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37051000: uvm_test_top.env.sb [sb] CLOCK #3702 rst=0 start=1 a=60656 b=15: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37221000: uvm_test_top.env.sb [sb] CLOCK #3719 rst=0 start=0 a=25982 b=5300: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 37221000: uvm_test_top.env.sb [sb] RESULT #196: EXPECTED q=4043 r=11 div0=0 ACTUAL q=4043 r=11 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37351000: uvm_test_top.env.sb [sb] CLOCK #3732 rst=0 start=1 a=20640 b=12: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37521000: uvm_test_top.env.sb [sb] CLOCK #3749 rst=0 start=1 a=22297 b=9: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 37521000: uvm_test_top.env.sb [sb] RESULT #197: EXPECTED q=1720 r=0 div0=0 ACTUAL q=1720 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37691000: uvm_test_top.env.sb [sb] CLOCK #3766 rst=0 start=1 a=63956 b=42220: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 37691000: uvm_test_top.env.sb [sb] RESULT #198: EXPECTED q=2477 r=4 div0=0 ACTUAL q=2477 r=4 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37751000: uvm_test_top.env.sb [sb] CLOCK #3772 rst=0 start=1 a=20151 b=5: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37861000: uvm_test_top.env.sb [sb] CLOCK #3783 rst=0 start=0 a=28445 b=53936: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 37861000: uvm_test_top.env.sb [sb] RESULT #199: EXPECTED q=1 r=21736 div0=0 ACTUAL q=1 r=21736 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37921000: uvm_test_top.env.sb [sb] CLOCK #3789 rst=0 start=1 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 37931000: uvm_test_top.env.sb [sb] CLOCK #3790 rst=0 start=0 a=9153 b=52796: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 37931000: uvm_test_top.env.sb [sb] RESULT #200: EXPECTED q=65535 r=0 div0=1 ACTUAL q=65535 r=0 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38081000: uvm_test_top.env.sb [sb] CLOCK #3805 rst=1 start=0 a=55700 b=54843: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38091000: uvm_test_top.env.sb [sb] CLOCK #3806 rst=1 start=0 a=55700 b=54843: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38111000: uvm_test_top.env.sb [sb] CLOCK #3808 rst=0 start=1 a=48501 b=55697: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38281000: uvm_test_top.env.sb [sb] CLOCK #3825 rst=0 start=0 a=51289 b=42832: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 38281000: uvm_test_top.env.sb [sb] RESULT #201: EXPECTED q=0 r=48501 div0=0 ACTUAL q=0 r=48501 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38291000: uvm_test_top.env.sb [sb] CLOCK #3826 rst=0 start=1 a=50497 b=1: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38461000: uvm_test_top.env.sb [sb] CLOCK #3843 rst=0 start=1 a=31265 b=19467: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 38461000: uvm_test_top.env.sb [sb] RESULT #202: EXPECTED q=50497 r=0 div0=0 ACTUAL q=50497 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38631000: uvm_test_top.env.sb [sb] CLOCK #3860 rst=0 start=1 a=4387 b=4387: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 38631000: uvm_test_top.env.sb [sb] RESULT #203: EXPECTED q=1 r=11798 div0=0 ACTUAL q=1 r=11798 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38801000: uvm_test_top.env.sb [sb] CLOCK #3877 rst=0 start=0 a=11878 b=10828: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 38801000: uvm_test_top.env.sb [sb] RESULT #204: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38811000: uvm_test_top.env.sb [sb] CLOCK #3878 rst=0 start=1 a=0 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38821000: uvm_test_top.env.sb [sb] CLOCK #3879 rst=0 start=0 a=21298 b=23951: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 38821000: uvm_test_top.env.sb [sb] RESULT #205: EXPECTED q=65535 r=0 div0=1 ACTUAL q=65535 r=0 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 38981000: uvm_test_top.env.sb [sb] CLOCK #3895 rst=0 start=1 a=48665 b=41117: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39151000: uvm_test_top.env.sb [sb] CLOCK #3912 rst=0 start=1 a=0 b=3: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 39151000: uvm_test_top.env.sb [sb] RESULT #206: EXPECTED q=1 r=7548 div0=0 ACTUAL q=1 r=7548 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39231000: uvm_test_top.env.sb [sb] CLOCK #3920 rst=0 start=1 a=13106 b=30325: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39321000: uvm_test_top.env.sb [sb] CLOCK #3929 rst=0 start=0 a=15368 b=14708: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 39321000: uvm_test_top.env.sb [sb] RESULT #207: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39411000: uvm_test_top.env.sb [sb] CLOCK #3938 rst=0 start=1 a=11943 b=5: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39581000: uvm_test_top.env.sb [sb] CLOCK #3955 rst=0 start=0 a=19760 b=65191: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 39581000: uvm_test_top.env.sb [sb] RESULT #208: EXPECTED q=2388 r=3 div0=0 ACTUAL q=2388 r=3 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39591000: uvm_test_top.env.sb [sb] CLOCK #3956 rst=0 start=1 a=32074 b=5: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39761000: uvm_test_top.env.sb [sb] CLOCK #3973 rst=0 start=1 a=60133 b=53228: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 39761000: uvm_test_top.env.sb [sb] RESULT #209: EXPECTED q=6414 r=4 div0=0 ACTUAL q=6414 r=4 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39931000: uvm_test_top.env.sb [sb] CLOCK #3990 rst=0 start=0 a=22726 b=61378: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 39931000: uvm_test_top.env.sb [sb] RESULT #210: EXPECTED q=1 r=6905 div0=0 ACTUAL q=1 r=6905 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 39941000: uvm_test_top.env.sb [sb] CLOCK #3991 rst=0 start=1 a=65535 b=42327: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40111000: uvm_test_top.env.sb [sb] CLOCK #4008 rst=0 start=1 a=0 b=1801: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 40111000: uvm_test_top.env.sb [sb] RESULT #211: EXPECTED q=1 r=23208 div0=0 ACTUAL q=1 r=23208 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40181000: uvm_test_top.env.sb [sb] CLOCK #4015 rst=0 start=1 a=36193 b=3: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40281000: uvm_test_top.env.sb [sb] CLOCK #4025 rst=0 start=0 a=34827 b=31760: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 40281000: uvm_test_top.env.sb [sb] RESULT #212: EXPECTED q=0 r=0 div0=0 ACTUAL q=0 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40351000: uvm_test_top.env.sb [sb] CLOCK #4032 rst=0 start=1 a=15916 b=13878: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40521000: uvm_test_top.env.sb [sb] CLOCK #4049 rst=0 start=1 a=26078 b=1: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 40521000: uvm_test_top.env.sb [sb] RESULT #213: EXPECTED q=1 r=2038 div0=0 ACTUAL q=1 r=2038 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40691000: uvm_test_top.env.sb [sb] CLOCK #4066 rst=0 start=0 a=15859 b=40165: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 40691000: uvm_test_top.env.sb [sb] RESULT #214: EXPECTED q=26078 r=0 div0=0 ACTUAL q=26078 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40701000: uvm_test_top.env.sb [sb] CLOCK #4067 rst=0 start=1 a=34122 b=11: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40871000: uvm_test_top.env.sb [sb] CLOCK #4084 rst=0 start=1 a=46473 b=1311: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 40871000: uvm_test_top.env.sb [sb] RESULT #215: EXPECTED q=3102 r=0 div0=0 ACTUAL q=3102 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 40941000: uvm_test_top.env.sb [sb] CLOCK #4091 rst=0 start=1 a=12058 b=56453: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41041000: uvm_test_top.env.sb [sb] CLOCK #4101 rst=0 start=0 a=33140 b=10979: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 41041000: uvm_test_top.env.sb [sb] RESULT #216: EXPECTED q=35 r=588 div0=0 ACTUAL q=35 r=588 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41121000: uvm_test_top.env.sb [sb] CLOCK #4109 rst=0 start=1 a=8449 b=21456: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41231000: uvm_test_top.env.sb [sb] CLOCK #4120 rst=0 start=1 a=29803 b=1: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41291000: uvm_test_top.env.sb [sb] CLOCK #4126 rst=0 start=0 a=14713 b=33301: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 41291000: uvm_test_top.env.sb [sb] RESULT #217: EXPECTED q=0 r=8449 div0=0 ACTUAL q=0 r=8449 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41401000: uvm_test_top.env.sb [sb] CLOCK #4137 rst=0 start=1 a=43587 b=0: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41411000: uvm_test_top.env.sb [sb] CLOCK #4138 rst=0 start=0 a=46292 b=36327: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 41411000: uvm_test_top.env.sb [sb] RESULT #218: EXPECTED q=65535 r=43587 div0=1 ACTUAL q=65535 r=43587 div0=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41571000: uvm_test_top.env.sb [sb] CLOCK #4154 rst=0 start=1 a=51475 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41741000: uvm_test_top.env.sb [sb] CLOCK #4171 rst=0 start=0 a=17546 b=22032: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 41741000: uvm_test_top.env.sb [sb] RESULT #219: EXPECTED q=0 r=51475 div0=0 ACTUAL q=0 r=51475 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41751000: uvm_test_top.env.sb [sb] CLOCK #4172 rst=0 start=1 a=60225 b=65535: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41921000: uvm_test_top.env.sb [sb] CLOCK #4189 rst=0 start=0 a=42765 b=955: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 41921000: uvm_test_top.env.sb [sb] RESULT #220: EXPECTED q=0 r=60225 div0=0 ACTUAL q=0 r=60225 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 41931000: uvm_test_top.env.sb [sb] CLOCK #4190 rst=0 start=1 a=47583 b=47583: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42021000: uvm_test_top.env.sb [sb] CLOCK #4199 rst=0 start=1 a=30454 b=30454: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42101000: uvm_test_top.env.sb [sb] CLOCK #4207 rst=0 start=0 a=35060 b=39103: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 42101000: uvm_test_top.env.sb [sb] RESULT #221: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42191000: uvm_test_top.env.sb [sb] CLOCK #4216 rst=0 start=1 a=14727 b=11: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42361000: uvm_test_top.env.sb [sb] CLOCK #4233 rst=0 start=0 a=52369 b=19309: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 42361000: uvm_test_top.env.sb [sb] RESULT #222: EXPECTED q=1338 r=9 div0=0 ACTUAL q=1338 r=9 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42371000: uvm_test_top.env.sb [sb] CLOCK #4234 rst=0 start=1 a=38500 b=24442: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42541000: uvm_test_top.env.sb [sb] CLOCK #4251 rst=0 start=0 a=32159 b=38042: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 42541000: uvm_test_top.env.sb [sb] RESULT #223: EXPECTED q=1 r=14058 div0=0 ACTUAL q=1 r=14058 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42551000: uvm_test_top.env.sb [sb] CLOCK #4252 rst=0 start=1 a=8023 b=8023: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42721000: uvm_test_top.env.sb [sb] CLOCK #4269 rst=0 start=0 a=29752 b=27390: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 42721000: uvm_test_top.env.sb [sb] RESULT #224: EXPECTED q=1 r=0 div0=0 ACTUAL q=1 r=0 div0=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42731000: uvm_test_top.env.sb [sb] CLOCK #4270 rst=0 start=1 a=60194 b=38232: EXPECTED busy=0 done=0 ACTUAL busy=0 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42801000: uvm_test_top.env.sb [sb] CLOCK #4277 rst=0 start=1 a=25778 b=15: EXPECTED busy=1 done=0 ACTUAL busy=1 done=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(55) @ 42901000: uvm_test_top.env.sb [sb] CLOCK #4287 rst=0 start=0 a=15434 b=43916: EXPECTED busy=0 done=1 ACTUAL busy=0 done=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(65) @ 42901000: uvm_test_top.env.sb [sb] RESULT #225: EXPECTED q=1 r=21962 div0=0 ACTUAL q=1 r=21962 div0=0 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 43251000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/divider/tb/chk/dv_sb.sv(111) @ 43251000: uvm_test_top.env.sb [sb] summary: clocks_checked=4322 matched=4322 mismatched=0 resets=17 starts=227 by_zero=23 ignored_starts=57 results=225 result_mismatched=0 cg_div=100.0% cg_busy_start=100.0% cg_rst_busy=100.0% cg_b2b=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  722
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   718
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 43251 ns  Iteration: 55  Instance: /top
+---- summary (dv_demo_test)
+summary: clocks_checked=4322 matched=4322 mismatched=0 resets=17 starts=227 by_zero=23 ignored_starts=57 results=225 result_mismatched=0 cg_div=100.0% cg_busy_start=100.0% cg_rst_busy=100.0% cg_b2b=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
