@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=br_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.br_cfg_pkg(fast)
+# Loading work.br_tlm_pkg(fast)
+# Loading work.br_seq_pkg(fast)
+# Loading work.br_chk_pkg(fast)
+# Loading work.br_agent_pkg(fast)
+# Loading work.br_env_pkg(fast)
+# Loading work.br_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.br_if(fast)
+# Loading work.apb2wb(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test br_demo_test...
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 181000: uvm_test_top.env.sb [sb] ACCESS write addr=0x00 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 221000: uvm_test_top.env.sb [sb] ACCESS write addr=0x04 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 261000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 301000: uvm_test_top.env.sb [sb] ACCESS write addr=0x0c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 341000: uvm_test_top.env.sb [sb] ACCESS write addr=0x10 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 381000: uvm_test_top.env.sb [sb] ACCESS write addr=0x14 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 421000: uvm_test_top.env.sb [sb] ACCESS write addr=0x18 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 461000: uvm_test_top.env.sb [sb] ACCESS write addr=0x1c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 501000: uvm_test_top.env.sb [sb] ACCESS write addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 541000: uvm_test_top.env.sb [sb] ACCESS write addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 581000: uvm_test_top.env.sb [sb] ACCESS write addr=0x28 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 621000: uvm_test_top.env.sb [sb] ACCESS write addr=0x2c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 661000: uvm_test_top.env.sb [sb] ACCESS write addr=0x30 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 701000: uvm_test_top.env.sb [sb] ACCESS write addr=0x34 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 741000: uvm_test_top.env.sb [sb] ACCESS write addr=0x38 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 781000: uvm_test_top.env.sb [sb] ACCESS write addr=0x3c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 821000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x00 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 821000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED=0x10000000 ACTUAL=0x4e35bad9 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 861000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x04 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 861000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED=0x11010101 ACTUAL=0x2253f777 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 901000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 901000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0x12020202 ACTUAL=0x41130545 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 941000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x0c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 941000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED=0x13030303 ACTUAL=0xe3f037de MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 981000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x10 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 981000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED=0x14040404 ACTUAL=0x71a1086b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1021000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x14 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1021000: uvm_test_top.env.sb [sb] READ  addr=0x14: EXPECTED=0x15050505 ACTUAL=0xa8935836 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1061000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x18 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1061000: uvm_test_top.env.sb [sb] READ  addr=0x18: EXPECTED=0x16060606 ACTUAL=0xfb1a3d4c MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1101000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x1c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1101000: uvm_test_top.env.sb [sb] READ  addr=0x1c: EXPECTED=0x17070707 ACTUAL=0x432d6522 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1141000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1141000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED=0x18080808 ACTUAL=0x1e81ce49 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1181000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1181000: uvm_test_top.env.sb [sb] READ  addr=0x24: EXPECTED=0x19090909 ACTUAL=0xeb6ef39e MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1221000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x28 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1221000: uvm_test_top.env.sb [sb] READ  addr=0x28: EXPECTED=0x1a0a0a0a ACTUAL=0xec678953 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1261000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x2c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1261000: uvm_test_top.env.sb [sb] READ  addr=0x2c: EXPECTED=0x1b0b0b0b ACTUAL=0x59ac77d7 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1301000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x30 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1301000: uvm_test_top.env.sb [sb] READ  addr=0x30: EXPECTED=0x1c0c0c0c ACTUAL=0x732121b0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1341000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x34 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1341000: uvm_test_top.env.sb [sb] READ  addr=0x34: EXPECTED=0x1d0d0d0d ACTUAL=0x171d7404 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1381000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x38 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1381000: uvm_test_top.env.sb [sb] READ  addr=0x38: EXPECTED=0x1e0e0e0e ACTUAL=0x69152318 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1421000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x3c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1421000: uvm_test_top.env.sb [sb] READ  addr=0x3c: EXPECTED=0x1f0f0f0f ACTUAL=0xbf3e8c69 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1461000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1501000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1501000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000001 ACTUAL=0x70739732 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1551000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=2: EXPECTED access clock 2 PSLVERR=0 ACTUAL access clock 2 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1601000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=2: EXPECTED access clock 2 PSLVERR=0 ACTUAL access clock 2 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1601000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000002 ACTUAL=0xf396386c MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1661000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=3: EXPECTED access clock 3 PSLVERR=0 ACTUAL access clock 3 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1721000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=3: EXPECTED access clock 3 PSLVERR=0 ACTUAL access clock 3 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1721000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000003 ACTUAL=0x0aac1889 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1791000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=4: EXPECTED access clock 4 PSLVERR=0 ACTUAL access clock 4 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1861000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=4: EXPECTED access clock 4 PSLVERR=0 ACTUAL access clock 4 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 1861000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000004 ACTUAL=0x2db7701e MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 1941000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=5: EXPECTED access clock 5 PSLVERR=0 ACTUAL access clock 5 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2021000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=5: EXPECTED access clock 5 PSLVERR=0 ACTUAL access clock 5 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 2021000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000005 ACTUAL=0x444ff321 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2111000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=6: EXPECTED access clock 6 PSLVERR=0 ACTUAL access clock 6 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2201000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=6: EXPECTED access clock 6 PSLVERR=0 ACTUAL access clock 6 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 2201000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000006 ACTUAL=0x9de8c202 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2301000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=7: EXPECTED access clock 7 PSLVERR=0 ACTUAL access clock 7 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2401000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=7: EXPECTED access clock 7 PSLVERR=0 ACTUAL access clock 7 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 2401000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000007 ACTUAL=0x4e2488d5 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2511000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=8: EXPECTED access clock 8 PSLVERR=0 ACTUAL access clock 8 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2621000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=8: EXPECTED access clock 8 PSLVERR=0 ACTUAL access clock 8 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 2621000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000008 ACTUAL=0x6e885053 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2741000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=9: EXPECTED access clock 9 PSLVERR=0 ACTUAL access clock 9 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2861000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=9: EXPECTED access clock 9 PSLVERR=0 ACTUAL access clock 9 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 2861000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa0000009 ACTUAL=0xf0284162 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 2991000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=10: EXPECTED access clock 10 PSLVERR=0 ACTUAL access clock 10 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 3121000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=10: EXPECTED access clock 10 PSLVERR=0 ACTUAL access clock 10 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 3121000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa000000a ACTUAL=0x2bd01f14 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 3261000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=11: EXPECTED access clock 11 PSLVERR=0 ACTUAL access clock 11 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 3401000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=11: EXPECTED access clock 11 PSLVERR=0 ACTUAL access clock 11 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 3401000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa000000b ACTUAL=0x1b28dd7d MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 3551000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=12: EXPECTED access clock 12 PSLVERR=0 ACTUAL access clock 12 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 3701000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=12: EXPECTED access clock 12 PSLVERR=0 ACTUAL access clock 12 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 3701000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa000000c ACTUAL=0x35b9e07a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 3861000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=13: EXPECTED access clock 13 PSLVERR=0 ACTUAL access clock 13 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4021000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=13: EXPECTED access clock 13 PSLVERR=0 ACTUAL access clock 13 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 4021000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa000000d ACTUAL=0xfd47f267 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4191000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=14: EXPECTED access clock 14 PSLVERR=0 ACTUAL access clock 14 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4361000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=14: EXPECTED access clock 14 PSLVERR=0 ACTUAL access clock 14 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 4361000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa000000e ACTUAL=0x29fbc7e7 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4541000: uvm_test_top.env.sb [sb] ACCESS write addr=0x08 delay=15: EXPECTED access clock 15 PSLVERR=0 ACTUAL access clock 15 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4721000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=15: EXPECTED access clock 15 PSLVERR=0 ACTUAL access clock 15 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 4721000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xa000000f ACTUAL=0xb9a047de MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4761000: uvm_test_top.env.sb [sb] ACCESS write addr=0x10 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4941000: uvm_test_top.env.sb [sb] ACCESS write addr=0x10 delay=16: EXPECTED access clock 15 PSLVERR=1 ACTUAL access clock 15 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 4981000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x10 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 4981000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED=0x11111111 ACTUAL=0x26756a4c MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5161000: uvm_test_top.env.sb [sb] ACCESS write addr=0x14 delay=17: EXPECTED access clock 15 PSLVERR=1 ACTUAL access clock 15 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5341000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x14 delay=17: EXPECTED access clock 15 PSLVERR=1 ACTUAL access clock 15 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5521000: uvm_test_top.env.sb [sb] ACCESS write addr=0x14 delay=22: EXPECTED access clock 15 PSLVERR=1 ACTUAL access clock 15 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5701000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x14 delay=22: EXPECTED access clock 15 PSLVERR=1 ACTUAL access clock 15 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5881000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x10 delay=16: EXPECTED access clock 15 PSLVERR=1 ACTUAL access clock 15 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5921000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x10 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 5921000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED=0x11111111 ACTUAL=0x98adc49b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 5961000: uvm_test_top.env.sb [sb] ACCESS write addr=0x18 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6021000: uvm_test_top.env.sb [sb] ACCESS write addr=0x18 delay=3: EXPECTED access clock 3 PSLVERR=1 ACTUAL access clock 3 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6061000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x18 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6061000: uvm_test_top.env.sb [sb] READ  addr=0x18: EXPECTED=0x22222222 ACTUAL=0x87b3eb86 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6111000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x18 delay=2: EXPECTED access clock 2 PSLVERR=1 ACTUAL access clock 2 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6151000: uvm_test_top.env.sb [sb] ACCESS write addr=0x40 delay=1: EXPECTED access clock 1 PSLVERR=1 ACTUAL access clock 1 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6191000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x40 delay=1: EXPECTED access clock 1 PSLVERR=1 ACTUAL access clock 1 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6271000: uvm_test_top.env.sb [sb] ACCESS write addr=0x80 delay=5: EXPECTED access clock 5 PSLVERR=1 ACTUAL access clock 5 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6371000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x80 delay=7: EXPECTED access clock 7 PSLVERR=1 ACTUAL access clock 7 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6411000: uvm_test_top.env.sb [sb] ACCESS write addr=0xfc delay=1: EXPECTED access clock 1 PSLVERR=1 ACTUAL access clock 1 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6451000: uvm_test_top.env.sb [sb] ACCESS  read addr=0xfc delay=1: EXPECTED access clock 1 PSLVERR=1 ACTUAL access clock 1 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6491000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x18 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6491000: uvm_test_top.env.sb [sb] READ  addr=0x18: EXPECTED=0x22222222 ACTUAL=0xa4a9eade MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6531000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x1c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6531000: uvm_test_top.env.sb [sb] READ  addr=0x1c: EXPECTED=0x17070707 ACTUAL=0xf1065f0a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6571000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6571000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED=0x18080808 ACTUAL=0xb5935939 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6611000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6611000: uvm_test_top.env.sb [sb] READ  addr=0x24: EXPECTED=0x19090909 ACTUAL=0x7b431c86 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6651000: uvm_test_top.env.sb [sb] ACCESS write addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6701000: uvm_test_top.env.sb [sb] ACCESS write addr=0x20 delay=2: EXPECTED access clock 2 PSLVERR=0 ACTUAL access clock 2 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6741000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6741000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED=0x000000dd ACTUAL=0x097d1d21 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6791000: uvm_test_top.env.sb [sb] ACCESS write addr=0x20 delay=2: EXPECTED access clock 2 PSLVERR=0 ACTUAL access clock 2 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6831000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6831000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED=0x0000ccdd ACTUAL=0x140be601 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6881000: uvm_test_top.env.sb [sb] ACCESS write addr=0x20 delay=2: EXPECTED access clock 2 PSLVERR=0 ACTUAL access clock 2 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6921000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 6921000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED=0x00bbccdd ACTUAL=0x93fb7ae8 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 6971000: uvm_test_top.env.sb [sb] ACCESS write addr=0x20 delay=2: EXPECTED access clock 2 PSLVERR=0 ACTUAL access clock 2 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 7011000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x20 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 7011000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED=0xaabbccdd ACTUAL=0xb226eb80 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 7051000: uvm_test_top.env.sb [sb] ACCESS write addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 7091000: uvm_test_top.env.sb [sb] ACCESS write addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 7131000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 7131000: uvm_test_top.env.sb [sb] READ  addr=0x24: EXPECTED=0x00000000 ACTUAL=0x0e773e68 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 7171000: uvm_test_top.env.sb [sb] ACCESS write addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 7211000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 7211000: uvm_test_top.env.sb [sb] READ  addr=0x24: EXPECTED=0x00345600 ACTUAL=0xfcfa36ab MISMATCHED
+# ... [log trimmed for the repository: 744 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34571000: uvm_test_top.env.sb [sb] ACCESS write addr=0x00 delay=8: EXPECTED access clock 8 PSLVERR=0 ACTUAL access clock 8 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34631000: uvm_test_top.env.sb [sb] ACCESS write addr=0x1c delay=3: EXPECTED access clock 3 PSLVERR=0 ACTUAL access clock 3 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34671000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x1c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 34671000: uvm_test_top.env.sb [sb] READ  addr=0x1c: EXPECTED=0xa9f43ef6 ACTUAL=0xee28293e MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34721000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x18 delay=2: EXPECTED access clock 2 PSLVERR=1 ACTUAL access clock 2 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34761000: uvm_test_top.env.sb [sb] ACCESS write addr=0xa9 delay=1: EXPECTED access clock 1 PSLVERR=1 ACTUAL access clock 1 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34861000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x2c delay=7: EXPECTED access clock 7 PSLVERR=0 ACTUAL access clock 7 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 34861000: uvm_test_top.env.sb [sb] READ  addr=0x2c: EXPECTED=0x32be6b73 ACTUAL=0x24cf9ea1 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 34991000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x08 delay=10: EXPECTED access clock 10 PSLVERR=0 ACTUAL access clock 10 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 34991000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED=0xd2edf2bf ACTUAL=0x636f88ed MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35101000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x28 delay=8: EXPECTED access clock 8 PSLVERR=0 ACTUAL access clock 8 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 35101000: uvm_test_top.env.sb [sb] READ  addr=0x28: EXPECTED=0x4d1516f6 ACTUAL=0x7da81d70 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35141000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x24 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 35141000: uvm_test_top.env.sb [sb] READ  addr=0x24: EXPECTED=0x417ede25 ACTUAL=0x9a7e2175 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35181000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x10 delay=1: EXPECTED access clock 1 PSLVERR=1 ACTUAL access clock 1 PSLVERR=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35221000: uvm_test_top.env.sb [sb] ACCESS write addr=0x2c delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35291000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x38 delay=4: EXPECTED access clock 4 PSLVERR=0 ACTUAL access clock 4 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 35291000: uvm_test_top.env.sb [sb] READ  addr=0x38: EXPECTED=0x6fe97b43 ACTUAL=0xba8a0ddc MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35351000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x1c delay=3: EXPECTED access clock 3 PSLVERR=0 ACTUAL access clock 3 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 35351000: uvm_test_top.env.sb [sb] READ  addr=0x1c: EXPECTED=0xa9f43ef6 ACTUAL=0x5ffc258a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35391000: uvm_test_top.env.sb [sb] ACCESS write addr=0x34 delay=1: EXPECTED access clock 1 PSLVERR=0 ACTUAL access clock 1 PSLVERR=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(108) @ 35501000: uvm_test_top.env.sb [sb] ACCESS  read addr=0x14 delay=8: EXPECTED access clock 8 PSLVERR=0 ACTUAL access clock 8 PSLVERR=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(118) @ 35501000: uvm_test_top.env.sb [sb] READ  addr=0x14: EXPECTED=0x742593ee ACTUAL=0xfedfa328 MISMATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 35701000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/apb2wb/tb/chk/br_sb.sv(142) @ 35701000: uvm_test_top.env.sb [sb] summary: accesses=471 access_ok=471 access_bad=0 reads_ok=0 reads_bad=199 pin_errors=0 timeouts=20 slave_errors=29 unmapped=24 cg_acc=100.0% cg_err=100.0% cg_sel=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  476
+# UVM_WARNING :    0
+# UVM_ERROR :  199
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   671
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 35701 ns  Iteration: 55  Instance: /top
