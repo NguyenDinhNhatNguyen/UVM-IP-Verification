@@ -1,0 +1,306 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ic_demo_test +NUM_RAND=12 -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ic_cfg_pkg(fast)
+# Loading work.ic_tlm_pkg(fast)
+# Loading work.ic_seq_pkg(fast)
+# Loading work.ic_chk_pkg(fast)
+# Loading work.ic_agent_pkg(fast)
+# Loading work.ic_env_pkg(fast)
+# Loading work.ic_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.i2c_if(fast)
+# Loading work.i2c_master_top(fast)
+# Loading work.i2c_master_byte_ctrl(fast)
+# Loading work.i2c_master_bit_ctrl(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ic_demo_test...
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 151000: uvm_test_top.env.sb [sb] REG   READ  PRERlo    EXPECTED=0xff ACTUAL=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 191000: uvm_test_top.env.sb [sb] REG   READ  PRERhi    EXPECTED=0xff ACTUAL=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 231000: uvm_test_top.env.sb [sb] REG   READ  CTR       EXPECTED=0x00 ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(262) @ 311000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (reset value) ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 351000: uvm_test_top.env.sb [sb] REG   READ  TXR       EXPECTED=0x00 ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 391000: uvm_test_top.env.sb [sb] REG   READ  CR        EXPECTED=0x00 ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 431000: uvm_test_top.env.sb [sb] REG   READ  RESERVED  EXPECTED=0x00 ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(202) @ 471000: uvm_test_top.env.sb [sb] REG   WRITE PRERlo    0x5a
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(203) @ 511000: uvm_test_top.env.sb [sb] REG   WRITE PRERhi    0xa5
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 551000: uvm_test_top.env.sb [sb] REG   READ  PRERlo    EXPECTED=0x5a ACTUAL=0x5a MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 591000: uvm_test_top.env.sb [sb] REG   READ  PRERhi    EXPECTED=0xa5 ACTUAL=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(204) @ 631000: uvm_test_top.env.sb [sb] REG   WRITE CTR       0x3f (EN=0 IEN=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 671000: uvm_test_top.env.sb [sb] REG   READ  CTR       EXPECTED=0x3f ACTUAL=0x3f MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 711000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xc3
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 751000: uvm_test_top.env.sb [sb] REG   READ  TXR       EXPECTED=0xc3 ACTUAL=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(207) @ 791000: uvm_test_top.env.sb [sb] REG   WRITE adr=5 0x11 (read-only or reserved, no effect)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(207) @ 831000: uvm_test_top.env.sb [sb] REG   WRITE adr=6 0xff (read-only or reserved, no effect)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(207) @ 871000: uvm_test_top.env.sb [sb] REG   WRITE adr=7 0x55 (read-only or reserved, no effect)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 911000: uvm_test_top.env.sb [sb] REG   READ  TXR       EXPECTED=0xc3 ACTUAL=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 951000: uvm_test_top.env.sb [sb] REG   READ  CTR       EXPECTED=0x3f ACTUAL=0x3f MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 991000: uvm_test_top.env.sb [sb] REG   READ  RESERVED  EXPECTED=0x00 ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(204) @ 1031000: uvm_test_top.env.sb [sb] REG   WRITE CTR       0x00 (EN=0 IEN=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(202) @ 1071000: uvm_test_top.env.sb [sb] REG   WRITE PRERlo    0x09
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(203) @ 1111000: uvm_test_top.env.sb [sb] REG   WRITE PRERhi    0x00
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(204) @ 1151000: uvm_test_top.env.sb [sb] REG   WRITE CTR       0x80 (EN=1 IEN=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(204) @ 1191000: uvm_test_top.env.sb [sb] REG   WRITE CTR       0x00 (EN=0 IEN=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 1231000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x54
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(235) @ 1271000: uvm_test_top.env.sb [sb] REG   WRITE CR        0xd0 (EN=0, ignored, no bus activity expected)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 4311000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (RxACK=0 Busy=0 TIP=0 IF=0) ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(204) @ 4351000: uvm_test_top.env.sb [sb] REG   WRITE CTR       0x00 (EN=0 IEN=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(202) @ 4391000: uvm_test_top.env.sb [sb] REG   WRITE PRERlo    0x09
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(203) @ 4431000: uvm_test_top.env.sb [sb] REG   WRITE PRERhi    0x00
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(204) @ 4471000: uvm_test_top.env.sb [sb] REG   WRITE CTR       0x80 (EN=1 IEN=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 4511000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x54
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 4551000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x90 (STA=1 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(306) @ 4891000: uvm_test_top.env.sb [sb] BUS   START  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 9951000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x54 ACTUAL (SDA)=0x54, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 9951000: uvm_test_top.env.sb [sb] SLAVE received address EXPECTED (TXR)=0x54 ACTUAL=0x54, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 10961000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 11001000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 11041000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 11181000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 11221000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xa5
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 11261000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x50 (STA=0 STO=1 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 16101000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xa5 ACTUAL (SDA)=0xa5, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 16101000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xa5 ACTUAL=0xa5, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(323) @ 16941000: uvm_test_top.env.sb [sb] BUS   STOP   MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 17671000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 17711000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 17751000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 17891000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (RxACK=0 Busy=0 TIP=0 IF=0) ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 17931000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x54
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 17971000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x90 (STA=1 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(306) @ 18341000: uvm_test_top.env.sb [sb] BUS   START  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 23421000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x54 ACTUAL (SDA)=0x54, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 23421000: uvm_test_top.env.sb [sb] SLAVE received address EXPECTED (TXR)=0x54 ACTUAL=0x54, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 24381000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 24421000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 24461000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 24601000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 24641000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xa5
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 24681000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 29571000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xa5 ACTUAL (SDA)=0xa5, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 29571000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xa5 ACTUAL=0xa5, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 30611000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 30651000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 30691000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 30831000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 30871000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x00
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 30911000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x50 (STA=0 STO=1 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 35721000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x00 ACTUAL (SDA)=0x00, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 35721000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x00 ACTUAL=0x00, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(323) @ 36561000: uvm_test_top.env.sb [sb] BUS   STOP   MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 37321000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 37361000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 37401000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 37541000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (RxACK=0 Busy=0 TIP=0 IF=0) ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 37581000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x54
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 37621000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x90 (STA=1 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(306) @ 37961000: uvm_test_top.env.sb [sb] BUS   START  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 43041000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x54 ACTUAL (SDA)=0x54, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 43041000: uvm_test_top.env.sb [sb] SLAVE received address EXPECTED (TXR)=0x54 ACTUAL=0x54, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 44031000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 44071000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 44111000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 44251000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 44291000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xa5
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 44331000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 49191000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xa5 ACTUAL (SDA)=0xa5, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 49191000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xa5 ACTUAL=0xa5, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 50261000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 50301000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 50341000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 50481000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 50521000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x00
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 50561000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 55431000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x00 ACTUAL (SDA)=0x00, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 55431000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x00 ACTUAL=0x00, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 56491000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 56531000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 56571000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 56711000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 56751000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xff
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 56791000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x50 (STA=0 STO=1 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 61671000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xff ACTUAL (SDA)=0xff, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 61671000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xff ACTUAL=0xff, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(323) @ 62511000: uvm_test_top.env.sb [sb] BUS   STOP   MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 63201000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 63241000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 63281000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 63421000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (RxACK=0 Busy=0 TIP=0 IF=0) ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 63461000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x54
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 63501000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x90 (STA=1 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(306) @ 63911000: uvm_test_top.env.sb [sb] BUS   START  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 68991000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x54 ACTUAL (SDA)=0x54, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 68991000: uvm_test_top.env.sb [sb] SLAVE received address EXPECTED (TXR)=0x54 ACTUAL=0x54, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 69911000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 69951000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 69991000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 70131000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 70171000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xa5
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 70211000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 75021000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xa5 ACTUAL (SDA)=0xa5, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 75021000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xa5 ACTUAL=0xa5, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 76141000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 76181000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 76221000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 76361000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 76401000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x00
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 76441000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 81261000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x00 ACTUAL (SDA)=0x00, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 81261000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x00 ACTUAL=0x00, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 82371000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 82411000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 82451000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 82591000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 82631000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xff
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 82671000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 87501000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xff ACTUAL (SDA)=0xff, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 87501000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xff ACTUAL=0xff, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 88601000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 88641000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 88681000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 88821000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 88861000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x5a
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 88901000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 93741000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x5a ACTUAL (SDA)=0x5a, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 93741000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x5a ACTUAL=0x5a, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 94831000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 94871000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 94911000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 95051000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 95091000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x80
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 95131000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x50 (STA=0 STO=1 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 99981000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x80 ACTUAL (SDA)=0x80, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 99981000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x80 ACTUAL=0x80, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(323) @ 100821000: uvm_test_top.env.sb [sb] BUS   STOP   MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 101541000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 101581000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 101621000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 101761000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (RxACK=0 Busy=0 TIP=0 IF=0) ACTUAL=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 101801000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x54
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 101841000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x90 (STA=1 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(306) @ 102221000: uvm_test_top.env.sb [sb] BUS   START  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 107301000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x54 ACTUAL (SDA)=0x54, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 107301000: uvm_test_top.env.sb [sb] SLAVE received address EXPECTED (TXR)=0x54 ACTUAL=0x54, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 108251000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 108291000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 108331000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 108471000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 108511000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xa5
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 108551000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 113451000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xa5 ACTUAL (SDA)=0xa5, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 113451000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xa5 ACTUAL=0xa5, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 114481000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 114521000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 114561000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 114701000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 114741000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x00
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 114781000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 119601000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x00 ACTUAL (SDA)=0x00, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 119601000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x00 ACTUAL=0x00, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 120711000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 120751000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 120791000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 120931000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 120971000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0xff
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 121011000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 125841000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0xff ACTUAL (SDA)=0xff, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 125841000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0xff ACTUAL=0xff, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 126941000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 126981000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 127021000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 127161000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x40 (RxACK=0 Busy=1 TIP=0 IF=0) ACTUAL=0x40 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(205) @ 127201000: uvm_test_top.env.sb [sb] REG   WRITE TXR       0x5a
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 127241000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x10 (STA=0 STO=0 RD=0 WR=1 ACK=0 IACK=0)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(376) @ 132081000: uvm_test_top.env.sb [sb] BUS   WRITE byte EXPECTED (TXR)=0x5a ACTUAL (SDA)=0x5a, ACK slot  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(150) @ 132081000: uvm_test_top.env.sb [sb] SLAVE received data    EXPECTED (TXR)=0x5a ACTUAL=0x5a, slave  ACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 133171000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 133211000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x41 (RxACK=0 Busy=1 TIP=0 IF=1) ACTUAL=0x41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 133251000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# ... [log trimmed for the repository: 2009 lines in the full run, the error lines above are the first ones, the report below is the end of the run] ...
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(147) @ 1748421000: uvm_test_top.env.sb [sb] SLAVE sent     byte 0x71, seen on the bus 0x71, master NACK  MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(112) @ 1749671000: uvm_test_top.env.sb [sb] REG   READ  RXR       EXPECTED=0x71 ACTUAL=0x71 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1749711000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0xc1 (RxACK=1 Busy=1 TIP=0 IF=1) ACTUAL=0xc1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1749751000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0xc1 (RxACK=1 Busy=1 TIP=0 IF=1) ACTUAL=0xc1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 1749791000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1749931000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0xc0 (RxACK=1 Busy=1 TIP=0 IF=0) ACTUAL=0xc0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 1749971000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x20 (STA=0 STO=0 RD=1 WR=0 ACK=0 IACK=0)
+# UVM_ERROR D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(122) @ 1757461000: uvm_test_top.env.sb [sb] BUS   READ  byte 0xff, EXPECTED master ACK bit=0 ACTUAL=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(116) @ 1758711000: uvm_test_top.env.sb [sb] REG   READ  RXR       EXPECTED=0x71 ACTUAL=0xff MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1758751000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0xc1 (RxACK=1 Busy=1 TIP=0 IF=1) ACTUAL=0xc1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1758791000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0xc1 (RxACK=1 Busy=1 TIP=0 IF=1) ACTUAL=0xc1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 1758831000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1758971000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0xc0 (RxACK=1 Busy=1 TIP=0 IF=0) ACTUAL=0xc0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 1759011000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x68 (STA=0 STO=1 RD=1 WR=0 ACK=1 IACK=0)
+# UVM_ERROR D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(122) @ 1766501000: uvm_test_top.env.sb [sb] BUS   READ  byte 0xff, EXPECTED master ACK bit=1 ACTUAL=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(323) @ 1767781000: uvm_test_top.env.sb [sb] BUS   STOP   MATCHED
+# UVM_ERROR D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(165) @ 1767781000: uvm_test_top.env.sb [sb] SLAVE and bus decoder disagree at a STOP: 11 bytes on the bus, 9 seen by the slave
+# UVM_ERROR D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(116) @ 1768631000: uvm_test_top.env.sb [sb] REG   READ  RXR       EXPECTED=0x71 ACTUAL=0xff MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1768671000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1768711000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x01 (RxACK=0 Busy=0 TIP=0 IF=1) ACTUAL=0x01 MATCHED
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(239) @ 1768751000: uvm_test_top.env.sb [sb] REG   WRITE CR        0x01 (STA=0 STO=0 RD=0 WR=0 ACK=0 IACK=1)
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(269) @ 1768891000: uvm_test_top.env.sb [sb] SR    READ  EXPECTED=0x00 (RxACK=0 Busy=0 TIP=0 IF=0) ACTUAL=0x00 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 1769201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/i2c_master/tb/chk/ic_sb.sv(409) @ 1769201000: uvm_test_top.env.sb [sb] summary: transfers=47 bus_start=55 bus_stop=47 bus_write_bytes=108 bus_read_bytes=33 bus_errors=116 slave_pairs_ok=101 slave_pairs_bad=71 reg_reads_ok=25 reg_reads_bad=7 sr_checked=261 sr_bad=586 inta_errors=0 cr_ignored=1 period_ok=1276 period_bad=4 scl_lag_min=5 scl_lag_max=167 cg_xfer=100.0% cg_cfg=100.0% cg_wb=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO : 1148
+# UVM_WARNING :    0
+# UVM_ERROR :  784
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]  1928
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1769201 ns  Iteration: 55  Instance: /top
+---- summary (ic_demo_test)
+summary: transfers=47 bus_start=55 bus_stop=47 bus_write_bytes=108 bus_read_bytes=33 bus_errors=116 slave_pairs_ok=101 slave_pairs_bad=71 reg_reads_ok=25 reg_reads_bad=7 sr_checked=261 sr_bad=586 inta_errors=0 cr_ignored=1 period_ok=1276 period_bad=4 scl_lag_min=5 scl_lag_max=167 cg_xfer=100.0% cg_cfg=100.0% cg_wb=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :  784
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
