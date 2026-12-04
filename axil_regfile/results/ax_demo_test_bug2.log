@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ax_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ax_cfg_pkg(fast)
+# Loading work.ax_tlm_pkg(fast)
+# Loading work.ax_seq_pkg(fast)
+# Loading work.ax_chk_pkg(fast)
+# Loading work.ax_agent_pkg(fast)
+# Loading work.ax_env_pkg(fast)
+# Loading work.ax_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.ax_if(fast)
+# Loading work.axil_regfile(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ax_demo_test...
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 171000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x00000000 rresp=0 ACTUAL rdata=0x00000000 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 211000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x00000000 rresp=0 ACTUAL rdata=0x00000000 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 251000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x00000000 rresp=0 ACTUAL rdata=0x00000000 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 291000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 341000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xdeadbeef strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 391000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x01234567 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 441000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xffffffff strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 481000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xdeadbeef rresp=0 ACTUAL rdata=0xdeadbeef rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 521000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x01234567 rresp=0 ACTUAL rdata=0x01234567 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 561000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xffffffff rresp=0 ACTUAL rdata=0xffffffff rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 611000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x00000000 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 661000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xaabbccdd strb=0x1: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 701000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x000000dd rresp=0 ACTUAL rdata=0x000000dd rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 751000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xaabbccdd strb=0x2: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 791000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x0000ccdd rresp=0 ACTUAL rdata=0x0000ccdd rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 841000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xaabbccdd strb=0x4: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 881000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x00bbccdd rresp=0 ACTUAL rdata=0x00bbccdd rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 931000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xaabbccdd strb=0x8: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 971000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xaabbccdd rresp=0 ACTUAL rdata=0xaabbccdd rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1021000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x00000000 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1071000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x11223344 strb=0x3: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1111000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x00003344 rresp=0 ACTUAL rdata=0x00003344 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1161000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x55667788 strb=0xc: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1201000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x55663344 rresp=0 ACTUAL rdata=0x55663344 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1251000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xcafef00d strb=0x5: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1291000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x55fe330d rresp=0 ACTUAL rdata=0x55fe330d rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1341000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0x99999999 strb=0x0: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1381000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xffffffff rresp=0 ACTUAL rdata=0xffffffff rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1431000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xa5a5a5a5 strb=0xa: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1471000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xa5ffa5ff rresp=0 ACTUAL rdata=0xa5ffa5ff rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1521000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xc0de0000 strb=0x0: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1561000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xaabbccdd rresp=0 ACTUAL rdata=0xaabbccdd rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1611000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xc0de0001 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1651000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xc0de0001 rresp=0 ACTUAL rdata=0xc0de0001 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1701000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xc0de0002 strb=0x2: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1741000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xc0de0001 rresp=0 ACTUAL rdata=0xc0de0001 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1791000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xc0de0003 strb=0x5: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1831000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xc0de0003 rresp=0 ACTUAL rdata=0xc0de0003 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1881000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xc0de0010 strb=0x0: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 1921000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x55fe330d rresp=0 ACTUAL rdata=0x55fe330d rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 1971000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xc0de0011 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2011000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xc0de0011 rresp=0 ACTUAL rdata=0xc0de0011 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 2061000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xc0de0012 strb=0x2: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2101000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xc0de0011 rresp=0 ACTUAL rdata=0xc0de0011 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 2151000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xc0de0013 strb=0x5: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2191000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xc0de0013 rresp=0 ACTUAL rdata=0xc0de0013 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 2241000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xc0de0020 strb=0x0: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2281000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xa5ffa5ff rresp=0 ACTUAL rdata=0xa5ffa5ff rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 2331000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xc0de0021 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2371000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xc0de0021 rresp=0 ACTUAL rdata=0xc0de0021 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 2421000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xc0de0022 strb=0x2: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2461000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xc0de0021 rresp=0 ACTUAL rdata=0xc0de0021 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 2511000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xc0de0023 strb=0x5: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2551000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xc0de0023 rresp=0 ACTUAL rdata=0xc0de0023 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 2601000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xc0de0030 strb=0x0: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2641000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 2691000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xc0de0031 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2731000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 2781000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xc0de0032 strb=0x2: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2821000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 2871000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xc0de0033 strb=0x5: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 2911000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 2961000: uvm_test_top.env.sb [sb] WRITE addr=0x10 data=0xc0de0040 strb=0x0: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3001000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3051000: uvm_test_top.env.sb [sb] WRITE addr=0x10 data=0xc0de0041 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3091000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3141000: uvm_test_top.env.sb [sb] WRITE addr=0x10 data=0xc0de0042 strb=0x2: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3181000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3231000: uvm_test_top.env.sb [sb] WRITE addr=0x10 data=0xc0de0043 strb=0x5: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3271000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3321000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0x0badf00d strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3361000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3411000: uvm_test_top.env.sb [sb] WRITE addr=0x10 data=0x12345678 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3451000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3501000: uvm_test_top.env.sb [sb] WRITE addr=0x80 data=0x00000001 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3541000: uvm_test_top.env.sb [sb] READ  addr=0x80: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 3591000: uvm_test_top.env.sb [sb] WRITE addr=0xfc data=0x00000002 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3631000: uvm_test_top.env.sb [sb] READ  addr=0xfc: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3671000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xc0de0003 rresp=0 ACTUAL rdata=0xc0de0003 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3711000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xc0de0013 rresp=0 ACTUAL rdata=0xc0de0013 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3751000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xc0de0023 rresp=0 ACTUAL rdata=0xc0de0023 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 3801000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x10101010 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3841000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x10101010 rresp=0 ACTUAL rdata=0x10101010 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 3921000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x20202020 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 3961000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x20202020 rresp=0 ACTUAL rdata=0x20202020 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4041000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0x30303030 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4081000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x30303030 rresp=0 ACTUAL rdata=0x30303030 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4181000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x40404040 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4221000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x40404040 rresp=0 ACTUAL rdata=0x40404040 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4331000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x50505050 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4371000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x50505050 rresp=0 ACTUAL rdata=0x50505050 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4421000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x60606060 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4511000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x60606060 rresp=0 ACTUAL rdata=0x60606060 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4601000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x70707070 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4631000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x70707070 rresp=0 ACTUAL rdata=0x70707070 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4691000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0x80808080 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4841000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x80808080 rresp=0 ACTUAL rdata=0x80808080 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 4971000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x70707070 rresp=0 ACTUAL rdata=0x70707070 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 4981000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x0a0a0a0a strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5021000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x80808080 rresp=0 ACTUAL rdata=0x80808080 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5031000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x0b0b0b0b strb=0x6: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5071000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x0a0a0a0a rresp=0 ACTUAL rdata=0x0a0a0a0a rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5081000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0x0c0c0c0c strb=0x9: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5121000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x0a0a0a0a rresp=0 ACTUAL rdata=0x0a0a0a0a rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 5131000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0x00000001 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5171000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x700b0b70 rresp=0 ACTUAL rdata=0x700b0b70 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 5181000: uvm_test_top.env.sb [sb] WRITE addr=0x20 data=0x00000002 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5221000: uvm_test_top.env.sb [sb] READ  addr=0x30: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5231000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x00000003 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5271000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x00000003 rresp=0 ACTUAL rdata=0x00000003 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5311000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x700b0b70 rresp=0 ACTUAL rdata=0x700b0b70 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5351000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x0c80800c rresp=0 ACTUAL rdata=0x0c80800c rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5391000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5531000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5581000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 5621000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5691000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x9f81ba07 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5731000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xcf0d98de strb=0x8: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5841000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xfeb79256 strb=0x6: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 5981000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0x938c5b67 strb=0x8: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6071000: uvm_test_top.env.sb [sb] READ  addr=0x02: EXPECTED rdata=0x9f81ba07 rresp=0 ACTUAL rdata=0x9f81ba07 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 6081000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xd1a3ede1 strb=0x9: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6121000: uvm_test_top.env.sb [sb] READ  addr=0x0f: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 6131000: uvm_test_top.env.sb [sb] WRITE addr=0x1a data=0x6d4ca0cd strb=0x6: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6171000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xcf0b0b70 rresp=0 ACTUAL rdata=0xcf0b0b70 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 6181000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xb8adc4b5 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6221000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x9f81ba07 rresp=0 ACTUAL rdata=0x9f81ba07 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 6231000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xc7355c8d strb=0xd: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6271000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6301000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x93b7920c rresp=0 ACTUAL rdata=0x93b7920c rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 6341000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xc13710ef strb=0x3: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6441000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x9f81ba07 rresp=0 ACTUAL rdata=0x9f81ba07 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6471000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0x9f81ba07 rresp=0 ACTUAL rdata=0x9f81ba07 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 6481000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xbaaa30c3 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6521000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x93b710ef rresp=0 ACTUAL rdata=0x93b710ef rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 6571000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x4ee78491 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 6641000: uvm_test_top.env.sb [sb] WRITE addr=0x4d data=0x4b064ee7 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6681000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0x93b710ef rresp=0 ACTUAL rdata=0x93b710ef rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6721000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xcf0b0b70 rresp=0 ACTUAL rdata=0xcf0b0b70 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 6811000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xf3a31d7e strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6881000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xcf0b0b70 rresp=0 ACTUAL rdata=0xcf0b0b70 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 6891000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x2b5ed162 strb=0x3: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 6961000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# ... [log trimmed for the repository: 641 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 27701000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xc51fd2d1 rresp=0 ACTUAL rdata=0xc51fd2d1 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 27781000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xc51fd2d1 rresp=0 ACTUAL rdata=0xc51fd2d1 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 27821000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0x42908c83 strb=0xe: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 27861000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED rdata=0x12345678 rresp=0 ACTUAL rdata=0x12345678 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 27911000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0x2c37912b rresp=0 ACTUAL rdata=0x2c37912b rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 27981000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xc4695c4d strb=0x3: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 28021000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0xcb3c0d30 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 28061000: uvm_test_top.env.sb [sb] WRITE addr=0x08 data=0xdf31ff6d strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 28131000: uvm_test_top.env.sb [sb] WRITE addr=0x7c data=0xf8436b61 strb=0x5: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28181000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xcb3c0d30 rresp=0 ACTUAL rdata=0xcb3c0d30 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28251000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xeee8cf47 rresp=0 ACTUAL rdata=0xeee8cf47 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28391000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xcb3c0d30 rresp=0 ACTUAL rdata=0xcb3c0d30 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28441000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED rdata=0xcb3c0d30 rresp=0 ACTUAL rdata=0xcb3c0d30 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28481000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xdf31ff6d rresp=0 ACTUAL rdata=0xdf31ff6d rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 28521000: uvm_test_top.env.sb [sb] WRITE addr=0xeb data=0x8e17e32a strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28551000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED rdata=0xdf31ff6d rresp=0 ACTUAL rdata=0xdf31ff6d rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28641000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED rdata=0xeee8cf47 rresp=0 ACTUAL rdata=0xeee8cf47 rresp=0 MATCHED, rvalid 1 clocks after the address
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 28711000: uvm_test_top.env.sb [sb] WRITE addr=0x0c data=0xf0382d85 strb=0xf: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 28751000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0x702472a5 strb=0xf: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 28791000: uvm_test_top.env.sb [sb] WRITE addr=0x00 data=0xc91f2f01 strb=0xa: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(162) @ 28821000: uvm_test_top.env.sb [sb] READ  addr=0xa4: EXPECTED rdata=0x00000000 rresp=2 ACTUAL rdata=0x00000000 rresp=2 MATCHED, rvalid 1 clocks after the address
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(122) @ 28831000: uvm_test_top.env.sb [sb] WRITE addr=0x04 data=0x5bbb2d85 strb=0x4: EXPECTED bresp=0 ACTUAL bresp=0 MATCHED, bvalid 2 clocks after the last of AW and W
+# UVM_ERROR D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(125) @ 28891000: uvm_test_top.env.sb [sb] WRITE addr=0x52 data=0x93c991ec strb=0x5: EXPECTED bresp=2 ACTUAL bresp=0 MISMATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 29111000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/axil_regfile/tb/chk/ax_sb.sv(187) @ 29111000: uvm_test_top.env.sb [sb] summary: writes=284 write_resp_ok=177 write_resp_bad=107 reads=283 read_ok=283 read_bad=0 late_responses=0 responses_without_request=0 reads_during_write=85 cg_wr=100.0% cg_order=100.0% cg_rd=100.0% cg_par=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  465
+# UVM_WARNING :    0
+# UVM_ERROR :  107
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   568
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 29111 ns  Iteration: 55  Instance: /top
