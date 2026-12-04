@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=uf_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.uf_cfg_pkg(fast)
+# Loading work.uf_tlm_pkg(fast)
+# Loading work.uf_seq_pkg(fast)
+# Loading work.uf_chk_pkg(fast)
+# Loading work.uf_agent_pkg(fast)
+# Loading work.uf_env_pkg(fast)
+# Loading work.uf_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.uf_if(fast)
+# Loading work.uart_fifo(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test uf_demo_test...
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 81000: uvm_test_top.env.sb [sb] CLOCK #1 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 91000: uvm_test_top.env.sb [sb] CLOCK #2 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 101000: uvm_test_top.env.sb [sb] CLOCK #3 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 111000: uvm_test_top.env.sb [sb] CLOCK #4 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 121000: uvm_test_top.env.sb [sb] CLOCK #5 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 131000: uvm_test_top.env.sb [sb] CLOCK #6 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 141000: uvm_test_top.env.sb [sb] CLOCK #7 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 151000: uvm_test_top.env.sb [sb] CLOCK #8 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 161000: uvm_test_top.env.sb [sb] CLOCK #9 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 171000: uvm_test_top.env.sb [sb] CLOCK #10 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 181000: uvm_test_top.env.sb [sb] CLOCK #11 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 191000: uvm_test_top.env.sb [sb] CLOCK #12 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 201000: uvm_test_top.env.sb [sb] CLOCK #13 push=1 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 211000: uvm_test_top.env.sb [sb] CLOCK #14 push=0 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 221000: uvm_test_top.env.sb [sb] CLOCK #15 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 231000: uvm_test_top.env.sb [sb] CLOCK #16 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 241000: uvm_test_top.env.sb [sb] CLOCK #17 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 251000: uvm_test_top.env.sb [sb] CLOCK #18 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 261000: uvm_test_top.env.sb [sb] CLOCK #19 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 271000: uvm_test_top.env.sb [sb] CLOCK #20 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 281000: uvm_test_top.env.sb [sb] CLOCK #21 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 291000: uvm_test_top.env.sb [sb] CLOCK #22 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 301000: uvm_test_top.env.sb [sb] CLOCK #23 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 311000: uvm_test_top.env.sb [sb] CLOCK #24 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 321000: uvm_test_top.env.sb [sb] CLOCK #25 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 331000: uvm_test_top.env.sb [sb] CLOCK #26 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 341000: uvm_test_top.env.sb [sb] CLOCK #27 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 351000: uvm_test_top.env.sb [sb] CLOCK #28 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 361000: uvm_test_top.env.sb [sb] CLOCK #29 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 371000: uvm_test_top.env.sb [sb] CLOCK #30 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 381000: uvm_test_top.env.sb [sb] CLOCK #31 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 391000: uvm_test_top.env.sb [sb] CLOCK #32 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 401000: uvm_test_top.env.sb [sb] CLOCK #33 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 411000: uvm_test_top.env.sb [sb] CLOCK #34 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 421000: uvm_test_top.env.sb [sb] CLOCK #35 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 431000: uvm_test_top.env.sb [sb] CLOCK #36 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 441000: uvm_test_top.env.sb [sb] CLOCK #37 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 451000: uvm_test_top.env.sb [sb] CLOCK #38 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 461000: uvm_test_top.env.sb [sb] CLOCK #39 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 471000: uvm_test_top.env.sb [sb] CLOCK #40 push=0 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 1171000: uvm_test_top.env.sb [sb] CLOCK #110 push=1 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 1181000: uvm_test_top.env.sb [sb] CLOCK #111 push=1 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 1191000: uvm_test_top.env.sb [sb] CLOCK #112 push=1 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 1201000: uvm_test_top.env.sb [sb] CLOCK #113 push=1 pop=0 clr=0: tx_cnt=2 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5211000: uvm_test_top.env.sb [sb] CLOCK #514 push=1 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5221000: uvm_test_top.env.sb [sb] CLOCK #515 push=1 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5231000: uvm_test_top.env.sb [sb] CLOCK #516 push=1 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5241000: uvm_test_top.env.sb [sb] CLOCK #517 push=1 pop=0 clr=0: tx_cnt=2 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5251000: uvm_test_top.env.sb [sb] CLOCK #518 push=1 pop=0 clr=0: tx_cnt=3 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5261000: uvm_test_top.env.sb [sb] CLOCK #519 push=1 pop=0 clr=0: tx_cnt=4 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5271000: uvm_test_top.env.sb [sb] CLOCK #520 push=1 pop=0 clr=0: tx_cnt=5 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5281000: uvm_test_top.env.sb [sb] CLOCK #521 push=1 pop=0 clr=0: tx_cnt=6 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5291000: uvm_test_top.env.sb [sb] CLOCK #522 push=1 pop=0 clr=0: tx_cnt=7 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5301000: uvm_test_top.env.sb [sb] CLOCK #523 push=1 pop=0 clr=0: tx_cnt=8 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5311000: uvm_test_top.env.sb [sb] CLOCK #524 push=1 pop=0 clr=0: tx_cnt=9 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5321000: uvm_test_top.env.sb [sb] CLOCK #525 push=1 pop=0 clr=0: tx_cnt=10 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5331000: uvm_test_top.env.sb [sb] CLOCK #526 push=1 pop=0 clr=0: tx_cnt=11 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5341000: uvm_test_top.env.sb [sb] CLOCK #527 push=1 pop=0 clr=0: tx_cnt=12 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5351000: uvm_test_top.env.sb [sb] CLOCK #528 push=1 pop=0 clr=0: tx_cnt=13 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5361000: uvm_test_top.env.sb [sb] CLOCK #529 push=1 pop=0 clr=0: tx_cnt=14 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5371000: uvm_test_top.env.sb [sb] CLOCK #530 push=1 pop=0 clr=0: tx_cnt=15 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5381000: uvm_test_top.env.sb [sb] CLOCK #531 push=1 pop=0 clr=0: tx_cnt=16 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 5411000: uvm_test_top.env.sb [sb] CLOCK #534 push=0 pop=0 clr=1: tx_cnt=16 rx_cnt=0 txd=0 flags(tx_ovf=1 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21441000: uvm_test_top.env.sb [sb] CLOCK #2137 push=1 pop=0 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21451000: uvm_test_top.env.sb [sb] CLOCK #2138 push=1 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21461000: uvm_test_top.env.sb [sb] CLOCK #2139 push=1 pop=0 clr=0: tx_cnt=1 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21471000: uvm_test_top.env.sb [sb] CLOCK #2140 push=1 pop=0 clr=0: tx_cnt=2 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21481000: uvm_test_top.env.sb [sb] CLOCK #2141 push=1 pop=0 clr=0: tx_cnt=3 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21491000: uvm_test_top.env.sb [sb] CLOCK #2142 push=1 pop=0 clr=0: tx_cnt=4 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21501000: uvm_test_top.env.sb [sb] CLOCK #2143 push=1 pop=0 clr=0: tx_cnt=5 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21511000: uvm_test_top.env.sb [sb] CLOCK #2144 push=1 pop=0 clr=0: tx_cnt=6 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21521000: uvm_test_top.env.sb [sb] CLOCK #2145 push=1 pop=0 clr=0: tx_cnt=7 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21531000: uvm_test_top.env.sb [sb] CLOCK #2146 push=1 pop=0 clr=0: tx_cnt=8 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21541000: uvm_test_top.env.sb [sb] CLOCK #2147 push=1 pop=0 clr=0: tx_cnt=9 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21551000: uvm_test_top.env.sb [sb] CLOCK #2148 push=1 pop=0 clr=0: tx_cnt=10 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21561000: uvm_test_top.env.sb [sb] CLOCK #2149 push=1 pop=0 clr=0: tx_cnt=11 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21571000: uvm_test_top.env.sb [sb] CLOCK #2150 push=1 pop=0 clr=0: tx_cnt=12 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21581000: uvm_test_top.env.sb [sb] CLOCK #2151 push=1 pop=0 clr=0: tx_cnt=13 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21591000: uvm_test_top.env.sb [sb] CLOCK #2152 push=1 pop=0 clr=0: tx_cnt=14 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21601000: uvm_test_top.env.sb [sb] CLOCK #2153 push=1 pop=0 clr=0: tx_cnt=15 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21611000: uvm_test_top.env.sb [sb] CLOCK #2154 push=1 pop=0 clr=1: tx_cnt=16 rx_cnt=0 txd=0 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 21651000: uvm_test_top.env.sb [sb] CLOCK #2158 push=0 pop=0 clr=1: tx_cnt=16 rx_cnt=0 txd=0 flags(tx_ovf=1 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 38441000: uvm_test_top.env.sb [sb] RX byte #1: EXPECTED (sent by testbench) 0x55 ACTUAL (decoded from rxd) 0x55 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 38791000: uvm_test_top.env.sb [sb] CLOCK #3872 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=1 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 39601000: uvm_test_top.env.sb [sb] RX byte #2: EXPECTED (sent by testbench) 0x00 ACTUAL (decoded from rxd) 0x00 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 40411000: uvm_test_top.env.sb [sb] RX byte #3: EXPECTED (sent by testbench) 0xff ACTUAL (decoded from rxd) 0xff MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 41381000: uvm_test_top.env.sb [sb] RX byte #4: EXPECTED (sent by testbench) 0x81 ACTUAL (decoded from rxd) 0x81 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 42271000: uvm_test_top.env.sb [sb] RX byte #5: EXPECTED (sent by testbench) 0xc3 ACTUAL (decoded from rxd) 0xc3 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 43661000: uvm_test_top.env.sb [sb] CLOCK #4359 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=4 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 43671000: uvm_test_top.env.sb [sb] CLOCK #4360 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=3 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 43681000: uvm_test_top.env.sb [sb] CLOCK #4361 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=2 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 43691000: uvm_test_top.env.sb [sb] CLOCK #4362 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=1 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 44531000: uvm_test_top.env.sb [sb] RX byte #6: EXPECTED (sent by testbench) 0x60 ACTUAL (decoded from rxd) 0x60 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 45341000: uvm_test_top.env.sb [sb] RX byte #7: EXPECTED (sent by testbench) 0x61 ACTUAL (decoded from rxd) 0x61 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 46151000: uvm_test_top.env.sb [sb] RX byte #8: EXPECTED (sent by testbench) 0x62 ACTUAL (decoded from rxd) 0x62 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 46961000: uvm_test_top.env.sb [sb] RX byte #9: EXPECTED (sent by testbench) 0x63 ACTUAL (decoded from rxd) 0x63 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 47771000: uvm_test_top.env.sb [sb] RX byte #10: EXPECTED (sent by testbench) 0x64 ACTUAL (decoded from rxd) 0x64 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 48581000: uvm_test_top.env.sb [sb] RX byte #11: EXPECTED (sent by testbench) 0x65 ACTUAL (decoded from rxd) 0x65 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 49391000: uvm_test_top.env.sb [sb] RX byte #12: EXPECTED (sent by testbench) 0x66 ACTUAL (decoded from rxd) 0x66 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 50201000: uvm_test_top.env.sb [sb] RX byte #13: EXPECTED (sent by testbench) 0x67 ACTUAL (decoded from rxd) 0x67 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 51011000: uvm_test_top.env.sb [sb] RX byte #14: EXPECTED (sent by testbench) 0x68 ACTUAL (decoded from rxd) 0x68 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 51821000: uvm_test_top.env.sb [sb] RX byte #15: EXPECTED (sent by testbench) 0x69 ACTUAL (decoded from rxd) 0x69 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 52631000: uvm_test_top.env.sb [sb] RX byte #16: EXPECTED (sent by testbench) 0x6a ACTUAL (decoded from rxd) 0x6a MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 53441000: uvm_test_top.env.sb [sb] RX byte #17: EXPECTED (sent by testbench) 0x6b ACTUAL (decoded from rxd) 0x6b MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 54251000: uvm_test_top.env.sb [sb] RX byte #18: EXPECTED (sent by testbench) 0x6c ACTUAL (decoded from rxd) 0x6c MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 55061000: uvm_test_top.env.sb [sb] RX byte #19: EXPECTED (sent by testbench) 0x6d ACTUAL (decoded from rxd) 0x6d MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 55871000: uvm_test_top.env.sb [sb] RX byte #20: EXPECTED (sent by testbench) 0x6e ACTUAL (decoded from rxd) 0x6e MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 56681000: uvm_test_top.env.sb [sb] RX byte #21: EXPECTED (sent by testbench) 0x6f ACTUAL (decoded from rxd) 0x6f MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 57491000: uvm_test_top.env.sb [sb] RX byte #22: EXPECTED (sent by testbench) 0x70 ACTUAL (decoded from rxd) 0x70 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 59921000: uvm_test_top.env.sb [sb] CLOCK #5985 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=16 txd=1 flags(tx_ovf=0 rx_ovf=1 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 59951000: uvm_test_top.env.sb [sb] CLOCK #5988 push=0 pop=0 clr=1: tx_cnt=0 rx_cnt=15 txd=1 flags(tx_ovf=0 rx_ovf=1 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 59991000: uvm_test_top.env.sb [sb] CLOCK #5992 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=15 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60001000: uvm_test_top.env.sb [sb] CLOCK #5993 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=14 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60011000: uvm_test_top.env.sb [sb] CLOCK #5994 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=13 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60021000: uvm_test_top.env.sb [sb] CLOCK #5995 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=12 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60031000: uvm_test_top.env.sb [sb] CLOCK #5996 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=11 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60041000: uvm_test_top.env.sb [sb] CLOCK #5997 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=10 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60051000: uvm_test_top.env.sb [sb] CLOCK #5998 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=9 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60061000: uvm_test_top.env.sb [sb] CLOCK #5999 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=8 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60071000: uvm_test_top.env.sb [sb] CLOCK #6000 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=7 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60081000: uvm_test_top.env.sb [sb] CLOCK #6001 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=6 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60091000: uvm_test_top.env.sb [sb] CLOCK #6002 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=5 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60101000: uvm_test_top.env.sb [sb] CLOCK #6003 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=4 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60111000: uvm_test_top.env.sb [sb] CLOCK #6004 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=3 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60121000: uvm_test_top.env.sb [sb] CLOCK #6005 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=2 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60131000: uvm_test_top.env.sb [sb] CLOCK #6006 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=1 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(102) @ 60141000: uvm_test_top.env.sb [sb] CLOCK #6007 push=0 pop=1 clr=0: tx_cnt=0 rx_cnt=0 txd=1 flags(tx_ovf=0 rx_ovf=0 ferr=0) MATCHED
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 60981000: uvm_test_top.env.sb [sb] RX byte #23: EXPECTED (sent by testbench) 0x90 ACTUAL (decoded from rxd) 0x90 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 61791000: uvm_test_top.env.sb [sb] RX byte #24: EXPECTED (sent by testbench) 0x91 ACTUAL (decoded from rxd) 0x91 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 62601000: uvm_test_top.env.sb [sb] RX byte #25: EXPECTED (sent by testbench) 0x92 ACTUAL (decoded from rxd) 0x92 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 63411000: uvm_test_top.env.sb [sb] RX byte #26: EXPECTED (sent by testbench) 0x93 ACTUAL (decoded from rxd) 0x93 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 64221000: uvm_test_top.env.sb [sb] RX byte #27: EXPECTED (sent by testbench) 0x94 ACTUAL (decoded from rxd) 0x94 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 65031000: uvm_test_top.env.sb [sb] RX byte #28: EXPECTED (sent by testbench) 0x95 ACTUAL (decoded from rxd) 0x95 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 65841000: uvm_test_top.env.sb [sb] RX byte #29: EXPECTED (sent by testbench) 0x96 ACTUAL (decoded from rxd) 0x96 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 66651000: uvm_test_top.env.sb [sb] RX byte #30: EXPECTED (sent by testbench) 0x97 ACTUAL (decoded from rxd) 0x97 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 67461000: uvm_test_top.env.sb [sb] RX byte #31: EXPECTED (sent by testbench) 0x98 ACTUAL (decoded from rxd) 0x98 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 68271000: uvm_test_top.env.sb [sb] RX byte #32: EXPECTED (sent by testbench) 0x99 ACTUAL (decoded from rxd) 0x99 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 69081000: uvm_test_top.env.sb [sb] RX byte #33: EXPECTED (sent by testbench) 0x9a ACTUAL (decoded from rxd) 0x9a MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 69891000: uvm_test_top.env.sb [sb] RX byte #34: EXPECTED (sent by testbench) 0x9b ACTUAL (decoded from rxd) 0x9b MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 70701000: uvm_test_top.env.sb [sb] RX byte #35: EXPECTED (sent by testbench) 0x9c ACTUAL (decoded from rxd) 0x9c MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 71511000: uvm_test_top.env.sb [sb] RX byte #36: EXPECTED (sent by testbench) 0x9d ACTUAL (decoded from rxd) 0x9d MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 72321000: uvm_test_top.env.sb [sb] RX byte #37: EXPECTED (sent by testbench) 0x9e ACTUAL (decoded from rxd) 0x9e MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 73131000: uvm_test_top.env.sb [sb] RX byte #38: EXPECTED (sent by testbench) 0x9f ACTUAL (decoded from rxd) 0x9f MATCHED                         
+# ... [log trimmed for the repository: 1801 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 190841000: uvm_test_top.env.sb [sb] RX byte #156: EXPECTED (sent by testbench) 0x0e ACTUAL (decoded from rxd) 0x0e MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 191651000: uvm_test_top.env.sb [sb] RX byte #157: EXPECTED (sent by testbench) 0x7c ACTUAL (decoded from rxd) 0x7c MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 192541000: uvm_test_top.env.sb [sb] RX byte #158: EXPECTED (sent by testbench) 0x1e ACTUAL (decoded from rxd) 0x1e MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 193351000: uvm_test_top.env.sb [sb] RX byte #159: EXPECTED (sent by testbench) 0x6e ACTUAL (decoded from rxd) 0x6e MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 194161000: uvm_test_top.env.sb [sb] RX byte #160: EXPECTED (sent by testbench) 0xdd ACTUAL (decoded from rxd) 0xdd MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 195211000: uvm_test_top.env.sb [sb] RX byte #161: EXPECTED (sent by testbench) 0x84 ACTUAL (decoded from rxd) 0x84 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 196021000: uvm_test_top.env.sb [sb] RX byte #162: EXPECTED (sent by testbench) 0xfe ACTUAL (decoded from rxd) 0xfe MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 196991000: uvm_test_top.env.sb [sb] RX byte #163: EXPECTED (sent by testbench) 0x7d ACTUAL (decoded from rxd) 0x7d MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 197801000: uvm_test_top.env.sb [sb] RX byte #164: EXPECTED (sent by testbench) 0xf7 ACTUAL (decoded from rxd) 0xf7 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 198611000: uvm_test_top.env.sb [sb] RX byte #165: EXPECTED (sent by testbench) 0x1b ACTUAL (decoded from rxd) 0x1b MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 199421000: uvm_test_top.env.sb [sb] RX byte #166: EXPECTED (sent by testbench) 0x76 ACTUAL (decoded from rxd) 0x76 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 200471000: uvm_test_top.env.sb [sb] RX byte #167: EXPECTED (sent by testbench) 0x74 ACTUAL (decoded from rxd) 0x74 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 201281000: uvm_test_top.env.sb [sb] RX byte #168: EXPECTED (sent by testbench) 0x06 ACTUAL (decoded from rxd) 0x06 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 202091000: uvm_test_top.env.sb [sb] RX byte #169: EXPECTED (sent by testbench) 0x05 ACTUAL (decoded from rxd) 0x05 MATCHED                         
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 202901000: uvm_test_top.env.sb [sb] RX byte #170: EXPECTED (sent by testbench) 0x94 ACTUAL (decoded from rxd) 0x94 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 204601000: uvm_test_top.env.sb [sb] RX byte #171: EXPECTED (sent by testbench) 0x5e ACTUAL (decoded from rxd) 0x5e MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 205411000: uvm_test_top.env.sb [sb] RX byte #172: EXPECTED (sent by testbench) 0x16 ACTUAL (decoded from rxd) 0x16 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 206221000: uvm_test_top.env.sb [sb] RX byte #173: EXPECTED (sent by testbench) 0x41 ACTUAL (decoded from rxd) 0x41 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 207031000: uvm_test_top.env.sb [sb] RX byte #174: EXPECTED (sent by testbench) 0xb5 ACTUAL (decoded from rxd) 0xb5 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 207841000: uvm_test_top.env.sb [sb] RX byte #175: EXPECTED (sent by testbench) 0xf2 ACTUAL (decoded from rxd) 0xf2 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 208651000: uvm_test_top.env.sb [sb] RX byte #176: EXPECTED (sent by testbench) 0xc8 ACTUAL (decoded from rxd) 0xc8 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 210511000: uvm_test_top.env.sb [sb] RX byte #177: EXPECTED (sent by testbench) 0x21 ACTUAL (decoded from rxd) 0x21 MATCHED, FIFO full, byte dropped
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(143) @ 211561000: uvm_test_top.env.sb [sb] RX byte #178: EXPECTED (sent by testbench) 0xe7 ACTUAL (decoded from rxd) 0xe7 MATCHED, FIFO full, byte dropped
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 212271000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/uart_fifo/tb/chk/uf_sb.sv(203) @ 212271000: uvm_test_top.env.sb [sb] summary: clocks_checked=21218 matched=21218 mismatched=0 resets=7 tx_bytes=185 rx_bytes=178 rx_vs_sent_mismatched=0 tx_overflows=643 rx_overflows=10 frame_errors=14 cg_tx=100.0% cg_rx=100.0% cg_pop=100.0% cg_flags=100.0% cg_frame=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO : 1732
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]  1728
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 212271 ns  Iteration: 55  Instance: /top
