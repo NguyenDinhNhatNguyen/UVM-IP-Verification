@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ha_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ha_cfg_pkg(fast)
+# Loading work.ha_tlm_pkg(fast)
+# Loading work.ha_seq_pkg(fast)
+# Loading work.ha_chk_pkg(fast)
+# Loading work.ha_agent_pkg(fast)
+# Loading work.ha_env_pkg(fast)
+# Loading work.ha_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.ha_if(fast)
+# Loading work.ahb2apb(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ha_demo_test...
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 161000: uvm_test_top.env.sb [sb] CLOCK #9 PWDATA: EXPECTED 0x10000000 ACTUAL 0x00000000 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 171000: uvm_test_top.env.sb [sb] CLOCK #10 PWDATA: EXPECTED 0x10000000 ACTUAL 0x00000000 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 171000: uvm_test_top.env.sb [sb] XFER #1 WRITE addr=0x00 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 201000: uvm_test_top.env.sb [sb] CLOCK #13 PWDATA: EXPECTED 0x11010101 ACTUAL 0x10000000 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 211000: uvm_test_top.env.sb [sb] CLOCK #14 PWDATA: EXPECTED 0x11010101 ACTUAL 0x10000000 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 211000: uvm_test_top.env.sb [sb] XFER #2 WRITE addr=0x04 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 241000: uvm_test_top.env.sb [sb] CLOCK #17 PWDATA: EXPECTED 0x12020202 ACTUAL 0x11010101 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 251000: uvm_test_top.env.sb [sb] CLOCK #18 PWDATA: EXPECTED 0x12020202 ACTUAL 0x11010101 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 251000: uvm_test_top.env.sb [sb] XFER #3 WRITE addr=0x08 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 281000: uvm_test_top.env.sb [sb] CLOCK #21 PWDATA: EXPECTED 0x13030303 ACTUAL 0x12020202 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 291000: uvm_test_top.env.sb [sb] CLOCK #22 PWDATA: EXPECTED 0x13030303 ACTUAL 0x12020202 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 291000: uvm_test_top.env.sb [sb] XFER #4 WRITE addr=0x0c access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 321000: uvm_test_top.env.sb [sb] CLOCK #25 PWDATA: EXPECTED 0x14040404 ACTUAL 0x13030303 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 331000: uvm_test_top.env.sb [sb] CLOCK #26 PWDATA: EXPECTED 0x14040404 ACTUAL 0x13030303 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 331000: uvm_test_top.env.sb [sb] XFER #5 WRITE addr=0x10 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 361000: uvm_test_top.env.sb [sb] CLOCK #29 PWDATA: EXPECTED 0x15050505 ACTUAL 0x14040404 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 371000: uvm_test_top.env.sb [sb] CLOCK #30 PWDATA: EXPECTED 0x15050505 ACTUAL 0x14040404 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 371000: uvm_test_top.env.sb [sb] XFER #6 WRITE addr=0x14 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 401000: uvm_test_top.env.sb [sb] CLOCK #33 PWDATA: EXPECTED 0x16060606 ACTUAL 0x15050505 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 411000: uvm_test_top.env.sb [sb] CLOCK #34 PWDATA: EXPECTED 0x16060606 ACTUAL 0x15050505 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 411000: uvm_test_top.env.sb [sb] XFER #7 WRITE addr=0x18 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 441000: uvm_test_top.env.sb [sb] CLOCK #37 PWDATA: EXPECTED 0x17070707 ACTUAL 0x16060606 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 451000: uvm_test_top.env.sb [sb] CLOCK #38 PWDATA: EXPECTED 0x17070707 ACTUAL 0x16060606 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 451000: uvm_test_top.env.sb [sb] XFER #8 WRITE addr=0x1c access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 481000: uvm_test_top.env.sb [sb] CLOCK #41 PWDATA: EXPECTED 0x18080808 ACTUAL 0x17070707 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 491000: uvm_test_top.env.sb [sb] CLOCK #42 PWDATA: EXPECTED 0x18080808 ACTUAL 0x17070707 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 491000: uvm_test_top.env.sb [sb] XFER #9 WRITE addr=0x20 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 521000: uvm_test_top.env.sb [sb] CLOCK #45 PWDATA: EXPECTED 0x19090909 ACTUAL 0x18080808 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 531000: uvm_test_top.env.sb [sb] CLOCK #46 PWDATA: EXPECTED 0x19090909 ACTUAL 0x18080808 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 531000: uvm_test_top.env.sb [sb] XFER #10 WRITE addr=0x24 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 561000: uvm_test_top.env.sb [sb] CLOCK #49 PWDATA: EXPECTED 0x1a0a0a0a ACTUAL 0x19090909 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 571000: uvm_test_top.env.sb [sb] CLOCK #50 PWDATA: EXPECTED 0x1a0a0a0a ACTUAL 0x19090909 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 571000: uvm_test_top.env.sb [sb] XFER #11 WRITE addr=0x28 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 601000: uvm_test_top.env.sb [sb] CLOCK #53 PWDATA: EXPECTED 0x1b0b0b0b ACTUAL 0x1a0a0a0a (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 611000: uvm_test_top.env.sb [sb] CLOCK #54 PWDATA: EXPECTED 0x1b0b0b0b ACTUAL 0x1a0a0a0a (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 611000: uvm_test_top.env.sb [sb] XFER #12 WRITE addr=0x2c access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 641000: uvm_test_top.env.sb [sb] CLOCK #57 PWDATA: EXPECTED 0x1c0c0c0c ACTUAL 0x1b0b0b0b (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 651000: uvm_test_top.env.sb [sb] CLOCK #58 PWDATA: EXPECTED 0x1c0c0c0c ACTUAL 0x1b0b0b0b (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 651000: uvm_test_top.env.sb [sb] XFER #13 WRITE addr=0x30 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 681000: uvm_test_top.env.sb [sb] CLOCK #61 PWDATA: EXPECTED 0x1d0d0d0d ACTUAL 0x1c0c0c0c (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 691000: uvm_test_top.env.sb [sb] CLOCK #62 PWDATA: EXPECTED 0x1d0d0d0d ACTUAL 0x1c0c0c0c (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 691000: uvm_test_top.env.sb [sb] XFER #14 WRITE addr=0x34 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 721000: uvm_test_top.env.sb [sb] CLOCK #65 PWDATA: EXPECTED 0x1e0e0e0e ACTUAL 0x1d0d0d0d (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 731000: uvm_test_top.env.sb [sb] CLOCK #66 PWDATA: EXPECTED 0x1e0e0e0e ACTUAL 0x1d0d0d0d (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 731000: uvm_test_top.env.sb [sb] XFER #15 WRITE addr=0x38 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 761000: uvm_test_top.env.sb [sb] CLOCK #69 PWDATA: EXPECTED 0x1f0f0f0f ACTUAL 0x1e0e0e0e (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 771000: uvm_test_top.env.sb [sb] CLOCK #70 PWDATA: EXPECTED 0x1f0f0f0f ACTUAL 0x1e0e0e0e (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 771000: uvm_test_top.env.sb [sb] XFER #16 WRITE addr=0x3c access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 811000: uvm_test_top.env.sb [sb] READ  addr=0x00: end to end EXPECTED=0x10000000 ACTUAL PRDATA=0x00000000 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 811000: uvm_test_top.env.sb [sb] XFER #17 READ  addr=0x00 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 821000: uvm_test_top.env.sb [sb] READ  addr=0x00: EXPECTED HRDATA=0x00000000 ACTUAL HRDATA=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 851000: uvm_test_top.env.sb [sb] READ  addr=0x04: end to end EXPECTED=0x11010101 ACTUAL PRDATA=0x10000000 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 851000: uvm_test_top.env.sb [sb] XFER #18 READ  addr=0x04 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 861000: uvm_test_top.env.sb [sb] READ  addr=0x04: EXPECTED HRDATA=0x10000000 ACTUAL HRDATA=0x10000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 891000: uvm_test_top.env.sb [sb] READ  addr=0x08: end to end EXPECTED=0x12020202 ACTUAL PRDATA=0x11010101 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 891000: uvm_test_top.env.sb [sb] XFER #19 READ  addr=0x08 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 901000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED HRDATA=0x11010101 ACTUAL HRDATA=0x11010101 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 931000: uvm_test_top.env.sb [sb] READ  addr=0x0c: end to end EXPECTED=0x13030303 ACTUAL PRDATA=0x12020202 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 931000: uvm_test_top.env.sb [sb] XFER #20 READ  addr=0x0c access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 941000: uvm_test_top.env.sb [sb] READ  addr=0x0c: EXPECTED HRDATA=0x12020202 ACTUAL HRDATA=0x12020202 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 971000: uvm_test_top.env.sb [sb] READ  addr=0x10: end to end EXPECTED=0x14040404 ACTUAL PRDATA=0x13030303 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 971000: uvm_test_top.env.sb [sb] XFER #21 READ  addr=0x10 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 981000: uvm_test_top.env.sb [sb] READ  addr=0x10: EXPECTED HRDATA=0x13030303 ACTUAL HRDATA=0x13030303 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1011000: uvm_test_top.env.sb [sb] READ  addr=0x14: end to end EXPECTED=0x15050505 ACTUAL PRDATA=0x14040404 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1011000: uvm_test_top.env.sb [sb] XFER #22 READ  addr=0x14 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1021000: uvm_test_top.env.sb [sb] READ  addr=0x14: EXPECTED HRDATA=0x14040404 ACTUAL HRDATA=0x14040404 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1051000: uvm_test_top.env.sb [sb] READ  addr=0x18: end to end EXPECTED=0x16060606 ACTUAL PRDATA=0x15050505 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1051000: uvm_test_top.env.sb [sb] XFER #23 READ  addr=0x18 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1061000: uvm_test_top.env.sb [sb] READ  addr=0x18: EXPECTED HRDATA=0x15050505 ACTUAL HRDATA=0x15050505 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1091000: uvm_test_top.env.sb [sb] READ  addr=0x1c: end to end EXPECTED=0x17070707 ACTUAL PRDATA=0x16060606 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1091000: uvm_test_top.env.sb [sb] XFER #24 READ  addr=0x1c access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1101000: uvm_test_top.env.sb [sb] READ  addr=0x1c: EXPECTED HRDATA=0x16060606 ACTUAL HRDATA=0x16060606 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1131000: uvm_test_top.env.sb [sb] READ  addr=0x20: end to end EXPECTED=0x18080808 ACTUAL PRDATA=0x17070707 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1131000: uvm_test_top.env.sb [sb] XFER #25 READ  addr=0x20 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1141000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED HRDATA=0x17070707 ACTUAL HRDATA=0x17070707 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1171000: uvm_test_top.env.sb [sb] READ  addr=0x24: end to end EXPECTED=0x19090909 ACTUAL PRDATA=0x18080808 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1171000: uvm_test_top.env.sb [sb] XFER #26 READ  addr=0x24 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1181000: uvm_test_top.env.sb [sb] READ  addr=0x24: EXPECTED HRDATA=0x18080808 ACTUAL HRDATA=0x18080808 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1211000: uvm_test_top.env.sb [sb] READ  addr=0x28: end to end EXPECTED=0x1a0a0a0a ACTUAL PRDATA=0x19090909 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1211000: uvm_test_top.env.sb [sb] XFER #27 READ  addr=0x28 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1221000: uvm_test_top.env.sb [sb] READ  addr=0x28: EXPECTED HRDATA=0x19090909 ACTUAL HRDATA=0x19090909 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1251000: uvm_test_top.env.sb [sb] READ  addr=0x2c: end to end EXPECTED=0x1b0b0b0b ACTUAL PRDATA=0x1a0a0a0a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1251000: uvm_test_top.env.sb [sb] XFER #28 READ  addr=0x2c access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1261000: uvm_test_top.env.sb [sb] READ  addr=0x2c: EXPECTED HRDATA=0x1a0a0a0a ACTUAL HRDATA=0x1a0a0a0a MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1291000: uvm_test_top.env.sb [sb] READ  addr=0x30: end to end EXPECTED=0x1c0c0c0c ACTUAL PRDATA=0x1b0b0b0b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1291000: uvm_test_top.env.sb [sb] XFER #29 READ  addr=0x30 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1301000: uvm_test_top.env.sb [sb] READ  addr=0x30: EXPECTED HRDATA=0x1b0b0b0b ACTUAL HRDATA=0x1b0b0b0b MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1331000: uvm_test_top.env.sb [sb] READ  addr=0x34: end to end EXPECTED=0x1d0d0d0d ACTUAL PRDATA=0x1c0c0c0c MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1331000: uvm_test_top.env.sb [sb] XFER #30 READ  addr=0x34 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1341000: uvm_test_top.env.sb [sb] READ  addr=0x34: EXPECTED HRDATA=0x1c0c0c0c ACTUAL HRDATA=0x1c0c0c0c MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1371000: uvm_test_top.env.sb [sb] READ  addr=0x38: end to end EXPECTED=0x1e0e0e0e ACTUAL PRDATA=0x1d0d0d0d MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1371000: uvm_test_top.env.sb [sb] XFER #31 READ  addr=0x38 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1381000: uvm_test_top.env.sb [sb] READ  addr=0x38: EXPECTED HRDATA=0x1d0d0d0d ACTUAL HRDATA=0x1d0d0d0d MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1411000: uvm_test_top.env.sb [sb] READ  addr=0x3c: end to end EXPECTED=0x1f0f0f0f ACTUAL PRDATA=0x1e0e0e0e MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1411000: uvm_test_top.env.sb [sb] XFER #32 READ  addr=0x3c access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1421000: uvm_test_top.env.sb [sb] READ  addr=0x3c: EXPECTED HRDATA=0x1e0e0e0e ACTUAL HRDATA=0x1e0e0e0e MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1441000: uvm_test_top.env.sb [sb] CLOCK #137 PWDATA: EXPECTED 0xa0000000 ACTUAL 0x1f0f0f0f (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1451000: uvm_test_top.env.sb [sb] CLOCK #138 PWDATA: EXPECTED 0xa0000000 ACTUAL 0x1f0f0f0f (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1451000: uvm_test_top.env.sb [sb] XFER #33 WRITE addr=0x08 access_clocks=1  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1491000: uvm_test_top.env.sb [sb] READ  addr=0x08: end to end EXPECTED=0xa0000000 ACTUAL PRDATA=0x1f0f0f0f MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1491000: uvm_test_top.env.sb [sb] XFER #34 READ  addr=0x08 access_clocks=1  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1501000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED HRDATA=0x1f0f0f0f ACTUAL HRDATA=0x1f0f0f0f MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1521000: uvm_test_top.env.sb [sb] CLOCK #145 PWDATA: EXPECTED 0xa0000001 ACTUAL 0xa0000000 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1531000: uvm_test_top.env.sb [sb] CLOCK #146 PWDATA: EXPECTED 0xa0000001 ACTUAL 0xa0000000 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1541000: uvm_test_top.env.sb [sb] CLOCK #147 PWDATA: EXPECTED 0xa0000001 ACTUAL 0xa0000000 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1541000: uvm_test_top.env.sb [sb] XFER #35 WRITE addr=0x08 access_clocks=2  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1591000: uvm_test_top.env.sb [sb] READ  addr=0x08: end to end EXPECTED=0xa0000001 ACTUAL PRDATA=0xa0000000 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1591000: uvm_test_top.env.sb [sb] XFER #36 READ  addr=0x08 access_clocks=2  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1601000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED HRDATA=0xa0000000 ACTUAL HRDATA=0xa0000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1621000: uvm_test_top.env.sb [sb] CLOCK #155 PWDATA: EXPECTED 0xa0000002 ACTUAL 0xa0000001 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1631000: uvm_test_top.env.sb [sb] CLOCK #156 PWDATA: EXPECTED 0xa0000002 ACTUAL 0xa0000001 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1641000: uvm_test_top.env.sb [sb] CLOCK #157 PWDATA: EXPECTED 0xa0000002 ACTUAL 0xa0000001 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1651000: uvm_test_top.env.sb [sb] CLOCK #158 PWDATA: EXPECTED 0xa0000002 ACTUAL 0xa0000001 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1651000: uvm_test_top.env.sb [sb] XFER #37 WRITE addr=0x08 access_clocks=3  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1711000: uvm_test_top.env.sb [sb] READ  addr=0x08: end to end EXPECTED=0xa0000002 ACTUAL PRDATA=0xa0000001 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1711000: uvm_test_top.env.sb [sb] XFER #38 READ  addr=0x08 access_clocks=3  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1721000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED HRDATA=0xa0000001 ACTUAL HRDATA=0xa0000001 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1741000: uvm_test_top.env.sb [sb] CLOCK #167 PWDATA: EXPECTED 0xa0000003 ACTUAL 0xa0000002 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1751000: uvm_test_top.env.sb [sb] CLOCK #168 PWDATA: EXPECTED 0xa0000003 ACTUAL 0xa0000002 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1761000: uvm_test_top.env.sb [sb] CLOCK #169 PWDATA: EXPECTED 0xa0000003 ACTUAL 0xa0000002 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1771000: uvm_test_top.env.sb [sb] CLOCK #170 PWDATA: EXPECTED 0xa0000003 ACTUAL 0xa0000002 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1781000: uvm_test_top.env.sb [sb] CLOCK #171 PWDATA: EXPECTED 0xa0000003 ACTUAL 0xa0000002 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1781000: uvm_test_top.env.sb [sb] XFER #39 WRITE addr=0x08 access_clocks=4  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 1851000: uvm_test_top.env.sb [sb] READ  addr=0x08: end to end EXPECTED=0xa0000003 ACTUAL PRDATA=0xa0000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1851000: uvm_test_top.env.sb [sb] XFER #40 READ  addr=0x08 access_clocks=4  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 1861000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED HRDATA=0xa0000002 ACTUAL HRDATA=0xa0000002 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1881000: uvm_test_top.env.sb [sb] CLOCK #181 PWDATA: EXPECTED 0xa0000004 ACTUAL 0xa0000003 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1891000: uvm_test_top.env.sb [sb] CLOCK #182 PWDATA: EXPECTED 0xa0000004 ACTUAL 0xa0000003 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1901000: uvm_test_top.env.sb [sb] CLOCK #183 PWDATA: EXPECTED 0xa0000004 ACTUAL 0xa0000003 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1911000: uvm_test_top.env.sb [sb] CLOCK #184 PWDATA: EXPECTED 0xa0000004 ACTUAL 0xa0000003 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1921000: uvm_test_top.env.sb [sb] CLOCK #185 PWDATA: EXPECTED 0xa0000004 ACTUAL 0xa0000003 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 1931000: uvm_test_top.env.sb [sb] CLOCK #186 PWDATA: EXPECTED 0xa0000004 ACTUAL 0xa0000003 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 1931000: uvm_test_top.env.sb [sb] XFER #41 WRITE addr=0x08 access_clocks=5  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 2011000: uvm_test_top.env.sb [sb] READ  addr=0x08: end to end EXPECTED=0xa0000004 ACTUAL PRDATA=0xa0000003 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 2011000: uvm_test_top.env.sb [sb] XFER #42 READ  addr=0x08 access_clocks=5  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 2021000: uvm_test_top.env.sb [sb] READ  addr=0x08: EXPECTED HRDATA=0xa0000003 ACTUAL HRDATA=0xa0000003 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2041000: uvm_test_top.env.sb [sb] CLOCK #197 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2051000: uvm_test_top.env.sb [sb] CLOCK #198 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2061000: uvm_test_top.env.sb [sb] CLOCK #199 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2071000: uvm_test_top.env.sb [sb] CLOCK #200 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2081000: uvm_test_top.env.sb [sb] CLOCK #201 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2091000: uvm_test_top.env.sb [sb] CLOCK #202 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 2101000: uvm_test_top.env.sb [sb] CLOCK #203 PWDATA: EXPECTED 0xa0000005 ACTUAL 0xa0000004 (state M_ACCESS)
+# ... [log trimmed for the repository: 1218 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 16941000: uvm_test_top.env.sb [sb] READ  addr=0x18: end to end EXPECTED=0x26bc976a ACTUAL PRDATA=0x98b37c5a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 16941000: uvm_test_top.env.sb [sb] XFER #301 READ  addr=0x18 access_clocks=2  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 16951000: uvm_test_top.env.sb [sb] READ  addr=0x18: EXPECTED HRDATA=0x98b37c5a ACTUAL HRDATA=0x98b37c5a MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 16961000: uvm_test_top.env.sb [sb] CLOCK #1689 PWDATA: EXPECTED 0xca6587d4 ACTUAL 0x21ce7466 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 16971000: uvm_test_top.env.sb [sb] CLOCK #1690 PWDATA: EXPECTED 0xca6587d4 ACTUAL 0x21ce7466 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 16971000: uvm_test_top.env.sb [sb] XFER #302 WRITE addr=0x78 access_clocks=1 ERROR
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 17061000: uvm_test_top.env.sb [sb] READ  addr=0x18: end to end EXPECTED=0x26bc976a ACTUAL PRDATA=0x98b37c5a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 17061000: uvm_test_top.env.sb [sb] XFER #303 READ  addr=0x18 access_clocks=5  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 17071000: uvm_test_top.env.sb [sb] READ  addr=0x18: EXPECTED HRDATA=0x98b37c5a ACTUAL HRDATA=0x98b37c5a MATCHED
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17081000: uvm_test_top.env.sb [sb] CLOCK #1701 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_SETUP)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17091000: uvm_test_top.env.sb [sb] CLOCK #1702 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17101000: uvm_test_top.env.sb [sb] CLOCK #1703 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17111000: uvm_test_top.env.sb [sb] CLOCK #1704 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17121000: uvm_test_top.env.sb [sb] CLOCK #1705 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17131000: uvm_test_top.env.sb [sb] CLOCK #1706 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17141000: uvm_test_top.env.sb [sb] CLOCK #1707 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17151000: uvm_test_top.env.sb [sb] CLOCK #1708 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17161000: uvm_test_top.env.sb [sb] CLOCK #1709 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(51) @ 17171000: uvm_test_top.env.sb [sb] CLOCK #1710 PWDATA: EXPECTED 0x7aa649a2 ACTUAL 0xca6587d4 (state M_ACCESS)
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 17171000: uvm_test_top.env.sb [sb] XFER #304 WRITE addr=0x08 access_clocks=9  OKAY
+# UVM_ERROR D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(139) @ 17271000: uvm_test_top.env.sb [sb] READ  addr=0x20: end to end EXPECTED=0xb1a91068 ACTUAL PRDATA=0x3a8a3fd0 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(142) @ 17271000: uvm_test_top.env.sb [sb] XFER #305 READ  addr=0x20 access_clocks=8  OKAY
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(89) @ 17281000: uvm_test_top.env.sb [sb] READ  addr=0x20: EXPECTED HRDATA=0x3a8a3fd0 ACTUAL HRDATA=0x3a8a3fd0 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 17581000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/ahb2apb/tb/chk/ha_sb.sv(153) @ 17581000: uvm_test_top.env.sb [sb] summary: clocks=1751 transfers=305 writes=144 reads=161 errors=44 back_to_back=171 ignored_not_selected=28 reads_ok=147 reads_bad=0 pin_errors=545 cg_xfer=100.0% cg_err=100.0% cg_ahb=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  457
+# UVM_WARNING :    0
+# UVM_ERROR :  692
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]  1145
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 17581 ns  Iteration: 55  Instance: /top
