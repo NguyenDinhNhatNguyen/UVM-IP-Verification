@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=bs_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.bs_cfg_pkg(fast)
+# Loading work.bs_tlm_pkg(fast)
+# Loading work.bs_seq_pkg(fast)
+# Loading work.bs_chk_pkg(fast)
+# Loading work.bs_agent_pkg(fast)
+# Loading work.bs_env_pkg(fast)
+# Loading work.bs_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.bs_if(fast)
+# Loading work.barrel_shifter(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test bs_demo_test...
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 161000: uvm_test_top.env.sb [sb] RESULT #1 mode=0 amt=0 data=0x80000001: EXPECTED res=0x80000001 z=0  ACTUAL res=0x80000001 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 171000: uvm_test_top.env.sb [sb] RESULT #2 mode=0 amt=1 data=0x80000001: EXPECTED res=0x00000002 z=0  ACTUAL res=0x00000002 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 181000: uvm_test_top.env.sb [sb] RESULT #3 mode=0 amt=2 data=0x80000001: EXPECTED res=0x00000004 z=0  ACTUAL res=0x00000004 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 191000: uvm_test_top.env.sb [sb] RESULT #4 mode=0 amt=3 data=0x80000001: EXPECTED res=0x00000008 z=0  ACTUAL res=0x00000008 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 201000: uvm_test_top.env.sb [sb] RESULT #5 mode=0 amt=4 data=0x80000001: EXPECTED res=0x00000010 z=0  ACTUAL res=0x00000010 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 211000: uvm_test_top.env.sb [sb] RESULT #6 mode=0 amt=5 data=0x80000001: EXPECTED res=0x00000020 z=0  ACTUAL res=0x00000020 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 221000: uvm_test_top.env.sb [sb] RESULT #7 mode=0 amt=6 data=0x80000001: EXPECTED res=0x00000040 z=0  ACTUAL res=0x00000040 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 231000: uvm_test_top.env.sb [sb] RESULT #8 mode=0 amt=7 data=0x80000001: EXPECTED res=0x00000080 z=0  ACTUAL res=0x00000080 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 241000: uvm_test_top.env.sb [sb] RESULT #9 mode=0 amt=8 data=0x80000001: EXPECTED res=0x00000100 z=0  ACTUAL res=0x00000100 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 251000: uvm_test_top.env.sb [sb] RESULT #10 mode=0 amt=9 data=0x80000001: EXPECTED res=0x00000200 z=0  ACTUAL res=0x00000200 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 261000: uvm_test_top.env.sb [sb] RESULT #11 mode=0 amt=10 data=0x80000001: EXPECTED res=0x00000400 z=0  ACTUAL res=0x00000400 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 271000: uvm_test_top.env.sb [sb] RESULT #12 mode=0 amt=11 data=0x80000001: EXPECTED res=0x00000800 z=0  ACTUAL res=0x00000800 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 281000: uvm_test_top.env.sb [sb] RESULT #13 mode=0 amt=12 data=0x80000001: EXPECTED res=0x00001000 z=0  ACTUAL res=0x00001000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 291000: uvm_test_top.env.sb [sb] RESULT #14 mode=0 amt=13 data=0x80000001: EXPECTED res=0x00002000 z=0  ACTUAL res=0x00002000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 301000: uvm_test_top.env.sb [sb] RESULT #15 mode=0 amt=14 data=0x80000001: EXPECTED res=0x00004000 z=0  ACTUAL res=0x00004000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 311000: uvm_test_top.env.sb [sb] RESULT #16 mode=0 amt=15 data=0x80000001: EXPECTED res=0x00008000 z=0  ACTUAL res=0x00008000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 321000: uvm_test_top.env.sb [sb] RESULT #17 mode=0 amt=16 data=0x80000001: EXPECTED res=0x00010000 z=0  ACTUAL res=0x00010000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 331000: uvm_test_top.env.sb [sb] RESULT #18 mode=0 amt=17 data=0x80000001: EXPECTED res=0x00020000 z=0  ACTUAL res=0x00020000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 341000: uvm_test_top.env.sb [sb] RESULT #19 mode=0 amt=18 data=0x80000001: EXPECTED res=0x00040000 z=0  ACTUAL res=0x00040000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 351000: uvm_test_top.env.sb [sb] RESULT #20 mode=0 amt=19 data=0x80000001: EXPECTED res=0x00080000 z=0  ACTUAL res=0x00080000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 361000: uvm_test_top.env.sb [sb] RESULT #21 mode=0 amt=20 data=0x80000001: EXPECTED res=0x00100000 z=0  ACTUAL res=0x00100000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 371000: uvm_test_top.env.sb [sb] RESULT #22 mode=0 amt=21 data=0x80000001: EXPECTED res=0x00200000 z=0  ACTUAL res=0x00200000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 381000: uvm_test_top.env.sb [sb] RESULT #23 mode=0 amt=22 data=0x80000001: EXPECTED res=0x00400000 z=0  ACTUAL res=0x00400000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 391000: uvm_test_top.env.sb [sb] RESULT #24 mode=0 amt=23 data=0x80000001: EXPECTED res=0x00800000 z=0  ACTUAL res=0x00800000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 401000: uvm_test_top.env.sb [sb] RESULT #25 mode=0 amt=24 data=0x80000001: EXPECTED res=0x01000000 z=0  ACTUAL res=0x01000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 411000: uvm_test_top.env.sb [sb] RESULT #26 mode=0 amt=25 data=0x80000001: EXPECTED res=0x02000000 z=0  ACTUAL res=0x02000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 421000: uvm_test_top.env.sb [sb] RESULT #27 mode=0 amt=26 data=0x80000001: EXPECTED res=0x04000000 z=0  ACTUAL res=0x04000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 431000: uvm_test_top.env.sb [sb] RESULT #28 mode=0 amt=27 data=0x80000001: EXPECTED res=0x08000000 z=0  ACTUAL res=0x08000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 441000: uvm_test_top.env.sb [sb] RESULT #29 mode=0 amt=28 data=0x80000001: EXPECTED res=0x10000000 z=0  ACTUAL res=0x10000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 451000: uvm_test_top.env.sb [sb] RESULT #30 mode=0 amt=29 data=0x80000001: EXPECTED res=0x20000000 z=0  ACTUAL res=0x20000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 461000: uvm_test_top.env.sb [sb] RESULT #31 mode=0 amt=30 data=0x80000001: EXPECTED res=0x40000000 z=0  ACTUAL res=0x40000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 471000: uvm_test_top.env.sb [sb] RESULT #32 mode=0 amt=31 data=0x80000001: EXPECTED res=0x80000000 z=0  ACTUAL res=0x80000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 481000: uvm_test_top.env.sb [sb] RESULT #33 mode=0 amt=0 data=0xffffffff: EXPECTED res=0xffffffff z=0  ACTUAL res=0xffffffff z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 491000: uvm_test_top.env.sb [sb] RESULT #34 mode=0 amt=1 data=0xffffffff: EXPECTED res=0xfffffffe z=0  ACTUAL res=0xfffffffe z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 501000: uvm_test_top.env.sb [sb] RESULT #35 mode=0 amt=2 data=0xffffffff: EXPECTED res=0xfffffffc z=0  ACTUAL res=0xfffffffc z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 511000: uvm_test_top.env.sb [sb] RESULT #36 mode=0 amt=3 data=0xffffffff: EXPECTED res=0xfffffff8 z=0  ACTUAL res=0xfffffff8 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 521000: uvm_test_top.env.sb [sb] RESULT #37 mode=0 amt=4 data=0xffffffff: EXPECTED res=0xfffffff0 z=0  ACTUAL res=0xfffffff0 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 531000: uvm_test_top.env.sb [sb] RESULT #38 mode=0 amt=5 data=0xffffffff: EXPECTED res=0xffffffe0 z=0  ACTUAL res=0xffffffe0 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 541000: uvm_test_top.env.sb [sb] RESULT #39 mode=0 amt=6 data=0xffffffff: EXPECTED res=0xffffffc0 z=0  ACTUAL res=0xffffffc0 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 551000: uvm_test_top.env.sb [sb] RESULT #40 mode=0 amt=7 data=0xffffffff: EXPECTED res=0xffffff80 z=0  ACTUAL res=0xffffff80 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 561000: uvm_test_top.env.sb [sb] RESULT #41 mode=0 amt=8 data=0xffffffff: EXPECTED res=0xffffff00 z=0  ACTUAL res=0xffffff00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 571000: uvm_test_top.env.sb [sb] RESULT #42 mode=0 amt=9 data=0xffffffff: EXPECTED res=0xfffffe00 z=0  ACTUAL res=0xfffffe00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 581000: uvm_test_top.env.sb [sb] RESULT #43 mode=0 amt=10 data=0xffffffff: EXPECTED res=0xfffffc00 z=0  ACTUAL res=0xfffffc00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 591000: uvm_test_top.env.sb [sb] RESULT #44 mode=0 amt=11 data=0xffffffff: EXPECTED res=0xfffff800 z=0  ACTUAL res=0xfffff800 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 601000: uvm_test_top.env.sb [sb] RESULT #45 mode=0 amt=12 data=0xffffffff: EXPECTED res=0xfffff000 z=0  ACTUAL res=0xfffff000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 611000: uvm_test_top.env.sb [sb] RESULT #46 mode=0 amt=13 data=0xffffffff: EXPECTED res=0xffffe000 z=0  ACTUAL res=0xffffe000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 621000: uvm_test_top.env.sb [sb] RESULT #47 mode=0 amt=14 data=0xffffffff: EXPECTED res=0xffffc000 z=0  ACTUAL res=0xffffc000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 631000: uvm_test_top.env.sb [sb] RESULT #48 mode=0 amt=15 data=0xffffffff: EXPECTED res=0xffff8000 z=0  ACTUAL res=0xffff8000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 641000: uvm_test_top.env.sb [sb] RESULT #49 mode=0 amt=16 data=0xffffffff: EXPECTED res=0xffff0000 z=0  ACTUAL res=0xffff0000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 651000: uvm_test_top.env.sb [sb] RESULT #50 mode=0 amt=17 data=0xffffffff: EXPECTED res=0xfffe0000 z=0  ACTUAL res=0xfffe0000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 661000: uvm_test_top.env.sb [sb] RESULT #51 mode=0 amt=18 data=0xffffffff: EXPECTED res=0xfffc0000 z=0  ACTUAL res=0xfffc0000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 671000: uvm_test_top.env.sb [sb] RESULT #52 mode=0 amt=19 data=0xffffffff: EXPECTED res=0xfff80000 z=0  ACTUAL res=0xfff80000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 681000: uvm_test_top.env.sb [sb] RESULT #53 mode=0 amt=20 data=0xffffffff: EXPECTED res=0xfff00000 z=0  ACTUAL res=0xfff00000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 691000: uvm_test_top.env.sb [sb] RESULT #54 mode=0 amt=21 data=0xffffffff: EXPECTED res=0xffe00000 z=0  ACTUAL res=0xffe00000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 701000: uvm_test_top.env.sb [sb] RESULT #55 mode=0 amt=22 data=0xffffffff: EXPECTED res=0xffc00000 z=0  ACTUAL res=0xffc00000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 711000: uvm_test_top.env.sb [sb] RESULT #56 mode=0 amt=23 data=0xffffffff: EXPECTED res=0xff800000 z=0  ACTUAL res=0xff800000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 721000: uvm_test_top.env.sb [sb] RESULT #57 mode=0 amt=24 data=0xffffffff: EXPECTED res=0xff000000 z=0  ACTUAL res=0xff000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 731000: uvm_test_top.env.sb [sb] RESULT #58 mode=0 amt=25 data=0xffffffff: EXPECTED res=0xfe000000 z=0  ACTUAL res=0xfe000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 741000: uvm_test_top.env.sb [sb] RESULT #59 mode=0 amt=26 data=0xffffffff: EXPECTED res=0xfc000000 z=0  ACTUAL res=0xfc000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 751000: uvm_test_top.env.sb [sb] RESULT #60 mode=0 amt=27 data=0xffffffff: EXPECTED res=0xf8000000 z=0  ACTUAL res=0xf8000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 761000: uvm_test_top.env.sb [sb] RESULT #61 mode=0 amt=28 data=0xffffffff: EXPECTED res=0xf0000000 z=0  ACTUAL res=0xf0000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 771000: uvm_test_top.env.sb [sb] RESULT #62 mode=0 amt=29 data=0xffffffff: EXPECTED res=0xe0000000 z=0  ACTUAL res=0xe0000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 781000: uvm_test_top.env.sb [sb] RESULT #63 mode=0 amt=30 data=0xffffffff: EXPECTED res=0xc0000000 z=0  ACTUAL res=0xc0000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 791000: uvm_test_top.env.sb [sb] RESULT #64 mode=0 amt=31 data=0xffffffff: EXPECTED res=0x80000000 z=0  ACTUAL res=0x80000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 801000: uvm_test_top.env.sb [sb] RESULT #65 mode=0 amt=0 data=0x00000001: EXPECTED res=0x00000001 z=0  ACTUAL res=0x00000001 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 811000: uvm_test_top.env.sb [sb] RESULT #66 mode=0 amt=1 data=0x00000001: EXPECTED res=0x00000002 z=0  ACTUAL res=0x00000002 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 821000: uvm_test_top.env.sb [sb] RESULT #67 mode=0 amt=2 data=0x00000001: EXPECTED res=0x00000004 z=0  ACTUAL res=0x00000004 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 831000: uvm_test_top.env.sb [sb] RESULT #68 mode=0 amt=3 data=0x00000001: EXPECTED res=0x00000008 z=0  ACTUAL res=0x00000008 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 841000: uvm_test_top.env.sb [sb] RESULT #69 mode=0 amt=4 data=0x00000001: EXPECTED res=0x00000010 z=0  ACTUAL res=0x00000010 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 851000: uvm_test_top.env.sb [sb] RESULT #70 mode=0 amt=5 data=0x00000001: EXPECTED res=0x00000020 z=0  ACTUAL res=0x00000020 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 861000: uvm_test_top.env.sb [sb] RESULT #71 mode=0 amt=6 data=0x00000001: EXPECTED res=0x00000040 z=0  ACTUAL res=0x00000040 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 871000: uvm_test_top.env.sb [sb] RESULT #72 mode=0 amt=7 data=0x00000001: EXPECTED res=0x00000080 z=0  ACTUAL res=0x00000080 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 881000: uvm_test_top.env.sb [sb] RESULT #73 mode=0 amt=8 data=0x00000001: EXPECTED res=0x00000100 z=0  ACTUAL res=0x00000100 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 891000: uvm_test_top.env.sb [sb] RESULT #74 mode=0 amt=9 data=0x00000001: EXPECTED res=0x00000200 z=0  ACTUAL res=0x00000200 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 901000: uvm_test_top.env.sb [sb] RESULT #75 mode=0 amt=10 data=0x00000001: EXPECTED res=0x00000400 z=0  ACTUAL res=0x00000400 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 911000: uvm_test_top.env.sb [sb] RESULT #76 mode=0 amt=11 data=0x00000001: EXPECTED res=0x00000800 z=0  ACTUAL res=0x00000800 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 921000: uvm_test_top.env.sb [sb] RESULT #77 mode=0 amt=12 data=0x00000001: EXPECTED res=0x00001000 z=0  ACTUAL res=0x00001000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 931000: uvm_test_top.env.sb [sb] RESULT #78 mode=0 amt=13 data=0x00000001: EXPECTED res=0x00002000 z=0  ACTUAL res=0x00002000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 941000: uvm_test_top.env.sb [sb] RESULT #79 mode=0 amt=14 data=0x00000001: EXPECTED res=0x00004000 z=0  ACTUAL res=0x00004000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 951000: uvm_test_top.env.sb [sb] RESULT #80 mode=0 amt=15 data=0x00000001: EXPECTED res=0x00008000 z=0  ACTUAL res=0x00008000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 961000: uvm_test_top.env.sb [sb] RESULT #81 mode=0 amt=16 data=0x00000001: EXPECTED res=0x00010000 z=0  ACTUAL res=0x00010000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 971000: uvm_test_top.env.sb [sb] RESULT #82 mode=0 amt=17 data=0x00000001: EXPECTED res=0x00020000 z=0  ACTUAL res=0x00020000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 981000: uvm_test_top.env.sb [sb] RESULT #83 mode=0 amt=18 data=0x00000001: EXPECTED res=0x00040000 z=0  ACTUAL res=0x00040000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 991000: uvm_test_top.env.sb [sb] RESULT #84 mode=0 amt=19 data=0x00000001: EXPECTED res=0x00080000 z=0  ACTUAL res=0x00080000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1001000: uvm_test_top.env.sb [sb] RESULT #85 mode=0 amt=20 data=0x00000001: EXPECTED res=0x00100000 z=0  ACTUAL res=0x00100000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1011000: uvm_test_top.env.sb [sb] RESULT #86 mode=0 amt=21 data=0x00000001: EXPECTED res=0x00200000 z=0  ACTUAL res=0x00200000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1021000: uvm_test_top.env.sb [sb] RESULT #87 mode=0 amt=22 data=0x00000001: EXPECTED res=0x00400000 z=0  ACTUAL res=0x00400000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1031000: uvm_test_top.env.sb [sb] RESULT #88 mode=0 amt=23 data=0x00000001: EXPECTED res=0x00800000 z=0  ACTUAL res=0x00800000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1041000: uvm_test_top.env.sb [sb] RESULT #89 mode=0 amt=24 data=0x00000001: EXPECTED res=0x01000000 z=0  ACTUAL res=0x01000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1051000: uvm_test_top.env.sb [sb] RESULT #90 mode=0 amt=25 data=0x00000001: EXPECTED res=0x02000000 z=0  ACTUAL res=0x02000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1061000: uvm_test_top.env.sb [sb] RESULT #91 mode=0 amt=26 data=0x00000001: EXPECTED res=0x04000000 z=0  ACTUAL res=0x04000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1071000: uvm_test_top.env.sb [sb] RESULT #92 mode=0 amt=27 data=0x00000001: EXPECTED res=0x08000000 z=0  ACTUAL res=0x08000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1081000: uvm_test_top.env.sb [sb] RESULT #93 mode=0 amt=28 data=0x00000001: EXPECTED res=0x10000000 z=0  ACTUAL res=0x10000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1091000: uvm_test_top.env.sb [sb] RESULT #94 mode=0 amt=29 data=0x00000001: EXPECTED res=0x20000000 z=0  ACTUAL res=0x20000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1101000: uvm_test_top.env.sb [sb] RESULT #95 mode=0 amt=30 data=0x00000001: EXPECTED res=0x40000000 z=0  ACTUAL res=0x40000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1111000: uvm_test_top.env.sb [sb] RESULT #96 mode=0 amt=31 data=0x00000001: EXPECTED res=0x80000000 z=0  ACTUAL res=0x80000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1121000: uvm_test_top.env.sb [sb] RESULT #97 mode=0 amt=0 data=0x80000000: EXPECTED res=0x80000000 z=0  ACTUAL res=0x80000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1131000: uvm_test_top.env.sb [sb] RESULT #98 mode=0 amt=1 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1141000: uvm_test_top.env.sb [sb] RESULT #99 mode=0 amt=2 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1151000: uvm_test_top.env.sb [sb] RESULT #100 mode=0 amt=3 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1161000: uvm_test_top.env.sb [sb] RESULT #101 mode=0 amt=4 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1171000: uvm_test_top.env.sb [sb] RESULT #102 mode=0 amt=5 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1181000: uvm_test_top.env.sb [sb] RESULT #103 mode=0 amt=6 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1191000: uvm_test_top.env.sb [sb] RESULT #104 mode=0 amt=7 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1201000: uvm_test_top.env.sb [sb] RESULT #105 mode=0 amt=8 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1211000: uvm_test_top.env.sb [sb] RESULT #106 mode=0 amt=9 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1221000: uvm_test_top.env.sb [sb] RESULT #107 mode=0 amt=10 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1231000: uvm_test_top.env.sb [sb] RESULT #108 mode=0 amt=11 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1241000: uvm_test_top.env.sb [sb] RESULT #109 mode=0 amt=12 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1251000: uvm_test_top.env.sb [sb] RESULT #110 mode=0 amt=13 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1261000: uvm_test_top.env.sb [sb] RESULT #111 mode=0 amt=14 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1271000: uvm_test_top.env.sb [sb] RESULT #112 mode=0 amt=15 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1281000: uvm_test_top.env.sb [sb] RESULT #113 mode=0 amt=16 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1291000: uvm_test_top.env.sb [sb] RESULT #114 mode=0 amt=17 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1301000: uvm_test_top.env.sb [sb] RESULT #115 mode=0 amt=18 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1311000: uvm_test_top.env.sb [sb] RESULT #116 mode=0 amt=19 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1321000: uvm_test_top.env.sb [sb] RESULT #117 mode=0 amt=20 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1331000: uvm_test_top.env.sb [sb] RESULT #118 mode=0 amt=21 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1341000: uvm_test_top.env.sb [sb] RESULT #119 mode=0 amt=22 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1351000: uvm_test_top.env.sb [sb] RESULT #120 mode=0 amt=23 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1361000: uvm_test_top.env.sb [sb] RESULT #121 mode=0 amt=24 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1371000: uvm_test_top.env.sb [sb] RESULT #122 mode=0 amt=25 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1381000: uvm_test_top.env.sb [sb] RESULT #123 mode=0 amt=26 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1391000: uvm_test_top.env.sb [sb] RESULT #124 mode=0 amt=27 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1401000: uvm_test_top.env.sb [sb] RESULT #125 mode=0 amt=28 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1411000: uvm_test_top.env.sb [sb] RESULT #126 mode=0 amt=29 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1421000: uvm_test_top.env.sb [sb] RESULT #127 mode=0 amt=30 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1431000: uvm_test_top.env.sb [sb] RESULT #128 mode=0 amt=31 data=0x80000000: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1441000: uvm_test_top.env.sb [sb] RESULT #129 mode=0 amt=0 data=0x12345678: EXPECTED res=0x12345678 z=0  ACTUAL res=0x12345678 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1451000: uvm_test_top.env.sb [sb] RESULT #130 mode=0 amt=1 data=0x12345678: EXPECTED res=0x2468acf0 z=0  ACTUAL res=0x2468acf0 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1461000: uvm_test_top.env.sb [sb] RESULT #131 mode=0 amt=2 data=0x12345678: EXPECTED res=0x48d159e0 z=0  ACTUAL res=0x48d159e0 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1471000: uvm_test_top.env.sb [sb] RESULT #132 mode=0 amt=3 data=0x12345678: EXPECTED res=0x91a2b3c0 z=0  ACTUAL res=0x91a2b3c0 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1481000: uvm_test_top.env.sb [sb] RESULT #133 mode=0 amt=4 data=0x12345678: EXPECTED res=0x23456780 z=0  ACTUAL res=0x23456780 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1491000: uvm_test_top.env.sb [sb] RESULT #134 mode=0 amt=5 data=0x12345678: EXPECTED res=0x468acf00 z=0  ACTUAL res=0x468acf00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1501000: uvm_test_top.env.sb [sb] RESULT #135 mode=0 amt=6 data=0x12345678: EXPECTED res=0x8d159e00 z=0  ACTUAL res=0x8d159e00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1511000: uvm_test_top.env.sb [sb] RESULT #136 mode=0 amt=7 data=0x12345678: EXPECTED res=0x1a2b3c00 z=0  ACTUAL res=0x1a2b3c00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1521000: uvm_test_top.env.sb [sb] RESULT #137 mode=0 amt=8 data=0x12345678: EXPECTED res=0x34567800 z=0  ACTUAL res=0x34567800 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1531000: uvm_test_top.env.sb [sb] RESULT #138 mode=0 amt=9 data=0x12345678: EXPECTED res=0x68acf000 z=0  ACTUAL res=0x68acf000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1541000: uvm_test_top.env.sb [sb] RESULT #139 mode=0 amt=10 data=0x12345678: EXPECTED res=0xd159e000 z=0  ACTUAL res=0xd159e000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1551000: uvm_test_top.env.sb [sb] RESULT #140 mode=0 amt=11 data=0x12345678: EXPECTED res=0xa2b3c000 z=0  ACTUAL res=0xa2b3c000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1561000: uvm_test_top.env.sb [sb] RESULT #141 mode=0 amt=12 data=0x12345678: EXPECTED res=0x45678000 z=0  ACTUAL res=0x45678000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1571000: uvm_test_top.env.sb [sb] RESULT #142 mode=0 amt=13 data=0x12345678: EXPECTED res=0x8acf0000 z=0  ACTUAL res=0x8acf0000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 1581000: uvm_test_top.env.sb [sb] RESULT #143 mode=0 amt=14 data=0x12345678: EXPECTED res=0x159e0000 z=0  ACTUAL res=0x159e0000 z=0  MATCHED
+# ... [log trimmed for the repository: 1005 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_ERROR D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(77) @ 10721000: uvm_test_top.env.sb [sb] RESULT #909 mode=3 amt=21 data=0xd33eaab4: EXPECTED res=0x569a67d5 z=0  ACTUAL res=0xf555a699 z=0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10731000: uvm_test_top.env.sb [sb] RESULT #910 mode=3 amt=0 data=0x0b331ece: EXPECTED res=0x0b331ece z=0  ACTUAL res=0x0b331ece z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10741000: uvm_test_top.env.sb [sb] RESULT #911 mode=3 amt=0 data=0xbffdec78: EXPECTED res=0xbffdec78 z=0  ACTUAL res=0xbffdec78 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10751000: uvm_test_top.env.sb [sb] RESULT #912 mode=0 amt=31 data=0xd6e141a9: EXPECTED res=0x80000000 z=0  ACTUAL res=0x80000000 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10761000: uvm_test_top.env.sb [sb] RESULT #913 mode=1 amt=5 data=0xc7216e8a: EXPECTED res=0x06390b74 z=0  ACTUAL res=0x06390b74 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10771000: uvm_test_top.env.sb [sb] RESULT #914 mode=2 amt=24 data=0x7b1733e0: EXPECTED res=0x0000007b z=0  ACTUAL res=0x0000007b z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10781000: uvm_test_top.env.sb [sb] RESULT #915 mode=0 amt=8 data=0x9bd4c51e: EXPECTED res=0xd4c51e00 z=0  ACTUAL res=0xd4c51e00 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10791000: uvm_test_top.env.sb [sb] RESULT #916 mode=0 amt=1 data=0x207f980e: EXPECTED res=0x40ff301c z=0  ACTUAL res=0x40ff301c z=0  MATCHED
+# UVM_ERROR D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(77) @ 10801000: uvm_test_top.env.sb [sb] RESULT #917 mode=3 amt=24 data=0xd8f04fd4: EXPECTED res=0xd4d8f04f z=0  ACTUAL res=0xf04fd4d8 z=0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10811000: uvm_test_top.env.sb [sb] RESULT #918 mode=2 amt=28 data=0x7b9f1a2a: EXPECTED res=0x00000007 z=0  ACTUAL res=0x00000007 z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10821000: uvm_test_top.env.sb [sb] RESULT #919 mode=0 amt=30 data=0xbe8fd23c: EXPECTED res=0x00000000 z=1  ACTUAL res=0x00000000 z=1  MATCHED
+# UVM_ERROR D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(77) @ 10831000: uvm_test_top.env.sb [sb] RESULT #920 mode=3 amt=31 data=0x8ef10c08: EXPECTED res=0x47788604 z=0  ACTUAL res=0x1de21811 z=0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10841000: uvm_test_top.env.sb [sb] RESULT #921 mode=1 amt=26 data=0xee0c48bf: EXPECTED res=0x0000003b z=0  ACTUAL res=0x0000003b z=0  MATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10851000: uvm_test_top.env.sb [sb] RESULT #922 mode=0 amt=26 data=0x61ce61d8: EXPECTED res=0x60000000 z=0  ACTUAL res=0x60000000 z=0  MATCHED
+# UVM_ERROR D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(77) @ 10861000: uvm_test_top.env.sb [sb] RESULT #923 mode=3 amt=19 data=0x5702680a: EXPECTED res=0x4052b813 z=0  ACTUAL res=0x4d014ae0 z=0  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(77) @ 10871000: uvm_test_top.env.sb [sb] RESULT #924 mode=3 amt=1 data=0xf850b1d6: EXPECTED res=0xf0a163ad z=0  ACTUAL res=0x7c2858eb z=0  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(73) @ 10881000: uvm_test_top.env.sb [sb] RESULT #925 mode=2 amt=15 data=0xce6c1166: EXPECTED res=0xffff9cd8 z=0  ACTUAL res=0xffff9cd8 z=0  MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 11021000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/barrel_shifter/tb/chk/bs_sb.sv(91) @ 11021000: uvm_test_top.env.sb [sb] summary: results=925 matched=733 mismatched=192 cg_bs=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  738
+# UVM_WARNING :    0
+# UVM_ERROR :  192
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   926
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 11021 ns  Iteration: 55  Instance: /top
+---- summary (bs_demo_test)
+summary: results=925 matched=733 mismatched=192 cg_bs=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :  192
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
