@@ -1,0 +1,502 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=ss_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.ss_cfg_pkg(fast)
+# Loading work.ss_tlm_pkg(fast)
+# Loading work.ss_seq_pkg(fast)
+# Loading work.ss_chk_pkg(fast)
+# Loading work.ss_agent_pkg(fast)
+# Loading work.ss_env_pkg(fast)
+# Loading work.ss_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.ss_if(fast)
+# Loading work.spi_slave(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ss_demo_test...
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 1481000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 1521000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 3251000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xa4 ACTUAL miso byte=0xa4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 3291000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3d (mosi on the bus) ACTUAL rx_data=0x3d MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 5461000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xa7 ACTUAL miso byte=0xa7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 5501000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3e (mosi on the bus) ACTUAL rx_data=0x3e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 8291000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xa6 ACTUAL miso byte=0xa6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 8331000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3f (mosi on the bus) ACTUAL rx_data=0x3f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 10161000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 10201000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 11941000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xa4 ACTUAL miso byte=0xa4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 11981000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3d (mosi on the bus) ACTUAL rx_data=0x3d MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 14181000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xa7 ACTUAL miso byte=0xa7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 14221000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3e (mosi on the bus) ACTUAL rx_data=0x3e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 17051000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xa6 ACTUAL miso byte=0xa6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 17091000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3f (mosi on the bus) ACTUAL rx_data=0x3f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 18681000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 18721000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 20451000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xa4 ACTUAL miso byte=0xa4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 20491000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3d (mosi on the bus) ACTUAL rx_data=0x3d MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 22661000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xa7 ACTUAL miso byte=0xa7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 22701000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3e (mosi on the bus) ACTUAL rx_data=0x3e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 25491000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xa6 ACTUAL miso byte=0xa6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 25531000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3f (mosi on the bus) ACTUAL rx_data=0x3f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 27361000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 27401000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 29141000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xa4 ACTUAL miso byte=0xa4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 29181000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3d (mosi on the bus) ACTUAL rx_data=0x3d MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 31381000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xa7 ACTUAL miso byte=0xa7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 31421000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3e (mosi on the bus) ACTUAL rx_data=0x3e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 34251000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xa6 ACTUAL miso byte=0xa6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 34291000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3f (mosi on the bus) ACTUAL rx_data=0x3f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 35881000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 35921000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xa5 (mosi on the bus) ACTUAL rx_data=0xa5 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 37511000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 37551000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x5a (mosi on the bus) ACTUAL rx_data=0x5a MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 39141000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 39181000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x81 (mosi on the bus) ACTUAL rx_data=0x81 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 40771000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x5a ACTUAL miso byte=0x5a MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 40811000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 42401000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x81 ACTUAL miso byte=0x81 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 42441000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 44111000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 44151000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xa5 (mosi on the bus) ACTUAL rx_data=0xa5 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 45741000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 45781000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x5a (mosi on the bus) ACTUAL rx_data=0x5a MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 47371000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 47411000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x81 (mosi on the bus) ACTUAL rx_data=0x81 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 49001000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x5a ACTUAL miso byte=0x5a MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 49041000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 50631000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x81 ACTUAL miso byte=0x81 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 50671000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 52181000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 52221000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xa5 (mosi on the bus) ACTUAL rx_data=0xa5 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 53811000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 53851000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x5a (mosi on the bus) ACTUAL rx_data=0x5a MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 55441000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 55481000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x81 (mosi on the bus) ACTUAL rx_data=0x81 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 57071000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x5a ACTUAL miso byte=0x5a MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 57111000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 58701000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x81 ACTUAL miso byte=0x81 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 58741000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 60411000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 60451000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xa5 (mosi on the bus) ACTUAL rx_data=0xa5 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 62041000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 62081000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x5a (mosi on the bus) ACTUAL rx_data=0x5a MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 63671000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xa5 ACTUAL miso byte=0xa5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 63711000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x81 (mosi on the bus) ACTUAL rx_data=0x81 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 65301000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x5a ACTUAL miso byte=0x5a MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 65341000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 66931000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x81 ACTUAL miso byte=0x81 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 66971000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 68481000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 68521000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 70191000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 70231000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 71741000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 71781000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 73451000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 73491000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 75001000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 75041000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 76711000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 76751000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 78261000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x3c ACTUAL miso byte=0x3c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 78301000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 79971000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x3c ACTUAL miso byte=0x3c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 80011000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 81521000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x3c ACTUAL miso byte=0x3c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 81561000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x3c (mosi on the bus) ACTUAL rx_data=0x3c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 83151000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 83191000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 84431000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 84471000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x34 (mosi on the bus) ACTUAL rx_data=0x34 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 85711000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #2: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 85751000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x56 (mosi on the bus) ACTUAL rx_data=0x56 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 86991000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #3: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 87031000: uvm_test_top.env.sb [sb] RX    byte #3: EXPECTED rx_data=0x78 (mosi on the bus) ACTUAL rx_data=0x78 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 88901000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 88941000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 90501000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 90541000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 92251000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 92291000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 93531000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 93571000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x34 (mosi on the bus) ACTUAL rx_data=0x34 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 94811000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #2: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 94851000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x56 (mosi on the bus) ACTUAL rx_data=0x56 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 96091000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #3: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 96131000: uvm_test_top.env.sb [sb] RX    byte #3: EXPECTED rx_data=0x78 (mosi on the bus) ACTUAL rx_data=0x78 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 98021000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 98061000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 99621000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 99661000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 101191000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 101231000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 102471000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 102511000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x34 (mosi on the bus) ACTUAL rx_data=0x34 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 103751000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 103791000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x56 (mosi on the bus) ACTUAL rx_data=0x56 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 105031000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #3: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 105071000: uvm_test_top.env.sb [sb] RX    byte #3: EXPECTED rx_data=0x78 (mosi on the bus) ACTUAL rx_data=0x78 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 106941000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 106981000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 108541000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 108581000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 110291000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 110331000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 111571000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 111611000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x34 (mosi on the bus) ACTUAL rx_data=0x34 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 112851000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 112891000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x56 (mosi on the bus) ACTUAL rx_data=0x56 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 114131000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #3: EXPECTED tx_data=0xc3 ACTUAL miso byte=0xc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 114171000: uvm_test_top.env.sb [sb] RX    byte #3: EXPECTED rx_data=0x78 (mosi on the bus) ACTUAL rx_data=0x78 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 116061000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 116101000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 117661000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x96 ACTUAL miso byte=0x96 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 117701000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 118351000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 1 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 119741000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xaa ACTUAL miso byte=0xaa MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 119781000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x0f (mosi on the bus) ACTUAL rx_data=0x0f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 120811000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 3 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 122201000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x66 ACTUAL miso byte=0x66 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 122241000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xf0 (mosi on the bus) ACTUAL rx_data=0xf0 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 124051000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 7 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 125441000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x1e ACTUAL miso byte=0x1e MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 125481000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe1 (mosi on the bus) ACTUAL rx_data=0xe1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 127071000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x77 ACTUAL miso byte=0x77 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 127111000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 127791000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 11 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 129181000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x88 ACTUAL miso byte=0x88 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 129221000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x99 (mosi on the bus) ACTUAL rx_data=0x99 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 129931000: uvm_test_top.env.sb [sb] FRAME mode=1 aborted after 1 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 131401000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xaa ACTUAL miso byte=0xaa MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 131441000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x0f (mosi on the bus) ACTUAL rx_data=0x0f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 132391000: uvm_test_top.env.sb [sb] FRAME mode=1 aborted after 3 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 133861000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x66 ACTUAL miso byte=0x66 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 133901000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xf0 (mosi on the bus) ACTUAL rx_data=0xf0 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 135631000: uvm_test_top.env.sb [sb] FRAME mode=1 aborted after 7 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 137101000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x1e ACTUAL miso byte=0x1e MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 137141000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe1 (mosi on the bus) ACTUAL rx_data=0xe1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 138731000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x77 ACTUAL miso byte=0x77 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 138771000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 139371000: uvm_test_top.env.sb [sb] FRAME mode=1 aborted after 11 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 140841000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x88 ACTUAL miso byte=0x88 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 140881000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x99 (mosi on the bus) ACTUAL rx_data=0x99 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 141511000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 1 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 142901000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xaa ACTUAL miso byte=0xaa MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 142941000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x0f (mosi on the bus) ACTUAL rx_data=0x0f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 143971000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 3 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 145361000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x66 ACTUAL miso byte=0x66 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 145401000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xf0 (mosi on the bus) ACTUAL rx_data=0xf0 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 147211000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 7 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 148601000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x1e ACTUAL miso byte=0x1e MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 148641000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe1 (mosi on the bus) ACTUAL rx_data=0xe1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 150231000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x77 ACTUAL miso byte=0x77 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 150271000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 150951000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 11 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 152341000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x88 ACTUAL miso byte=0x88 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 152381000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x99 (mosi on the bus) ACTUAL rx_data=0x99 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 153091000: uvm_test_top.env.sb [sb] FRAME mode=3 aborted after 1 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 154561000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xaa ACTUAL miso byte=0xaa MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 154601000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x0f (mosi on the bus) ACTUAL rx_data=0x0f MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 155551000: uvm_test_top.env.sb [sb] FRAME mode=3 aborted after 3 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 157021000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x66 ACTUAL miso byte=0x66 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 157061000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xf0 (mosi on the bus) ACTUAL rx_data=0xf0 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 158791000: uvm_test_top.env.sb [sb] FRAME mode=3 aborted after 7 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 160261000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x1e ACTUAL miso byte=0x1e MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 160301000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe1 (mosi on the bus) ACTUAL rx_data=0xe1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 161891000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x77 ACTUAL miso byte=0x77 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 161931000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 162531000: uvm_test_top.env.sb [sb] FRAME mode=3 aborted after 11 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 164001000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x88 ACTUAL miso byte=0x88 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 164041000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x99 (mosi on the bus) ACTUAL rx_data=0x99 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 166181000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x30 ACTUAL miso byte=0x30 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 166221000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x35 (mosi on the bus) ACTUAL rx_data=0x35 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 167621000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x30 ACTUAL miso byte=0x30 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 167661000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xad (mosi on the bus) ACTUAL rx_data=0xad MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 169101000: uvm_test_top.env.sb [sb] FRAME mode=1 aborted after 3 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 171391000: uvm_test_top.env.sb [sb] FRAME mode=1 aborted after 6 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 174221000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x72 ACTUAL miso byte=0x72 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 174261000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x85 (mosi on the bus) ACTUAL rx_data=0x85 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 176781000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x72 ACTUAL miso byte=0x72 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 176821000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x31 (mosi on the bus) ACTUAL rx_data=0x31 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 179111000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x8c ACTUAL miso byte=0x8c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 179151000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xc7 (mosi on the bus) ACTUAL rx_data=0xc7 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 181271000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 15 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 184021000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x4d ACTUAL miso byte=0x4d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 184061000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x6a (mosi on the bus) ACTUAL rx_data=0x6a MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 186581000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x4d ACTUAL miso byte=0x4d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 186621000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xca (mosi on the bus) ACTUAL rx_data=0xca MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 188891000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x29 ACTUAL miso byte=0x29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 188931000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x68 (mosi on the bus) ACTUAL rx_data=0x68 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 190811000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x29 ACTUAL miso byte=0x29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 190851000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 192731000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0x29 ACTUAL miso byte=0x29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 192771000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x66 (mosi on the bus) ACTUAL rx_data=0x66 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 195301000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xd3 ACTUAL miso byte=0xd3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 195341000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x36 (mosi on the bus) ACTUAL rx_data=0x36 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 198031000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xdb ACTUAL miso byte=0xdb MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 198071000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 200591000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0xdb ACTUAL miso byte=0xdb MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 200631000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 202911000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 22 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 204981000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xf2 ACTUAL miso byte=0xf2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 205021000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 206901000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0xf2 ACTUAL miso byte=0xf2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 206941000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xf4 (mosi on the bus) ACTUAL rx_data=0xf4 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 209191000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 209231000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xd1 (mosi on the bus) ACTUAL rx_data=0xd1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 211391000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x3a ACTUAL miso byte=0x3a MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 211431000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 212991000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x3a ACTUAL miso byte=0x3a MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 213031000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x51 (mosi on the bus) ACTUAL rx_data=0x51 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 214561000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x09 ACTUAL miso byte=0x09 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 214601000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x7c (mosi on the bus) ACTUAL rx_data=0x7c MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 216471000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xcf ACTUAL miso byte=0xcf MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 216511000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 218071000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0xcf ACTUAL miso byte=0xcf MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 218111000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xc6 (mosi on the bus) ACTUAL rx_data=0xc6 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 219671000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #2: EXPECTED tx_data=0xcf ACTUAL miso byte=0xcf MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 219711000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xf9 (mosi on the bus) ACTUAL rx_data=0xf9 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 220951000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 2 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 222621000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xe7 ACTUAL miso byte=0xe7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 222661000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x26 (mosi on the bus) ACTUAL rx_data=0x26 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 223101000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 9 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 224911000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x98 ACTUAL miso byte=0x98 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 224951000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xdf (mosi on the bus) ACTUAL rx_data=0xdf MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 226671000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x98 ACTUAL miso byte=0x98 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 226711000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x67 (mosi on the bus) ACTUAL rx_data=0x67 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 228431000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0x98 ACTUAL miso byte=0x98 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 228471000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xf0 (mosi on the bus) ACTUAL rx_data=0xf0 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 231301000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 231341000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xda (mosi on the bus) ACTUAL rx_data=0xda MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 234191000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x08 ACTUAL miso byte=0x08 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 234231000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xea (mosi on the bus) ACTUAL rx_data=0xea MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 236751000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0x08 ACTUAL miso byte=0x08 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 236791000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xd2 (mosi on the bus) ACTUAL rx_data=0xd2 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 239311000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #2: EXPECTED tx_data=0x08 ACTUAL miso byte=0x08 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 239351000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 241521000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x48 ACTUAL miso byte=0x48 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 241561000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xac (mosi on the bus) ACTUAL rx_data=0xac MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 243281000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x48 ACTUAL miso byte=0x48 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 243321000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x8b (mosi on the bus) ACTUAL rx_data=0x8b MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 245041000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0x48 ACTUAL miso byte=0x48 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 245081000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xde (mosi on the bus) ACTUAL rx_data=0xde MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 247011000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xdc ACTUAL miso byte=0xdc MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 247051000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe1 (mosi on the bus) ACTUAL rx_data=0xe1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 248611000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0xdc ACTUAL miso byte=0xdc MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 248651000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 250211000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0xdc ACTUAL miso byte=0xdc MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 250251000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 252111000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xa1 ACTUAL miso byte=0xa1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 252151000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x13 (mosi on the bus) ACTUAL rx_data=0x13 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 253981000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 5 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 255771000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xbc ACTUAL miso byte=0xbc MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 255811000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x0e (mosi on the bus) ACTUAL rx_data=0x0e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 257211000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0xbc ACTUAL miso byte=0xbc MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 257251000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xd4 (mosi on the bus) ACTUAL rx_data=0xd4 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 259281000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x98 ACTUAL miso byte=0x98 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 259321000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xbb (mosi on the bus) ACTUAL rx_data=0xbb MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 261801000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xc9 ACTUAL miso byte=0xc9 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 261841000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xb9 (mosi on the bus) ACTUAL rx_data=0xb9 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 263881000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0xc9 ACTUAL miso byte=0xc9 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 263921000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xb5 (mosi on the bus) ACTUAL rx_data=0xb5 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 265961000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0xc9 ACTUAL miso byte=0xc9 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 266001000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 268391000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xca ACTUAL miso byte=0xca MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 268431000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xca (mosi on the bus) ACTUAL rx_data=0xca MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 270521000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x29 ACTUAL miso byte=0x29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 270561000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x7e (mosi on the bus) ACTUAL rx_data=0x7e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 272281000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x29 ACTUAL miso byte=0x29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 272321000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xd8 (mosi on the bus) ACTUAL rx_data=0xd8 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 274041000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #2: EXPECTED tx_data=0x29 ACTUAL miso byte=0x29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 274081000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 276561000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x03 ACTUAL miso byte=0x03 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 276601000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x51 (mosi on the bus) ACTUAL rx_data=0x51 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 278801000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0x03 ACTUAL miso byte=0x03 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 278841000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x22 (mosi on the bus) ACTUAL rx_data=0x22 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 281091000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 281131000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 282851000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 282891000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xa6 (mosi on the bus) ACTUAL rx_data=0xa6 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 284611000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 284651000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 287171000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x06 ACTUAL miso byte=0x06 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 287211000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 289571000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x06 ACTUAL miso byte=0x06 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 289611000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x07 (mosi on the bus) ACTUAL rx_data=0x07 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 291971000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0x06 ACTUAL miso byte=0x06 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 292011000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x37 (mosi on the bus) ACTUAL rx_data=0x37 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 294021000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x5d ACTUAL miso byte=0x5d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 294061000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe9 (mosi on the bus) ACTUAL rx_data=0xe9 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 295621000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0x5d ACTUAL miso byte=0x5d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 295661000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x85 (mosi on the bus) ACTUAL rx_data=0x85 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 297221000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #2: EXPECTED tx_data=0x5d ACTUAL miso byte=0x5d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 297261000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x45 (mosi on the bus) ACTUAL rx_data=0x45 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 299571000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 299611000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 301491000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 301531000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x14 (mosi on the bus) ACTUAL rx_data=0x14 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 303411000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 303451000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xf2 (mosi on the bus) ACTUAL rx_data=0xf2 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 305831000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 305871000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 307911000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 307951000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x73 (mosi on the bus) ACTUAL rx_data=0x73 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 310421000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xea ACTUAL miso byte=0xea MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 310461000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 312431000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xf8 ACTUAL miso byte=0xf8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 312471000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe7 (mosi on the bus) ACTUAL rx_data=0xe7 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 314421000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x5d ACTUAL miso byte=0x5d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 314461000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x71 (mosi on the bus) ACTUAL rx_data=0x71 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 316301000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x1f ACTUAL miso byte=0x1f MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 316341000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xc1 (mosi on the bus) ACTUAL rx_data=0xc1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 319041000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x64 ACTUAL miso byte=0x64 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 319081000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x07 (mosi on the bus) ACTUAL rx_data=0x07 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 320891000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 320931000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xca (mosi on the bus) ACTUAL rx_data=0xca MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 323731000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x25 ACTUAL miso byte=0x25 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 323771000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x53 (mosi on the bus) ACTUAL rx_data=0x53 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 326291000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x25 ACTUAL miso byte=0x25 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 326331000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x7e (mosi on the bus) ACTUAL rx_data=0x7e MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 328851000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0x25 ACTUAL miso byte=0x25 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 328891000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 331041000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x15 ACTUAL miso byte=0x15 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 331081000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xfc (mosi on the bus) ACTUAL rx_data=0xfc MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 332961000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x15 ACTUAL miso byte=0x15 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 333001000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x12 (mosi on the bus) ACTUAL rx_data=0x12 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 334881000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0x15 ACTUAL miso byte=0x15 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 334921000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x6b (mosi on the bus) ACTUAL rx_data=0x6b MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 336821000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 336861000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x5b (mosi on the bus) ACTUAL rx_data=0x5b MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 338261000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 338301000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 341181000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x20 ACTUAL miso byte=0x20 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 341221000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xc0 (mosi on the bus) ACTUAL rx_data=0xc0 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 343741000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #1: EXPECTED tx_data=0x20 ACTUAL miso byte=0x20 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 343781000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x02 (mosi on the bus) ACTUAL rx_data=0x02 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 344461000: uvm_test_top.env.sb [sb] FRAME mode=0 aborted after 17 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 346821000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x7c ACTUAL miso byte=0x7c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 346861000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xe8 (mosi on the bus) ACTUAL rx_data=0xe8 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 348531000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 348571000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x17 (mosi on the bus) ACTUAL rx_data=0x17 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 349811000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 349851000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x78 (mosi on the bus) ACTUAL rx_data=0x78 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 352041000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0x6c ACTUAL miso byte=0x6c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 352081000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xef (mosi on the bus) ACTUAL rx_data=0xef MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 353961000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0x6c ACTUAL miso byte=0x6c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 354001000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 356671000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 356711000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x33 (mosi on the bus) ACTUAL rx_data=0x33 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 358691000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 358731000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 360131000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 360171000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xd2 (mosi on the bus) ACTUAL rx_data=0xd2 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 361571000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #2: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 361611000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xe1 (mosi on the bus) ACTUAL rx_data=0xe1 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 363241000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x11 ACTUAL miso byte=0x11 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 363281000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x6b (mosi on the bus) ACTUAL rx_data=0x6b MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 364521000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x11 ACTUAL miso byte=0x11 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 364561000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xde (mosi on the bus) ACTUAL rx_data=0xde MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 366281000: uvm_test_top.env.sb [sb] MISO  mode=0 byte #0: EXPECTED tx_data=0x6c ACTUAL miso byte=0x6c MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 366321000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x77 (mosi on the bus) ACTUAL rx_data=0x77 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 368891000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x4d ACTUAL miso byte=0x4d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 368931000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xd2 (mosi on the bus) ACTUAL rx_data=0xd2 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 371131000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x4d ACTUAL miso byte=0x4d MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 371171000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 372171000: uvm_test_top.env.sb [sb] FRAME mode=2 aborted after 1 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 374691000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 374731000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x78 (mosi on the bus) ACTUAL rx_data=0x78 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 377091000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #1: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 377131000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 379491000: uvm_test_top.env.sb [sb] MISO  mode=1 byte #2: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 379531000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 381491000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 381531000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 383091000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #1: EXPECTED tx_data=0x00 ACTUAL miso byte=0x00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 383131000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x64 (mosi on the bus) ACTUAL rx_data=0x64 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 385781000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x32 ACTUAL miso byte=0x32 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 385821000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x9d (mosi on the bus) ACTUAL rx_data=0x9d MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 388341000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x32 ACTUAL miso byte=0x32 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 388381000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x25 (mosi on the bus) ACTUAL rx_data=0x25 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 390901000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0x32 ACTUAL miso byte=0x32 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 390941000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x00 (mosi on the bus) ACTUAL rx_data=0x00 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 393411000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 393451000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0x50 (mosi on the bus) ACTUAL rx_data=0x50 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 395331000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 395371000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x43 (mosi on the bus) ACTUAL rx_data=0x43 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 397251000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 397291000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0xf5 (mosi on the bus) ACTUAL rx_data=0xf5 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 399661000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0xff ACTUAL miso byte=0xff MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 399701000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 402371000: uvm_test_top.env.sb [sb] MISO  mode=3 byte #0: EXPECTED tx_data=0xef ACTUAL miso byte=0xef MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 402411000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xcb (mosi on the bus) ACTUAL rx_data=0xcb MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(82) @ 404551000: uvm_test_top.env.sb [sb] FRAME mode=3 aborted after 15 bits: no rx_valid expected for the last partial byte
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 406641000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #0: EXPECTED tx_data=0x85 ACTUAL miso byte=0x85 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 406681000: uvm_test_top.env.sb [sb] RX    byte #0: EXPECTED rx_data=0xff (mosi on the bus) ACTUAL rx_data=0xff MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 408721000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #1: EXPECTED tx_data=0x85 ACTUAL miso byte=0x85 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 408761000: uvm_test_top.env.sb [sb] RX    byte #1: EXPECTED rx_data=0x86 (mosi on the bus) ACTUAL rx_data=0x86 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(65) @ 410801000: uvm_test_top.env.sb [sb] MISO  mode=2 byte #2: EXPECTED tx_data=0x85 ACTUAL miso byte=0x85 MATCHED
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(100) @ 410841000: uvm_test_top.env.sb [sb] RX    byte #2: EXPECTED rx_data=0x58 (mosi on the bus) ACTUAL rx_data=0x58 MATCHED, 4 clocks after the last sample edge
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 411641000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/spi_slave/tb/chk/ss_sb.sv(122) @ 411641000: uvm_test_top.env.sb [sb] summary: frames=145 bytes=198 aborted=26 miso_ok=198 miso_bad=0 rx_ok=198 rx_bad=0 extra_rx_valid=0 missing_rx_valid=0 late_rx_valid=0 max_latency=4 cg_byte=100.0% cg_val=100.0% cg_abort=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  427
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   423
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 411641 ns  Iteration: 55  Instance: /top
+---- summary (ss_demo_test)
+summary: frames=145 bytes=198 aborted=26 miso_ok=198 miso_bad=0 rx_ok=198 rx_bad=0 extra_rx_valid=0 missing_rx_valid=0 late_rx_valid=0 max_latency=4 cg_byte=100.0% cg_val=100.0% cg_abort=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
