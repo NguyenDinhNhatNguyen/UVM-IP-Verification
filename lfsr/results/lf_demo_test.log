@@ -1,0 +1,363 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=lf_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.lf_cfg_pkg(fast)
+# Loading work.lf_tlm_pkg(fast)
+# Loading work.lf_seq_pkg(fast)
+# Loading work.lf_chk_pkg(fast)
+# Loading work.lf_agent_pkg(fast)
+# Loading work.lf_env_pkg(fast)
+# Loading work.lf_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.lf_if(fast)
+# Loading work.lfsr(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test lf_demo_test...
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 41000: uvm_test_top.env.sb [sb] STATE #1 rst=1 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 51000: uvm_test_top.env.sb [sb] STATE #2 rst=1 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 61000: uvm_test_top.env.sb [sb] STATE #3 rst=1 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 71000: uvm_test_top.env.sb [sb] STATE #4 rst=1 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 81000: uvm_test_top.env.sb [sb] STATE #5 rst=0 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 91000: uvm_test_top.env.sb [sb] STATE #6 rst=0 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 101000: uvm_test_top.env.sb [sb] STATE #7 rst=0 load=0 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 111000: uvm_test_top.env.sb [sb] STATE #8 rst=0 load=0 seed=0x89e1 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 121000: uvm_test_top.env.sb [sb] STATE #9 rst=0 load=0 seed=0x8e4b en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 131000: uvm_test_top.env.sb [sb] STATE #10 rst=0 load=0 seed=0xbed9 en=0 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 141000: uvm_test_top.env.sb [sb] STATE #11 rst=0 load=0 seed=0x8b9d en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 151000: uvm_test_top.env.sb [sb] STATE #12 rst=0 load=0 seed=0x2e8d en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 161000: uvm_test_top.env.sb [sb] STATE #13 rst=0 load=0 seed=0x8a69 en=1 taps=0xb400: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 171000: uvm_test_top.env.sb [sb] STATE #14 rst=0 load=0 seed=0xa312 en=1 taps=0xb400: EXPECTED q=0x0008 ACTUAL q=0x0008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 181000: uvm_test_top.env.sb [sb] STATE #15 rst=0 load=0 seed=0xf8a7 en=1 taps=0xb400: EXPECTED q=0x0010 ACTUAL q=0x0010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 191000: uvm_test_top.env.sb [sb] STATE #16 rst=0 load=0 seed=0x8604 en=1 taps=0xb400: EXPECTED q=0x0020 ACTUAL q=0x0020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 201000: uvm_test_top.env.sb [sb] STATE #17 rst=0 load=0 seed=0x9ae4 en=1 taps=0xb400: EXPECTED q=0x0040 ACTUAL q=0x0040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 211000: uvm_test_top.env.sb [sb] STATE #18 rst=0 load=0 seed=0x2148 en=1 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 221000: uvm_test_top.env.sb [sb] STATE #19 rst=0 load=0 seed=0x9ab5 en=1 taps=0xb400: EXPECTED q=0x0100 ACTUAL q=0x0100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 231000: uvm_test_top.env.sb [sb] STATE #20 rst=0 load=0 seed=0xd571 en=1 taps=0xb400: EXPECTED q=0x0200 ACTUAL q=0x0200 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 241000: uvm_test_top.env.sb [sb] STATE #21 rst=0 load=0 seed=0x08f9 en=1 taps=0xb400: EXPECTED q=0x0400 ACTUAL q=0x0400 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 251000: uvm_test_top.env.sb [sb] STATE #22 rst=0 load=0 seed=0x200c en=1 taps=0xb400: EXPECTED q=0x0801 ACTUAL q=0x0801 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 261000: uvm_test_top.env.sb [sb] STATE #23 rst=0 load=0 seed=0xa2ef en=1 taps=0xb400: EXPECTED q=0x1002 ACTUAL q=0x1002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 271000: uvm_test_top.env.sb [sb] STATE #24 rst=0 load=0 seed=0x8629 en=1 taps=0xb400: EXPECTED q=0x2005 ACTUAL q=0x2005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 281000: uvm_test_top.env.sb [sb] STATE #25 rst=0 load=0 seed=0xf3ae en=1 taps=0xb400: EXPECTED q=0x400b ACTUAL q=0x400b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 291000: uvm_test_top.env.sb [sb] STATE #26 rst=0 load=0 seed=0x75c1 en=1 taps=0xb400: EXPECTED q=0x8016 ACTUAL q=0x8016 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 301000: uvm_test_top.env.sb [sb] STATE #27 rst=0 load=0 seed=0x6af6 en=1 taps=0xb400: EXPECTED q=0x002d ACTUAL q=0x002d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 311000: uvm_test_top.env.sb [sb] STATE #28 rst=0 load=0 seed=0x52d4 en=1 taps=0xb400: EXPECTED q=0x005a ACTUAL q=0x005a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 321000: uvm_test_top.env.sb [sb] STATE #29 rst=0 load=0 seed=0x6568 en=1 taps=0xb400: EXPECTED q=0x00b4 ACTUAL q=0x00b4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 331000: uvm_test_top.env.sb [sb] STATE #30 rst=0 load=0 seed=0xe131 en=1 taps=0xb400: EXPECTED q=0x0168 ACTUAL q=0x0168 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 341000: uvm_test_top.env.sb [sb] STATE #31 rst=0 load=0 seed=0x1d8d en=0 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 351000: uvm_test_top.env.sb [sb] STATE #32 rst=0 load=0 seed=0x9ee1 en=0 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 361000: uvm_test_top.env.sb [sb] STATE #33 rst=0 load=0 seed=0x7b78 en=0 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 371000: uvm_test_top.env.sb [sb] STATE #34 rst=0 load=0 seed=0xe4d6 en=0 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 381000: uvm_test_top.env.sb [sb] STATE #35 rst=0 load=0 seed=0x7026 en=0 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 391000: uvm_test_top.env.sb [sb] STATE #36 rst=0 load=1 seed=0xace1 en=0 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 401000: uvm_test_top.env.sb [sb] STATE #37 rst=0 load=0 seed=0xb8da en=1 taps=0xb400: EXPECTED q=0xace1 ACTUAL q=0xace1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 411000: uvm_test_top.env.sb [sb] STATE #38 rst=0 load=0 seed=0xb376 en=1 taps=0xb400: EXPECTED q=0x59c3 ACTUAL q=0x59c3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 421000: uvm_test_top.env.sb [sb] STATE #39 rst=0 load=0 seed=0xe1bf en=1 taps=0xb400: EXPECTED q=0xb387 ACTUAL q=0xb387 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 431000: uvm_test_top.env.sb [sb] STATE #40 rst=0 load=0 seed=0xe6dc en=1 taps=0xb400: EXPECTED q=0x670f ACTUAL q=0x670f MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 441000: uvm_test_top.env.sb [sb] STATE #41 rst=0 load=0 seed=0x904c en=1 taps=0xb400: EXPECTED q=0xce1e ACTUAL q=0xce1e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 451000: uvm_test_top.env.sb [sb] STATE #42 rst=0 load=0 seed=0xb941 en=1 taps=0xb400: EXPECTED q=0x9c3c ACTUAL q=0x9c3c MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 461000: uvm_test_top.env.sb [sb] STATE #43 rst=0 load=0 seed=0xefd5 en=1 taps=0xb400: EXPECTED q=0x3879 ACTUAL q=0x3879 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 471000: uvm_test_top.env.sb [sb] STATE #44 rst=0 load=0 seed=0xfb05 en=1 taps=0xb400: EXPECTED q=0x70f2 ACTUAL q=0x70f2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 481000: uvm_test_top.env.sb [sb] STATE #45 rst=0 load=0 seed=0x6217 en=0 taps=0xb400: EXPECTED q=0xe1e4 ACTUAL q=0xe1e4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 491000: uvm_test_top.env.sb [sb] STATE #46 rst=0 load=0 seed=0xe1a5 en=0 taps=0xb400: EXPECTED q=0xe1e4 ACTUAL q=0xe1e4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 501000: uvm_test_top.env.sb [sb] STATE #47 rst=0 load=1 seed=0xffff en=0 taps=0xb400: EXPECTED q=0xe1e4 ACTUAL q=0xe1e4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 511000: uvm_test_top.env.sb [sb] STATE #48 rst=0 load=0 seed=0x7e32 en=1 taps=0xb400: EXPECTED q=0xffff ACTUAL q=0xffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 521000: uvm_test_top.env.sb [sb] STATE #49 rst=0 load=0 seed=0xb959 en=1 taps=0xb400: EXPECTED q=0xfffe ACTUAL q=0xfffe MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 531000: uvm_test_top.env.sb [sb] STATE #50 rst=0 load=0 seed=0x6566 en=1 taps=0xb400: EXPECTED q=0xfffc ACTUAL q=0xfffc MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 541000: uvm_test_top.env.sb [sb] STATE #51 rst=0 load=0 seed=0x5c21 en=1 taps=0xb400: EXPECTED q=0xfff8 ACTUAL q=0xfff8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 551000: uvm_test_top.env.sb [sb] STATE #52 rst=0 load=0 seed=0xeabc en=1 taps=0xb400: EXPECTED q=0xfff0 ACTUAL q=0xfff0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 561000: uvm_test_top.env.sb [sb] STATE #53 rst=0 load=0 seed=0xd94f en=1 taps=0xb400: EXPECTED q=0xffe0 ACTUAL q=0xffe0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 571000: uvm_test_top.env.sb [sb] STATE #54 rst=0 load=0 seed=0x4a43 en=1 taps=0xb400: EXPECTED q=0xffc0 ACTUAL q=0xffc0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 581000: uvm_test_top.env.sb [sb] STATE #55 rst=0 load=0 seed=0x3c10 en=1 taps=0xb400: EXPECTED q=0xff80 ACTUAL q=0xff80 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 591000: uvm_test_top.env.sb [sb] STATE #56 rst=0 load=0 seed=0x26ea en=0 taps=0xb400: EXPECTED q=0xff00 ACTUAL q=0xff00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 601000: uvm_test_top.env.sb [sb] STATE #57 rst=0 load=0 seed=0x3017 en=0 taps=0xb400: EXPECTED q=0xff00 ACTUAL q=0xff00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 611000: uvm_test_top.env.sb [sb] STATE #58 rst=0 load=1 seed=0x0001 en=0 taps=0xb400: EXPECTED q=0xff00 ACTUAL q=0xff00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 621000: uvm_test_top.env.sb [sb] STATE #59 rst=0 load=0 seed=0x4e00 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 631000: uvm_test_top.env.sb [sb] STATE #60 rst=0 load=0 seed=0x40dc en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 641000: uvm_test_top.env.sb [sb] STATE #61 rst=0 load=0 seed=0x504a en=1 taps=0xb400: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 651000: uvm_test_top.env.sb [sb] STATE #62 rst=0 load=0 seed=0xac5c en=1 taps=0xb400: EXPECTED q=0x0008 ACTUAL q=0x0008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661000: uvm_test_top.env.sb [sb] STATE #63 rst=0 load=0 seed=0x96ae en=1 taps=0xb400: EXPECTED q=0x0010 ACTUAL q=0x0010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 671000: uvm_test_top.env.sb [sb] STATE #64 rst=0 load=0 seed=0x1f3f en=1 taps=0xb400: EXPECTED q=0x0020 ACTUAL q=0x0020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 681000: uvm_test_top.env.sb [sb] STATE #65 rst=0 load=0 seed=0x1acf en=1 taps=0xb400: EXPECTED q=0x0040 ACTUAL q=0x0040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 691000: uvm_test_top.env.sb [sb] STATE #66 rst=0 load=0 seed=0xeecb en=1 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 701000: uvm_test_top.env.sb [sb] STATE #67 rst=0 load=0 seed=0x57a4 en=0 taps=0xb400: EXPECTED q=0x0100 ACTUAL q=0x0100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 711000: uvm_test_top.env.sb [sb] STATE #68 rst=0 load=0 seed=0xb2d9 en=0 taps=0xb400: EXPECTED q=0x0100 ACTUAL q=0x0100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 721000: uvm_test_top.env.sb [sb] STATE #69 rst=0 load=1 seed=0x8000 en=0 taps=0xb400: EXPECTED q=0x0100 ACTUAL q=0x0100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 731000: uvm_test_top.env.sb [sb] STATE #70 rst=0 load=0 seed=0x154f en=1 taps=0xb400: EXPECTED q=0x8000 ACTUAL q=0x8000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 741000: uvm_test_top.env.sb [sb] STATE #71 rst=0 load=0 seed=0xa639 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 751000: uvm_test_top.env.sb [sb] STATE #72 rst=0 load=0 seed=0x0ad5 en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 761000: uvm_test_top.env.sb [sb] STATE #73 rst=0 load=0 seed=0xdac4 en=1 taps=0xb400: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 771000: uvm_test_top.env.sb [sb] STATE #74 rst=0 load=0 seed=0x5340 en=1 taps=0xb400: EXPECTED q=0x0008 ACTUAL q=0x0008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 781000: uvm_test_top.env.sb [sb] STATE #75 rst=0 load=0 seed=0xd78e en=1 taps=0xb400: EXPECTED q=0x0010 ACTUAL q=0x0010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 791000: uvm_test_top.env.sb [sb] STATE #76 rst=0 load=0 seed=0x3479 en=1 taps=0xb400: EXPECTED q=0x0020 ACTUAL q=0x0020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 801000: uvm_test_top.env.sb [sb] STATE #77 rst=0 load=0 seed=0x211e en=1 taps=0xb400: EXPECTED q=0x0040 ACTUAL q=0x0040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 811000: uvm_test_top.env.sb [sb] STATE #78 rst=0 load=0 seed=0x59b1 en=0 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 821000: uvm_test_top.env.sb [sb] STATE #79 rst=0 load=0 seed=0xac3b en=0 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 831000: uvm_test_top.env.sb [sb] STATE #80 rst=0 load=1 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 841000: uvm_test_top.env.sb [sb] STATE #81 rst=0 load=0 seed=0xf124 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 851000: uvm_test_top.env.sb [sb] STATE #82 rst=0 load=0 seed=0xddcf en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 861000: uvm_test_top.env.sb [sb] STATE #83 rst=0 load=0 seed=0x87ad en=1 taps=0xb400: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 871000: uvm_test_top.env.sb [sb] STATE #84 rst=0 load=0 seed=0xb849 en=1 taps=0xb400: EXPECTED q=0x0008 ACTUAL q=0x0008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 881000: uvm_test_top.env.sb [sb] STATE #85 rst=0 load=1 seed=0x1234 en=1 taps=0xb400: EXPECTED q=0x0010 ACTUAL q=0x0010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 891000: uvm_test_top.env.sb [sb] STATE #86 rst=0 load=0 seed=0x0c8b en=1 taps=0xb400: EXPECTED q=0x1234 ACTUAL q=0x1234 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 901000: uvm_test_top.env.sb [sb] STATE #87 rst=0 load=0 seed=0xd6c5 en=1 taps=0xb400: EXPECTED q=0x2469 ACTUAL q=0x2469 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 911000: uvm_test_top.env.sb [sb] STATE #88 rst=0 load=0 seed=0x318d en=1 taps=0xb400: EXPECTED q=0x48d2 ACTUAL q=0x48d2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 921000: uvm_test_top.env.sb [sb] STATE #89 rst=0 load=0 seed=0xa7c0 en=1 taps=0xb400: EXPECTED q=0x91a4 ACTUAL q=0x91a4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 931000: uvm_test_top.env.sb [sb] STATE #90 rst=0 load=1 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0x2348 ACTUAL q=0x2348 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 941000: uvm_test_top.env.sb [sb] STATE #91 rst=0 load=0 seed=0xf168 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 951000: uvm_test_top.env.sb [sb] STATE #92 rst=0 load=0 seed=0xed72 en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 961000: uvm_test_top.env.sb [sb] STATE #93 rst=0 load=0 seed=0xdcbf en=1 taps=0xb400: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 971000: uvm_test_top.env.sb [sb] STATE #94 rst=0 load=0 seed=0xf956 en=1 taps=0xb400: EXPECTED q=0x0008 ACTUAL q=0x0008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 981000: uvm_test_top.env.sb [sb] STATE #95 rst=0 load=0 seed=0xedee en=1 taps=0xb400: EXPECTED q=0x0010 ACTUAL q=0x0010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 991000: uvm_test_top.env.sb [sb] STATE #96 rst=0 load=0 seed=0xced2 en=1 taps=0xb400: EXPECTED q=0x0020 ACTUAL q=0x0020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1001000: uvm_test_top.env.sb [sb] STATE #97 rst=0 load=0 seed=0xd1af en=1 taps=0xb400: EXPECTED q=0x0040 ACTUAL q=0x0040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1011000: uvm_test_top.env.sb [sb] STATE #98 rst=1 load=1 seed=0x4321 en=1 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1021000: uvm_test_top.env.sb [sb] STATE #99 rst=1 load=1 seed=0x4321 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1031000: uvm_test_top.env.sb [sb] STATE #100 rst=0 load=1 seed=0x4321 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1041000: uvm_test_top.env.sb [sb] STATE #101 rst=0 load=0 seed=0x7f72 en=1 taps=0xb400: EXPECTED q=0x4321 ACTUAL q=0x4321 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1051000: uvm_test_top.env.sb [sb] STATE #102 rst=0 load=0 seed=0x92d0 en=1 taps=0xb400: EXPECTED q=0x8642 ACTUAL q=0x8642 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1061000: uvm_test_top.env.sb [sb] STATE #103 rst=0 load=0 seed=0x6629 en=1 taps=0xb400: EXPECTED q=0x0c84 ACTUAL q=0x0c84 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1071000: uvm_test_top.env.sb [sb] STATE #104 rst=0 load=0 seed=0xb7e5 en=1 taps=0xb400: EXPECTED q=0x1909 ACTUAL q=0x1909 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1081000: uvm_test_top.env.sb [sb] STATE #105 rst=1 load=0 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0x3213 ACTUAL q=0x3213 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1091000: uvm_test_top.env.sb [sb] STATE #106 rst=1 load=0 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1101000: uvm_test_top.env.sb [sb] STATE #107 rst=0 load=0 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1111000: uvm_test_top.env.sb [sb] STATE #108 rst=0 load=0 seed=0x63bb en=0 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1121000: uvm_test_top.env.sb [sb] STATE #109 rst=0 load=0 seed=0x9a3f en=0 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1131000: uvm_test_top.env.sb [sb] STATE #110 rst=0 load=1 seed=0x0001 en=0 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1141000: uvm_test_top.env.sb [sb] STATE #111 rst=0 load=0 seed=0xfafd en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1151000: uvm_test_top.env.sb [sb] STATE #112 rst=0 load=0 seed=0xc050 en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1161000: uvm_test_top.env.sb [sb] STATE #113 rst=0 load=0 seed=0x7807 en=1 taps=0xb400: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1171000: uvm_test_top.env.sb [sb] STATE #114 rst=0 load=0 seed=0x10b5 en=1 taps=0xb400: EXPECTED q=0x0008 ACTUAL q=0x0008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1181000: uvm_test_top.env.sb [sb] STATE #115 rst=0 load=0 seed=0xbb95 en=1 taps=0xb400: EXPECTED q=0x0010 ACTUAL q=0x0010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1191000: uvm_test_top.env.sb [sb] STATE #116 rst=0 load=0 seed=0x096b en=1 taps=0xb400: EXPECTED q=0x0020 ACTUAL q=0x0020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1201000: uvm_test_top.env.sb [sb] STATE #117 rst=0 load=0 seed=0x6cd2 en=1 taps=0xb400: EXPECTED q=0x0040 ACTUAL q=0x0040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1211000: uvm_test_top.env.sb [sb] STATE #118 rst=0 load=0 seed=0xa69d en=1 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1221000: uvm_test_top.env.sb [sb] STATE #119 rst=0 load=0 seed=0x926b en=1 taps=0xb400: EXPECTED q=0x0100 ACTUAL q=0x0100 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1231000: uvm_test_top.env.sb [sb] STATE #120 rst=0 load=0 seed=0x54af en=1 taps=0xb400: EXPECTED q=0x0200 ACTUAL q=0x0200 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1241000: uvm_test_top.env.sb [sb] STATE #121 rst=0 load=0 seed=0x4c09 en=1 taps=0xb400: EXPECTED q=0x0400 ACTUAL q=0x0400 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1251000: uvm_test_top.env.sb [sb] STATE #122 rst=0 load=0 seed=0xf149 en=1 taps=0xb400: EXPECTED q=0x0801 ACTUAL q=0x0801 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1261000: uvm_test_top.env.sb [sb] STATE #123 rst=0 load=0 seed=0x6b54 en=1 taps=0xb400: EXPECTED q=0x1002 ACTUAL q=0x1002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1271000: uvm_test_top.env.sb [sb] STATE #124 rst=0 load=0 seed=0xcd99 en=1 taps=0xb400: EXPECTED q=0x2005 ACTUAL q=0x2005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1281000: uvm_test_top.env.sb [sb] STATE #125 rst=0 load=0 seed=0x867f en=1 taps=0xb400: EXPECTED q=0x400b ACTUAL q=0x400b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1291000: uvm_test_top.env.sb [sb] STATE #126 rst=0 load=0 seed=0xfa89 en=1 taps=0xb400: EXPECTED q=0x8016 ACTUAL q=0x8016 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1301000: uvm_test_top.env.sb [sb] STATE #127 rst=0 load=0 seed=0xc6a6 en=1 taps=0xb400: EXPECTED q=0x002d ACTUAL q=0x002d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1311000: uvm_test_top.env.sb [sb] STATE #128 rst=0 load=0 seed=0x551a en=1 taps=0xb400: EXPECTED q=0x005a ACTUAL q=0x005a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1321000: uvm_test_top.env.sb [sb] STATE #129 rst=0 load=0 seed=0xaf69 en=1 taps=0xb400: EXPECTED q=0x00b4 ACTUAL q=0x00b4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1331000: uvm_test_top.env.sb [sb] STATE #130 rst=0 load=0 seed=0xfe1d en=1 taps=0xb400: EXPECTED q=0x0168 ACTUAL q=0x0168 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1341000: uvm_test_top.env.sb [sb] STATE #131 rst=0 load=0 seed=0xd837 en=1 taps=0xb400: EXPECTED q=0x02d0 ACTUAL q=0x02d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1351000: uvm_test_top.env.sb [sb] STATE #132 rst=0 load=0 seed=0x1a34 en=1 taps=0xb400: EXPECTED q=0x05a0 ACTUAL q=0x05a0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1361000: uvm_test_top.env.sb [sb] STATE #133 rst=0 load=0 seed=0xe0ad en=1 taps=0xb400: EXPECTED q=0x0b41 ACTUAL q=0x0b41 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1371000: uvm_test_top.env.sb [sb] STATE #134 rst=0 load=0 seed=0x2867 en=1 taps=0xb400: EXPECTED q=0x1682 ACTUAL q=0x1682 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1381000: uvm_test_top.env.sb [sb] STATE #135 rst=0 load=0 seed=0x74e4 en=1 taps=0xb400: EXPECTED q=0x2d04 ACTUAL q=0x2d04 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1391000: uvm_test_top.env.sb [sb] STATE #136 rst=0 load=0 seed=0x0434 en=1 taps=0xb400: EXPECTED q=0x5a08 ACTUAL q=0x5a08 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1401000: uvm_test_top.env.sb [sb] STATE #137 rst=0 load=0 seed=0x9fb1 en=1 taps=0xb400: EXPECTED q=0xb411 ACTUAL q=0xb411 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1411000: uvm_test_top.env.sb [sb] STATE #138 rst=0 load=0 seed=0x5c7e en=1 taps=0xb400: EXPECTED q=0x6822 ACTUAL q=0x6822 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1421000: uvm_test_top.env.sb [sb] STATE #139 rst=0 load=0 seed=0x8780 en=1 taps=0xb400: EXPECTED q=0xd045 ACTUAL q=0xd045 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1431000: uvm_test_top.env.sb [sb] STATE #140 rst=0 load=0 seed=0x1b8a en=1 taps=0xb400: EXPECTED q=0xa08a ACTUAL q=0xa08a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1441000: uvm_test_top.env.sb [sb] STATE #141 rst=0 load=0 seed=0xf2ba en=1 taps=0xb400: EXPECTED q=0x4114 ACTUAL q=0x4114 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1451000: uvm_test_top.env.sb [sb] STATE #142 rst=0 load=0 seed=0xfde2 en=1 taps=0xb400: EXPECTED q=0x8228 ACTUAL q=0x8228 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1461000: uvm_test_top.env.sb [sb] STATE #143 rst=0 load=0 seed=0xf21e en=1 taps=0xb400: EXPECTED q=0x0451 ACTUAL q=0x0451 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1471000: uvm_test_top.env.sb [sb] STATE #144 rst=0 load=0 seed=0x106f en=1 taps=0xb400: EXPECTED q=0x08a3 ACTUAL q=0x08a3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1481000: uvm_test_top.env.sb [sb] STATE #145 rst=0 load=0 seed=0xe1ad en=1 taps=0xb400: EXPECTED q=0x1146 ACTUAL q=0x1146 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1491000: uvm_test_top.env.sb [sb] STATE #146 rst=0 load=0 seed=0x6adc en=1 taps=0xb400: EXPECTED q=0x228d ACTUAL q=0x228d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1501000: uvm_test_top.env.sb [sb] STATE #147 rst=0 load=0 seed=0x2b15 en=1 taps=0xb400: EXPECTED q=0x451b ACTUAL q=0x451b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1511000: uvm_test_top.env.sb [sb] STATE #148 rst=0 load=0 seed=0x899b en=1 taps=0xb400: EXPECTED q=0x8a37 ACTUAL q=0x8a37 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1521000: uvm_test_top.env.sb [sb] STATE #149 rst=0 load=0 seed=0xfea1 en=1 taps=0xb400: EXPECTED q=0x146f ACTUAL q=0x146f MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1531000: uvm_test_top.env.sb [sb] STATE #150 rst=0 load=0 seed=0x30c3 en=1 taps=0xb400: EXPECTED q=0x28de ACTUAL q=0x28de MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1541000: uvm_test_top.env.sb [sb] STATE #151 rst=0 load=0 seed=0x83b8 en=1 taps=0xb400: EXPECTED q=0x51bd ACTUAL q=0x51bd MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1551000: uvm_test_top.env.sb [sb] STATE #152 rst=0 load=0 seed=0xb0b2 en=1 taps=0xb400: EXPECTED q=0xa37b ACTUAL q=0xa37b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1561000: uvm_test_top.env.sb [sb] STATE #153 rst=0 load=0 seed=0x5b0a en=1 taps=0xb400: EXPECTED q=0x46f6 ACTUAL q=0x46f6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1571000: uvm_test_top.env.sb [sb] STATE #154 rst=0 load=0 seed=0xc141 en=1 taps=0xb400: EXPECTED q=0x8ded ACTUAL q=0x8ded MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1581000: uvm_test_top.env.sb [sb] STATE #155 rst=0 load=0 seed=0x08e0 en=1 taps=0xb400: EXPECTED q=0x1bda ACTUAL q=0x1bda MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1591000: uvm_test_top.env.sb [sb] STATE #156 rst=0 load=0 seed=0x64a5 en=1 taps=0xb400: EXPECTED q=0x37b5 ACTUAL q=0x37b5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1601000: uvm_test_top.env.sb [sb] STATE #157 rst=0 load=0 seed=0xacd4 en=1 taps=0xb400: EXPECTED q=0x6f6b ACTUAL q=0x6f6b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1611000: uvm_test_top.env.sb [sb] STATE #158 rst=0 load=0 seed=0x48cf en=1 taps=0xb400: EXPECTED q=0xded6 ACTUAL q=0xded6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1621000: uvm_test_top.env.sb [sb] STATE #159 rst=0 load=0 seed=0x4acb en=1 taps=0xb400: EXPECTED q=0xbdad ACTUAL q=0xbdad MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1631000: uvm_test_top.env.sb [sb] STATE #160 rst=0 load=0 seed=0x2793 en=1 taps=0xb400: EXPECTED q=0x7b5a ACTUAL q=0x7b5a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1641000: uvm_test_top.env.sb [sb] STATE #161 rst=0 load=0 seed=0xc3c9 en=1 taps=0xb400: EXPECTED q=0xf6b4 ACTUAL q=0xf6b4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1651000: uvm_test_top.env.sb [sb] STATE #162 rst=0 load=0 seed=0x06b5 en=1 taps=0xb400: EXPECTED q=0xed68 ACTUAL q=0xed68 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1661000: uvm_test_top.env.sb [sb] STATE #163 rst=0 load=0 seed=0x3d46 en=1 taps=0xb400: EXPECTED q=0xdad1 ACTUAL q=0xdad1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1671000: uvm_test_top.env.sb [sb] STATE #164 rst=0 load=0 seed=0xcabe en=1 taps=0xb400: EXPECTED q=0xb5a2 ACTUAL q=0xb5a2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1681000: uvm_test_top.env.sb [sb] STATE #165 rst=0 load=0 seed=0x7643 en=1 taps=0xb400: EXPECTED q=0x6b44 ACTUAL q=0x6b44 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1691000: uvm_test_top.env.sb [sb] STATE #166 rst=0 load=0 seed=0x5f79 en=1 taps=0xb400: EXPECTED q=0xd689 ACTUAL q=0xd689 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1701000: uvm_test_top.env.sb [sb] STATE #167 rst=0 load=0 seed=0x07da en=1 taps=0xb400: EXPECTED q=0xad13 ACTUAL q=0xad13 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1711000: uvm_test_top.env.sb [sb] STATE #168 rst=0 load=0 seed=0x6f28 en=1 taps=0xb400: EXPECTED q=0x5a27 ACTUAL q=0x5a27 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1721000: uvm_test_top.env.sb [sb] STATE #169 rst=0 load=0 seed=0x1bdb en=1 taps=0xb400: EXPECTED q=0xb44f ACTUAL q=0xb44f MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1731000: uvm_test_top.env.sb [sb] STATE #170 rst=0 load=0 seed=0xc6bc en=1 taps=0xb400: EXPECTED q=0x689e ACTUAL q=0x689e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1741000: uvm_test_top.env.sb [sb] STATE #171 rst=0 load=0 seed=0x164c en=1 taps=0xb400: EXPECTED q=0xd13d ACTUAL q=0xd13d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1751000: uvm_test_top.env.sb [sb] STATE #172 rst=0 load=0 seed=0xe116 en=1 taps=0xb400: EXPECTED q=0xa27a ACTUAL q=0xa27a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1761000: uvm_test_top.env.sb [sb] STATE #173 rst=0 load=0 seed=0x4095 en=1 taps=0xb400: EXPECTED q=0x44f4 ACTUAL q=0x44f4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1771000: uvm_test_top.env.sb [sb] STATE #174 rst=0 load=0 seed=0xc157 en=1 taps=0xb400: EXPECTED q=0x89e9 ACTUAL q=0x89e9 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1781000: uvm_test_top.env.sb [sb] STATE #175 rst=0 load=0 seed=0xdf57 en=1 taps=0xb400: EXPECTED q=0x13d3 ACTUAL q=0x13d3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1791000: uvm_test_top.env.sb [sb] STATE #176 rst=0 load=0 seed=0x44de en=1 taps=0xb400: EXPECTED q=0x27a7 ACTUAL q=0x27a7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1801000: uvm_test_top.env.sb [sb] STATE #177 rst=0 load=0 seed=0x9385 en=1 taps=0xb400: EXPECTED q=0x4f4e ACTUAL q=0x4f4e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1811000: uvm_test_top.env.sb [sb] STATE #178 rst=0 load=0 seed=0xcef0 en=1 taps=0xb400: EXPECTED q=0x9e9d ACTUAL q=0x9e9d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1821000: uvm_test_top.env.sb [sb] STATE #179 rst=0 load=0 seed=0x04df en=1 taps=0xb400: EXPECTED q=0x3d3b ACTUAL q=0x3d3b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1831000: uvm_test_top.env.sb [sb] STATE #180 rst=0 load=0 seed=0xda67 en=1 taps=0xb400: EXPECTED q=0x7a77 ACTUAL q=0x7a77 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1841000: uvm_test_top.env.sb [sb] STATE #181 rst=0 load=0 seed=0x93e9 en=1 taps=0xb400: EXPECTED q=0xf4ee ACTUAL q=0xf4ee MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1851000: uvm_test_top.env.sb [sb] STATE #182 rst=0 load=0 seed=0x2b45 en=1 taps=0xb400: EXPECTED q=0xe9dc ACTUAL q=0xe9dc MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1861000: uvm_test_top.env.sb [sb] STATE #183 rst=0 load=0 seed=0x5900 en=1 taps=0xb400: EXPECTED q=0xd3b8 ACTUAL q=0xd3b8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1871000: uvm_test_top.env.sb [sb] STATE #184 rst=0 load=0 seed=0xce5a en=1 taps=0xb400: EXPECTED q=0xa770 ACTUAL q=0xa770 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1881000: uvm_test_top.env.sb [sb] STATE #185 rst=0 load=0 seed=0x73f2 en=1 taps=0xb400: EXPECTED q=0x4ee1 ACTUAL q=0x4ee1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1891000: uvm_test_top.env.sb [sb] STATE #186 rst=0 load=0 seed=0x50e0 en=1 taps=0xb400: EXPECTED q=0x9dc3 ACTUAL q=0x9dc3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1901000: uvm_test_top.env.sb [sb] STATE #187 rst=0 load=0 seed=0xd0e3 en=1 taps=0xb400: EXPECTED q=0x3b87 ACTUAL q=0x3b87 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1911000: uvm_test_top.env.sb [sb] STATE #188 rst=0 load=0 seed=0xd731 en=1 taps=0xb400: EXPECTED q=0x770e ACTUAL q=0x770e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1921000: uvm_test_top.env.sb [sb] STATE #189 rst=0 load=0 seed=0x96fc en=1 taps=0xb400: EXPECTED q=0xee1d ACTUAL q=0xee1d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1931000: uvm_test_top.env.sb [sb] STATE #190 rst=0 load=0 seed=0x2ea6 en=1 taps=0xb400: EXPECTED q=0xdc3b ACTUAL q=0xdc3b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1941000: uvm_test_top.env.sb [sb] STATE #191 rst=0 load=0 seed=0x9008 en=1 taps=0xb400: EXPECTED q=0xb877 ACTUAL q=0xb877 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1951000: uvm_test_top.env.sb [sb] STATE #192 rst=0 load=0 seed=0x2282 en=1 taps=0xb400: EXPECTED q=0x70ef ACTUAL q=0x70ef MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1961000: uvm_test_top.env.sb [sb] STATE #193 rst=0 load=0 seed=0x49ce en=1 taps=0xb400: EXPECTED q=0xe1de ACTUAL q=0xe1de MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1971000: uvm_test_top.env.sb [sb] STATE #194 rst=0 load=0 seed=0x43e1 en=1 taps=0xb400: EXPECTED q=0xc3bc ACTUAL q=0xc3bc MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1981000: uvm_test_top.env.sb [sb] STATE #195 rst=0 load=0 seed=0x1bd5 en=1 taps=0xb400: EXPECTED q=0x8779 ACTUAL q=0x8779 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 1991000: uvm_test_top.env.sb [sb] STATE #196 rst=0 load=0 seed=0x1c44 en=1 taps=0xb400: EXPECTED q=0x0ef2 ACTUAL q=0x0ef2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 2001000: uvm_test_top.env.sb [sb] STATE #197 rst=0 load=0 seed=0x6f80 en=1 taps=0xb400: EXPECTED q=0x1de5 ACTUAL q=0x1de5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 2011000: uvm_test_top.env.sb [sb] STATE #198 rst=0 load=0 seed=0x7241 en=1 taps=0xb400: EXPECTED q=0x3bca ACTUAL q=0x3bca MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 2021000: uvm_test_top.env.sb [sb] STATE #199 rst=0 load=0 seed=0x4395 en=1 taps=0xb400: EXPECTED q=0x7794 ACTUAL q=0x7794 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 2031000: uvm_test_top.env.sb [sb] STATE #200 rst=0 load=0 seed=0x1fd3 en=1 taps=0xb400: EXPECTED q=0xef29 ACTUAL q=0xef29 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(92) @ 656481000: uvm_test_top.env.sb [sb] PERIOD: state 0x0001 came back after EXPECTED 65535 steps, ACTUAL 65535 steps  MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 656541000: uvm_test_top.env.sb [sb] STATE #65651 rst=0 load=1 seed=0x8001 en=0 taps=0x0000: EXPECTED q=0x0020 ACTUAL q=0x0020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 656781000: uvm_test_top.env.sb [sb] STATE #65675 rst=0 load=1 seed=0xace1 en=0 taps=0xd008: EXPECTED q=0x0000 ACTUAL q=0x0000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 657191000: uvm_test_top.env.sb [sb] STATE #65716 rst=0 load=1 seed=0xace1 en=0 taps=0x0001: EXPECTED q=0xa4a5 ACTUAL q=0xa4a5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 657601000: uvm_test_top.env.sb [sb] STATE #65757 rst=0 load=1 seed=0xace1 en=0 taps=0xffff: EXPECTED q=0xffff ACTUAL q=0xffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658031000: uvm_test_top.env.sb [sb] STATE #65800 rst=0 load=1 seed=0x3a13 en=1 taps=0xb400: EXPECTED q=0x70aa ACTUAL q=0x70aa MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658041000: uvm_test_top.env.sb [sb] STATE #65801 rst=0 load=1 seed=0x0be1 en=0 taps=0xb400: EXPECTED q=0x3a13 ACTUAL q=0x3a13 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658131000: uvm_test_top.env.sb [sb] STATE #65810 rst=0 load=1 seed=0x01a9 en=0 taps=0x0000: EXPECTED q=0x7c20 ACTUAL q=0x7c20 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658151000: uvm_test_top.env.sb [sb] STATE #65812 rst=0 load=1 seed=0xd57b en=1 taps=0x0000: EXPECTED q=0x0352 ACTUAL q=0x0352 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658331000: uvm_test_top.env.sb [sb] STATE #65830 rst=0 load=1 seed=0x0000 en=0 taps=0xb400: EXPECTED q=0x7c86 ACTUAL q=0x7c86 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658351000: uvm_test_top.env.sb [sb] STATE #65832 rst=0 load=1 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658451000: uvm_test_top.env.sb [sb] STATE #65842 rst=0 load=1 seed=0xfcc7 en=1 taps=0xb400: EXPECTED q=0x0080 ACTUAL q=0x0080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658571000: uvm_test_top.env.sb [sb] STATE #65854 rst=0 load=1 seed=0xa9c1 en=1 taps=0xed1e: EXPECTED q=0x8efb ACTUAL q=0x8efb MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658621000: uvm_test_top.env.sb [sb] STATE #65859 rst=0 load=1 seed=0x848d en=0 taps=0xb400: EXPECTED q=0x4e0b ACTUAL q=0x4e0b MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658641000: uvm_test_top.env.sb [sb] STATE #65861 rst=0 load=1 seed=0xa8e4 en=1 taps=0xb400: EXPECTED q=0x091a ACTUAL q=0x091a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658731000: uvm_test_top.env.sb [sb] STATE #65870 rst=0 load=1 seed=0xb46c en=1 taps=0xb400: EXPECTED q=0xe450 ACTUAL q=0xe450 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658881000: uvm_test_top.env.sb [sb] STATE #65885 rst=0 load=1 seed=0x790b en=1 taps=0xb400: EXPECTED q=0x6259 ACTUAL q=0x6259 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658931000: uvm_test_top.env.sb [sb] STATE #65890 rst=0 load=1 seed=0x8931 en=1 taps=0xf08a: EXPECTED q=0xc85f ACTUAL q=0xc85f MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658951000: uvm_test_top.env.sb [sb] STATE #65892 rst=0 load=1 seed=0xdf1d en=0 taps=0xc607: EXPECTED q=0x1262 ACTUAL q=0x1262 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 658991000: uvm_test_top.env.sb [sb] STATE #65896 rst=0 load=1 seed=0x8fcd en=1 taps=0xc607: EXPECTED q=0xf8e9 ACTUAL q=0xf8e9 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659001000: uvm_test_top.env.sb [sb] STATE #65897 rst=0 load=1 seed=0x4b2a en=1 taps=0xc607: EXPECTED q=0x8fcd ACTUAL q=0x8fcd MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659061000: uvm_test_top.env.sb [sb] STATE #65903 rst=0 load=1 seed=0x17c5 en=1 taps=0xc607: EXPECTED q=0xb2ae ACTUAL q=0xb2ae MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659071000: uvm_test_top.env.sb [sb] STATE #65904 rst=1 load=0 seed=0x5a5c en=1 taps=0xc607: EXPECTED q=0x17c5 ACTUAL q=0x17c5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659081000: uvm_test_top.env.sb [sb] STATE #65905 rst=1 load=0 seed=0x5a5c en=1 taps=0xc607: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659161000: uvm_test_top.env.sb [sb] STATE #65913 rst=0 load=1 seed=0x3d01 en=1 taps=0xc607: EXPECTED q=0x0019 ACTUAL q=0x0019 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659251000: uvm_test_top.env.sb [sb] STATE #65922 rst=0 load=1 seed=0x0000 en=1 taps=0xb556: EXPECTED q=0x016e ACTUAL q=0x016e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659301000: uvm_test_top.env.sb [sb] STATE #65927 rst=0 load=1 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0x000a ACTUAL q=0x000a MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659311000: uvm_test_top.env.sb [sb] STATE #65928 rst=0 load=1 seed=0xa4a7 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659501000: uvm_test_top.env.sb [sb] STATE #65947 rst=0 load=1 seed=0x0000 en=1 taps=0x5157: EXPECTED q=0xe1ff ACTUAL q=0xe1ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659511000: uvm_test_top.env.sb [sb] STATE #65948 rst=0 load=1 seed=0xbb4d en=1 taps=0x5157: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659561000: uvm_test_top.env.sb [sb] STATE #65953 rst=0 load=1 seed=0x2d2d en=1 taps=0xb400: EXPECTED q=0xb4de ACTUAL q=0xb4de MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659691000: uvm_test_top.env.sb [sb] STATE #65966 rst=0 load=1 seed=0x24c6 en=1 taps=0xb400: EXPECTED q=0x5aaa ACTUAL q=0x5aaa MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659761000: uvm_test_top.env.sb [sb] STATE #65973 rst=1 load=0 seed=0x28c4 en=1 taps=0xb400: EXPECTED q=0x3182 ACTUAL q=0x3182 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659771000: uvm_test_top.env.sb [sb] STATE #65974 rst=1 load=0 seed=0x28c4 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659791000: uvm_test_top.env.sb [sb] STATE #65976 rst=1 load=1 seed=0x3605 en=1 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659801000: uvm_test_top.env.sb [sb] STATE #65977 rst=1 load=1 seed=0x3605 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659811000: uvm_test_top.env.sb [sb] STATE #65978 rst=0 load=1 seed=0x3605 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659861000: uvm_test_top.env.sb [sb] STATE #65983 rst=0 load=1 seed=0x9faa en=1 taps=0xb400: EXPECTED q=0xb02c ACTUAL q=0xb02c MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659881000: uvm_test_top.env.sb [sb] STATE #65985 rst=1 load=0 seed=0x80de en=1 taps=0xb400: EXPECTED q=0x9faa ACTUAL q=0x9faa MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659891000: uvm_test_top.env.sb [sb] STATE #65986 rst=1 load=0 seed=0x80de en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659911000: uvm_test_top.env.sb [sb] STATE #65988 rst=0 load=1 seed=0xffff en=0 taps=0xb400: EXPECTED q=0x0002 ACTUAL q=0x0002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659951000: uvm_test_top.env.sb [sb] STATE #65992 rst=0 load=1 seed=0x0000 en=1 taps=0xb400: EXPECTED q=0xfffc ACTUAL q=0xfffc MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 659991000: uvm_test_top.env.sb [sb] STATE #65996 rst=0 load=1 seed=0xf10c en=0 taps=0xb7c7: EXPECTED q=0x0004 ACTUAL q=0x0004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660031000: uvm_test_top.env.sb [sb] STATE #66000 rst=0 load=1 seed=0x012c en=1 taps=0xb7c7: EXPECTED q=0xc432 ACTUAL q=0xc432 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660101000: uvm_test_top.env.sb [sb] STATE #66007 rst=1 load=0 seed=0x0000 en=1 taps=0xb7c7: EXPECTED q=0x12c0 ACTUAL q=0x12c0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660111000: uvm_test_top.env.sb [sb] STATE #66008 rst=1 load=0 seed=0x0000 en=1 taps=0xb7c7: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660131000: uvm_test_top.env.sb [sb] STATE #66010 rst=0 load=1 seed=0x0000 en=1 taps=0xb7c7: EXPECTED q=0x0003 ACTUAL q=0x0003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660201000: uvm_test_top.env.sb [sb] STATE #66017 rst=0 load=1 seed=0x2994 en=0 taps=0x0000: EXPECTED q=0x0018 ACTUAL q=0x0018 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660211000: uvm_test_top.env.sb [sb] STATE #66018 rst=0 load=1 seed=0xffff en=1 taps=0x0000: EXPECTED q=0x2994 ACTUAL q=0x2994 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660221000: uvm_test_top.env.sb [sb] STATE #66019 rst=0 load=1 seed=0x462b en=1 taps=0x0000: EXPECTED q=0xffff ACTUAL q=0xffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660261000: uvm_test_top.env.sb [sb] STATE #66023 rst=0 load=1 seed=0xffff en=0 taps=0x0000: EXPECTED q=0x3158 ACTUAL q=0x3158 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660271000: uvm_test_top.env.sb [sb] STATE #66024 rst=1 load=0 seed=0xffff en=1 taps=0x0000: EXPECTED q=0xffff ACTUAL q=0xffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660281000: uvm_test_top.env.sb [sb] STATE #66025 rst=1 load=0 seed=0xffff en=1 taps=0x0000: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660411000: uvm_test_top.env.sb [sb] STATE #66038 rst=1 load=1 seed=0x5617 en=0 taps=0x0000: EXPECTED q=0x0200 ACTUAL q=0x0200 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660421000: uvm_test_top.env.sb [sb] STATE #66039 rst=1 load=1 seed=0x5617 en=0 taps=0x0000: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660431000: uvm_test_top.env.sb [sb] STATE #66040 rst=0 load=1 seed=0x5617 en=0 taps=0x0000: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660441000: uvm_test_top.env.sb [sb] STATE #66041 rst=0 load=1 seed=0x08db en=1 taps=0x0000: EXPECTED q=0x5617 ACTUAL q=0x5617 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660531000: uvm_test_top.env.sb [sb] STATE #66050 rst=0 load=1 seed=0x1420 en=1 taps=0xb400: EXPECTED q=0xdb00 ACTUAL q=0xdb00 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660581000: uvm_test_top.env.sb [sb] STATE #66055 rst=0 load=1 seed=0x26b2 en=1 taps=0xb400: EXPECTED q=0x4206 ACTUAL q=0x4206 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660591000: uvm_test_top.env.sb [sb] STATE #66056 rst=0 load=1 seed=0x45a4 en=1 taps=0xb400: EXPECTED q=0x26b2 ACTUAL q=0x26b2 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660671000: uvm_test_top.env.sb [sb] STATE #66064 rst=0 load=1 seed=0x6e9f en=1 taps=0x66b6: EXPECTED q=0xb49e ACTUAL q=0xb49e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660691000: uvm_test_top.env.sb [sb] STATE #66066 rst=0 load=1 seed=0xa50b en=1 taps=0x66b6: EXPECTED q=0xdd3e ACTUAL q=0xdd3e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660761000: uvm_test_top.env.sb [sb] STATE #66073 rst=0 load=1 seed=0xffff en=1 taps=0xb400: EXPECTED q=0x285d ACTUAL q=0x285d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660821000: uvm_test_top.env.sb [sb] STATE #66079 rst=0 load=1 seed=0xf3ed en=0 taps=0xb400: EXPECTED q=0xfffc ACTUAL q=0xfffc MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 660841000: uvm_test_top.env.sb [sb] STATE #66081 rst=0 load=1 seed=0x4b0b en=1 taps=0xb400: EXPECTED q=0xe7db ACTUAL q=0xe7db MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661031000: uvm_test_top.env.sb [sb] STATE #66100 rst=0 load=1 seed=0x4f43 en=1 taps=0xb400: EXPECTED q=0xd785 ACTUAL q=0xd785 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661121000: uvm_test_top.env.sb [sb] STATE #66109 rst=1 load=0 seed=0xffff en=1 taps=0x0339: EXPECTED q=0xe87d ACTUAL q=0xe87d MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661131000: uvm_test_top.env.sb [sb] STATE #66110 rst=1 load=0 seed=0xffff en=1 taps=0x0339: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661191000: uvm_test_top.env.sb [sb] STATE #66116 rst=0 load=1 seed=0x396e en=1 taps=0x0339: EXPECTED q=0x0007 ACTUAL q=0x0007 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661201000: uvm_test_top.env.sb [sb] STATE #66117 rst=0 load=1 seed=0x6972 en=1 taps=0x0339: EXPECTED q=0x396e ACTUAL q=0x396e MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661211000: uvm_test_top.env.sb [sb] STATE #66118 rst=0 load=1 seed=0x0751 en=1 taps=0x0339: EXPECTED q=0x6972 ACTUAL q=0x6972 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661301000: uvm_test_top.env.sb [sb] STATE #66127 rst=1 load=1 seed=0x95d3 en=1 taps=0xb400: EXPECTED q=0xea39 ACTUAL q=0xea39 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661311000: uvm_test_top.env.sb [sb] STATE #66128 rst=1 load=1 seed=0x95d3 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661321000: uvm_test_top.env.sb [sb] STATE #66129 rst=0 load=1 seed=0x95d3 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661351000: uvm_test_top.env.sb [sb] STATE #66132 rst=0 load=1 seed=0x02c8 en=0 taps=0xb400: EXPECTED q=0x574f ACTUAL q=0x574f MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661361000: uvm_test_top.env.sb [sb] STATE #66133 rst=0 load=1 seed=0x035d en=1 taps=0xb400: EXPECTED q=0x02c8 ACTUAL q=0x02c8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661571000: uvm_test_top.env.sb [sb] STATE #66154 rst=1 load=1 seed=0xad02 en=1 taps=0xb400: EXPECTED q=0xafed ACTUAL q=0xafed MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661581000: uvm_test_top.env.sb [sb] STATE #66155 rst=1 load=1 seed=0xad02 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661591000: uvm_test_top.env.sb [sb] STATE #66156 rst=0 load=1 seed=0xad02 en=1 taps=0xb400: EXPECTED q=0x0001 ACTUAL q=0x0001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661611000: uvm_test_top.env.sb [sb] STATE #66158 rst=0 load=1 seed=0xd127 en=1 taps=0xb400: EXPECTED q=0xad02 ACTUAL q=0xad02 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661741000: uvm_test_top.env.sb [sb] STATE #66171 rst=0 load=1 seed=0x7715 en=1 taps=0xb400: EXPECTED q=0x39c3 ACTUAL q=0x39c3 MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661851000: uvm_test_top.env.sb [sb] STATE #66182 rst=0 load=1 seed=0x3150 en=0 taps=0xb400: EXPECTED q=0xc57c ACTUAL q=0xc57c MATCHED
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(63) @ 661921000: uvm_test_top.env.sb [sb] STATE #66189 rst=0 load=1 seed=0x1719 en=1 taps=0xb400: EXPECTED q=0x5415 ACTUAL q=0x5415 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 662251000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/lfsr/tb/chk/lf_sb.sv(118) @ 662251000: uvm_test_top.env.sb [sb] summary: clocks_checked=66222 matched=66222 mismatched=0 resets=29 loads=71 steps=66005 period_ok=1 period_bad=0 cg_lf=100.0% cg_seed=100.0% cg_rst=100.0% cg_period=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  288
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   284
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 662251 ns  Iteration: 55  Instance: /top
+---- summary (lf_demo_test)
+summary: clocks_checked=66222 matched=66222 mismatched=0 resets=29 loads=71 steps=66005 period_ok=1 period_bad=0 cg_lf=100.0% cg_seed=100.0% cg_rst=100.0% cg_period=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
