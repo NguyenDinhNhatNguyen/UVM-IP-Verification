@@ -1,0 +1,650 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=cd_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.cd_cfg_pkg(fast)
+# Loading work.cd_tlm_pkg(fast)
+# Loading work.cd_seq_pkg(fast)
+# Loading work.cd_chk_pkg(fast)
+# Loading work.cd_agent_pkg(fast)
+# Loading work.cd_env_pkg(fast)
+# Loading work.cd_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.cd_if(fast)
+# Loading work.clk_div(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test cd_demo_test...
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36000: uvm_test_top.env.sb [sb] EDGE #1 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 41000: uvm_test_top.env.sb [sb] EDGE #2 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46000: uvm_test_top.env.sb [sb] EDGE #3 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 51000: uvm_test_top.env.sb [sb] EDGE #4 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56000: uvm_test_top.env.sb [sb] EDGE #5 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61000: uvm_test_top.env.sb [sb] EDGE #6 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66000: uvm_test_top.env.sb [sb] EDGE #7 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71000: uvm_test_top.env.sb [sb] EDGE #8 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 76000: uvm_test_top.env.sb [sb] EDGE #9 neg rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 81000: uvm_test_top.env.sb [sb] EDGE #10 pos rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 86000: uvm_test_top.env.sb [sb] EDGE #11 neg rst=0 we=0 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91000: uvm_test_top.env.sb [sb] EDGE #12 pos rst=0 we=0 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 96000: uvm_test_top.env.sb [sb] EDGE #13 neg rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 101000: uvm_test_top.env.sb [sb] EDGE #14 pos rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106000: uvm_test_top.env.sb [sb] EDGE #15 neg rst=0 we=0 div=225: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 111000: uvm_test_top.env.sb [sb] EDGE #16 pos rst=0 we=0 div=225: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 116000: uvm_test_top.env.sb [sb] EDGE #17 neg rst=0 we=0 div=75: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 121000: uvm_test_top.env.sb [sb] EDGE #18 pos rst=0 we=0 div=75: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 126000: uvm_test_top.env.sb [sb] EDGE #19 neg rst=0 we=0 div=217: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 131000: uvm_test_top.env.sb [sb] EDGE #20 pos rst=0 we=0 div=217: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 136000: uvm_test_top.env.sb [sb] EDGE #21 neg rst=0 we=0 div=157: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 141000: uvm_test_top.env.sb [sb] EDGE #22 pos rst=0 we=0 div=157: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 146000: uvm_test_top.env.sb [sb] EDGE #23 neg rst=0 we=0 div=141: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 151000: uvm_test_top.env.sb [sb] EDGE #24 pos rst=0 we=0 div=141: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 156000: uvm_test_top.env.sb [sb] EDGE #25 neg rst=0 we=0 div=105: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 161000: uvm_test_top.env.sb [sb] EDGE #26 pos rst=0 we=0 div=105: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 166000: uvm_test_top.env.sb [sb] EDGE #27 neg rst=0 we=0 div=18: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 171000: uvm_test_top.env.sb [sb] EDGE #28 pos rst=0 we=0 div=18: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 176000: uvm_test_top.env.sb [sb] EDGE #29 neg rst=0 we=0 div=167: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 181000: uvm_test_top.env.sb [sb] EDGE #30 pos rst=0 we=0 div=167: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 186000: uvm_test_top.env.sb [sb] EDGE #31 neg rst=0 we=0 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 191000: uvm_test_top.env.sb [sb] EDGE #32 pos rst=0 we=0 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 196000: uvm_test_top.env.sb [sb] EDGE #33 neg rst=0 we=0 div=228: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 201000: uvm_test_top.env.sb [sb] EDGE #34 pos rst=0 we=0 div=228: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 206000: uvm_test_top.env.sb [sb] EDGE #35 neg rst=0 we=0 div=72: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 211000: uvm_test_top.env.sb [sb] EDGE #36 pos rst=0 we=0 div=72: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 216000: uvm_test_top.env.sb [sb] EDGE #37 neg rst=0 we=0 div=181: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 221000: uvm_test_top.env.sb [sb] EDGE #38 pos rst=0 we=0 div=181: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 226000: uvm_test_top.env.sb [sb] EDGE #39 neg rst=0 we=0 div=113: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 231000: uvm_test_top.env.sb [sb] EDGE #40 pos rst=0 we=0 div=113: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 236000: uvm_test_top.env.sb [sb] EDGE #41 neg rst=0 we=0 div=249: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 241000: uvm_test_top.env.sb [sb] EDGE #42 pos rst=0 we=0 div=249: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 246000: uvm_test_top.env.sb [sb] EDGE #43 neg rst=0 we=0 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 251000: uvm_test_top.env.sb [sb] EDGE #44 pos rst=0 we=0 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 256000: uvm_test_top.env.sb [sb] EDGE #45 neg rst=0 we=0 div=239: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 261000: uvm_test_top.env.sb [sb] EDGE #46 pos rst=0 we=0 div=239: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 266000: uvm_test_top.env.sb [sb] EDGE #47 neg rst=0 we=0 div=41: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 271000: uvm_test_top.env.sb [sb] EDGE #48 pos rst=0 we=0 div=41: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 276000: uvm_test_top.env.sb [sb] EDGE #49 neg rst=0 we=0 div=174: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 281000: uvm_test_top.env.sb [sb] EDGE #50 pos rst=0 we=0 div=174: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 286000: uvm_test_top.env.sb [sb] EDGE #51 neg rst=0 we=0 div=193: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 291000: uvm_test_top.env.sb [sb] EDGE #52 pos rst=0 we=0 div=193: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 296000: uvm_test_top.env.sb [sb] EDGE #53 neg rst=0 we=0 div=246: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 301000: uvm_test_top.env.sb [sb] EDGE #54 pos rst=0 we=0 div=246: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 306000: uvm_test_top.env.sb [sb] EDGE #55 neg rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 311000: uvm_test_top.env.sb [sb] EDGE #56 pos rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 316000: uvm_test_top.env.sb [sb] EDGE #57 neg rst=0 we=0 div=170: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 321000: uvm_test_top.env.sb [sb] EDGE #58 pos rst=0 we=0 div=170: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 326000: uvm_test_top.env.sb [sb] EDGE #59 neg rst=0 we=0 div=174: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 331000: uvm_test_top.env.sb [sb] EDGE #60 pos rst=0 we=0 div=174: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 476000: uvm_test_top.env.sb [sb] EDGE #89 neg rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 481000: uvm_test_top.env.sb [sb] EDGE #90 pos rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 646000: uvm_test_top.env.sb [sb] EDGE #123 neg rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 651000: uvm_test_top.env.sb [sb] EDGE #124 pos rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 816000: uvm_test_top.env.sb [sb] EDGE #157 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 821000: uvm_test_top.env.sb [sb] EDGE #158 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1026000: uvm_test_top.env.sb [sb] EDGE #199 neg rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1031000: uvm_test_top.env.sb [sb] EDGE #200 pos rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1276000: uvm_test_top.env.sb [sb] EDGE #249 neg rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1281000: uvm_test_top.env.sb [sb] EDGE #250 pos rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1566000: uvm_test_top.env.sb [sb] EDGE #307 neg rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1571000: uvm_test_top.env.sb [sb] EDGE #308 pos rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1896000: uvm_test_top.env.sb [sb] EDGE #373 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 1901000: uvm_test_top.env.sb [sb] EDGE #374 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 2266000: uvm_test_top.env.sb [sb] EDGE #447 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 2271000: uvm_test_top.env.sb [sb] EDGE #448 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 2676000: uvm_test_top.env.sb [sb] EDGE #529 neg rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 2681000: uvm_test_top.env.sb [sb] EDGE #530 pos rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 3126000: uvm_test_top.env.sb [sb] EDGE #619 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 3131000: uvm_test_top.env.sb [sb] EDGE #620 pos rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 3616000: uvm_test_top.env.sb [sb] EDGE #717 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 3621000: uvm_test_top.env.sb [sb] EDGE #718 pos rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 4146000: uvm_test_top.env.sb [sb] EDGE #823 neg rst=0 we=1 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 4151000: uvm_test_top.env.sb [sb] EDGE #824 pos rst=0 we=1 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 4716000: uvm_test_top.env.sb [sb] EDGE #937 neg rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 4721000: uvm_test_top.env.sb [sb] EDGE #938 pos rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 5326000: uvm_test_top.env.sb [sb] EDGE #1059 neg rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 5331000: uvm_test_top.env.sb [sb] EDGE #1060 pos rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 5976000: uvm_test_top.env.sb [sb] EDGE #1189 neg rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 5981000: uvm_test_top.env.sb [sb] EDGE #1190 pos rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 6666000: uvm_test_top.env.sb [sb] EDGE #1327 neg rst=0 we=1 div=16: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 6671000: uvm_test_top.env.sb [sb] EDGE #1328 pos rst=0 we=1 div=16: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 7396000: uvm_test_top.env.sb [sb] EDGE #1473 neg rst=0 we=1 div=17: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 7401000: uvm_test_top.env.sb [sb] EDGE #1474 pos rst=0 we=1 div=17: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 8166000: uvm_test_top.env.sb [sb] EDGE #1627 neg rst=0 we=1 div=18: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 8171000: uvm_test_top.env.sb [sb] EDGE #1628 pos rst=0 we=1 div=18: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 8976000: uvm_test_top.env.sb [sb] EDGE #1789 neg rst=0 we=1 div=19: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 8981000: uvm_test_top.env.sb [sb] EDGE #1790 pos rst=0 we=1 div=19: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 9826000: uvm_test_top.env.sb [sb] EDGE #1959 neg rst=0 we=1 div=20: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 9831000: uvm_test_top.env.sb [sb] EDGE #1960 pos rst=0 we=1 div=20: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 10716000: uvm_test_top.env.sb [sb] EDGE #2137 neg rst=0 we=1 div=33: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 10721000: uvm_test_top.env.sb [sb] EDGE #2138 pos rst=0 we=1 div=33: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 11776000: uvm_test_top.env.sb [sb] EDGE #2349 neg rst=0 we=1 div=64: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 11781000: uvm_test_top.env.sb [sb] EDGE #2350 pos rst=0 we=1 div=64: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 13766000: uvm_test_top.env.sb [sb] EDGE #2747 neg rst=0 we=1 div=127: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 13771000: uvm_test_top.env.sb [sb] EDGE #2748 pos rst=0 we=1 div=127: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 17646000: uvm_test_top.env.sb [sb] EDGE #3523 neg rst=0 we=1 div=128: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 17651000: uvm_test_top.env.sb [sb] EDGE #3524 pos rst=0 we=1 div=128: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 21556000: uvm_test_top.env.sb [sb] EDGE #4305 neg rst=0 we=1 div=200: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 21561000: uvm_test_top.env.sb [sb] EDGE #4306 pos rst=0 we=1 div=200: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 27626000: uvm_test_top.env.sb [sb] EDGE #5519 neg rst=0 we=1 div=255: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 27631000: uvm_test_top.env.sb [sb] EDGE #5520 pos rst=0 we=1 div=255: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35346000: uvm_test_top.env.sb [sb] EDGE #7063 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35351000: uvm_test_top.env.sb [sb] EDGE #7064 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35396000: uvm_test_top.env.sb [sb] EDGE #7073 neg rst=0 we=1 div=8: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35401000: uvm_test_top.env.sb [sb] EDGE #7074 pos rst=0 we=1 div=8: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35456000: uvm_test_top.env.sb [sb] EDGE #7085 neg rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35461000: uvm_test_top.env.sb [sb] EDGE #7086 pos rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35496000: uvm_test_top.env.sb [sb] EDGE #7093 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35501000: uvm_test_top.env.sb [sb] EDGE #7094 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35516000: uvm_test_top.env.sb [sb] EDGE #7097 neg rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35521000: uvm_test_top.env.sb [sb] EDGE #7098 pos rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35526000: uvm_test_top.env.sb [sb] EDGE #7099 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35531000: uvm_test_top.env.sb [sb] EDGE #7100 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35536000: uvm_test_top.env.sb [sb] EDGE #7101 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35541000: uvm_test_top.env.sb [sb] EDGE #7102 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35656000: uvm_test_top.env.sb [sb] EDGE #7125 neg rst=0 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35661000: uvm_test_top.env.sb [sb] EDGE #7126 pos rst=0 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35736000: uvm_test_top.env.sb [sb] EDGE #7141 neg rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35741000: uvm_test_top.env.sb [sb] EDGE #7142 pos rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35946000: uvm_test_top.env.sb [sb] EDGE #7183 neg rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 35951000: uvm_test_top.env.sb [sb] EDGE #7184 pos rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36046000: uvm_test_top.env.sb [sb] EDGE #7203 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36051000: uvm_test_top.env.sb [sb] EDGE #7204 pos rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36356000: uvm_test_top.env.sb [sb] EDGE #7265 neg rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36361000: uvm_test_top.env.sb [sb] EDGE #7266 pos rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36446000: uvm_test_top.env.sb [sb] EDGE #7283 neg rst=1 we=0 div=19: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36451000: uvm_test_top.env.sb [sb] EDGE #7284 pos rst=1 we=0 div=19: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36456000: uvm_test_top.env.sb [sb] EDGE #7285 neg rst=1 we=0 div=19: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36461000: uvm_test_top.env.sb [sb] EDGE #7286 pos rst=1 we=0 div=19: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36596000: uvm_test_top.env.sb [sb] EDGE #7313 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36601000: uvm_test_top.env.sb [sb] EDGE #7314 pos rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36656000: uvm_test_top.env.sb [sb] EDGE #7325 neg rst=1 we=0 div=99: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36661000: uvm_test_top.env.sb [sb] EDGE #7326 pos rst=1 we=0 div=99: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36666000: uvm_test_top.env.sb [sb] EDGE #7327 neg rst=1 we=0 div=99: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36671000: uvm_test_top.env.sb [sb] EDGE #7328 pos rst=1 we=0 div=99: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36776000: uvm_test_top.env.sb [sb] EDGE #7349 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36781000: uvm_test_top.env.sb [sb] EDGE #7350 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37186000: uvm_test_top.env.sb [sb] EDGE #7431 neg rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37191000: uvm_test_top.env.sb [sb] EDGE #7432 pos rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37276000: uvm_test_top.env.sb [sb] EDGE #7449 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37281000: uvm_test_top.env.sb [sb] EDGE #7450 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37306000: uvm_test_top.env.sb [sb] EDGE #7455 neg rst=1 we=0 div=190: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37311000: uvm_test_top.env.sb [sb] EDGE #7456 pos rst=1 we=0 div=190: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37316000: uvm_test_top.env.sb [sb] EDGE #7457 neg rst=1 we=0 div=190: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37321000: uvm_test_top.env.sb [sb] EDGE #7458 pos rst=1 we=0 div=190: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37356000: uvm_test_top.env.sb [sb] EDGE #7465 neg rst=0 we=1 div=153: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 37361000: uvm_test_top.env.sb [sb] EDGE #7466 pos rst=0 we=1 div=153: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 38946000: uvm_test_top.env.sb [sb] EDGE #7783 neg rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 38951000: uvm_test_top.env.sb [sb] EDGE #7784 pos rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 38986000: uvm_test_top.env.sb [sb] EDGE #7791 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 38991000: uvm_test_top.env.sb [sb] EDGE #7792 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 39246000: uvm_test_top.env.sb [sb] EDGE #7843 neg rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 39251000: uvm_test_top.env.sb [sb] EDGE #7844 pos rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 39656000: uvm_test_top.env.sb [sb] EDGE #7925 neg rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 39661000: uvm_test_top.env.sb [sb] EDGE #7926 pos rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 39936000: uvm_test_top.env.sb [sb] EDGE #7981 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 39941000: uvm_test_top.env.sb [sb] EDGE #7982 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40036000: uvm_test_top.env.sb [sb] EDGE #8001 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40041000: uvm_test_top.env.sb [sb] EDGE #8002 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40126000: uvm_test_top.env.sb [sb] EDGE #8019 neg rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40131000: uvm_test_top.env.sb [sb] EDGE #8020 pos rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40386000: uvm_test_top.env.sb [sb] EDGE #8071 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40391000: uvm_test_top.env.sb [sb] EDGE #8072 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40406000: uvm_test_top.env.sb [sb] EDGE #8075 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40411000: uvm_test_top.env.sb [sb] EDGE #8076 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40696000: uvm_test_top.env.sb [sb] EDGE #8133 neg rst=0 we=1 div=135: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 40701000: uvm_test_top.env.sb [sb] EDGE #8134 pos rst=0 we=1 div=135: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44636000: uvm_test_top.env.sb [sb] EDGE #8921 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44641000: uvm_test_top.env.sb [sb] EDGE #8922 pos rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44856000: uvm_test_top.env.sb [sb] EDGE #8965 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44861000: uvm_test_top.env.sb [sb] EDGE #8966 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44976000: uvm_test_top.env.sb [sb] EDGE #8989 neg rst=0 we=1 div=8: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44981000: uvm_test_top.env.sb [sb] EDGE #8990 pos rst=0 we=1 div=8: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 44996000: uvm_test_top.env.sb [sb] EDGE #8993 neg rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45001000: uvm_test_top.env.sb [sb] EDGE #8994 pos rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45016000: uvm_test_top.env.sb [sb] EDGE #8997 neg rst=0 we=1 div=21: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45021000: uvm_test_top.env.sb [sb] EDGE #8998 pos rst=0 we=1 div=21: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45026000: uvm_test_top.env.sb [sb] EDGE #8999 neg rst=1 we=0 div=180: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45031000: uvm_test_top.env.sb [sb] EDGE #9000 pos rst=1 we=0 div=180: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45036000: uvm_test_top.env.sb [sb] EDGE #9001 neg rst=1 we=0 div=180: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45041000: uvm_test_top.env.sb [sb] EDGE #9002 pos rst=1 we=0 div=180: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45186000: uvm_test_top.env.sb [sb] EDGE #9031 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45191000: uvm_test_top.env.sb [sb] EDGE #9032 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45326000: uvm_test_top.env.sb [sb] EDGE #9059 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45331000: uvm_test_top.env.sb [sb] EDGE #9060 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45446000: uvm_test_top.env.sb [sb] EDGE #9083 neg rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45451000: uvm_test_top.env.sb [sb] EDGE #9084 pos rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45646000: uvm_test_top.env.sb [sb] EDGE #9123 neg rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 45651000: uvm_test_top.env.sb [sb] EDGE #9124 pos rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46826000: uvm_test_top.env.sb [sb] EDGE #9359 neg rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46831000: uvm_test_top.env.sb [sb] EDGE #9360 pos rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46886000: uvm_test_top.env.sb [sb] EDGE #9371 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46891000: uvm_test_top.env.sb [sb] EDGE #9372 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46916000: uvm_test_top.env.sb [sb] EDGE #9377 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46921000: uvm_test_top.env.sb [sb] EDGE #9378 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46986000: uvm_test_top.env.sb [sb] EDGE #9391 neg rst=0 we=1 div=250: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46991000: uvm_test_top.env.sb [sb] EDGE #9392 pos rst=0 we=1 div=250: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49386000: uvm_test_top.env.sb [sb] EDGE #9871 neg rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49391000: uvm_test_top.env.sb [sb] EDGE #9872 pos rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49706000: uvm_test_top.env.sb [sb] EDGE #9935 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49711000: uvm_test_top.env.sb [sb] EDGE #9936 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49726000: uvm_test_top.env.sb [sb] EDGE #9939 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49731000: uvm_test_top.env.sb [sb] EDGE #9940 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49936000: uvm_test_top.env.sb [sb] EDGE #9981 neg rst=0 we=1 div=40: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49941000: uvm_test_top.env.sb [sb] EDGE #9982 pos rst=0 we=1 div=40: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49956000: uvm_test_top.env.sb [sb] EDGE #9985 neg rst=0 we=1 div=24: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49961000: uvm_test_top.env.sb [sb] EDGE #9986 pos rst=0 we=1 div=24: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 49996000: uvm_test_top.env.sb [sb] EDGE #9993 neg rst=0 we=1 div=35: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50001000: uvm_test_top.env.sb [sb] EDGE #9994 pos rst=0 we=1 div=35: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50656000: uvm_test_top.env.sb [sb] EDGE #10125 neg rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50661000: uvm_test_top.env.sb [sb] EDGE #10126 pos rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50736000: uvm_test_top.env.sb [sb] EDGE #10141 neg rst=1 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50741000: uvm_test_top.env.sb [sb] EDGE #10142 pos rst=1 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50746000: uvm_test_top.env.sb [sb] EDGE #10143 neg rst=1 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50751000: uvm_test_top.env.sb [sb] EDGE #10144 pos rst=1 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50756000: uvm_test_top.env.sb [sb] EDGE #10145 neg rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 50761000: uvm_test_top.env.sb [sb] EDGE #10146 pos rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 53736000: uvm_test_top.env.sb [sb] EDGE #10741 neg rst=0 we=1 div=34: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 53741000: uvm_test_top.env.sb [sb] EDGE #10742 pos rst=0 we=1 div=34: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54116000: uvm_test_top.env.sb [sb] EDGE #10817 neg rst=0 we=1 div=15: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54121000: uvm_test_top.env.sb [sb] EDGE #10818 pos rst=0 we=1 div=15: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54136000: uvm_test_top.env.sb [sb] EDGE #10821 neg rst=0 we=1 div=15: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54141000: uvm_test_top.env.sb [sb] EDGE #10822 pos rst=0 we=1 div=15: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54176000: uvm_test_top.env.sb [sb] EDGE #10829 neg rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54181000: uvm_test_top.env.sb [sb] EDGE #10830 pos rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54306000: uvm_test_top.env.sb [sb] EDGE #10855 neg rst=0 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54311000: uvm_test_top.env.sb [sb] EDGE #10856 pos rst=0 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54336000: uvm_test_top.env.sb [sb] EDGE #10861 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54341000: uvm_test_top.env.sb [sb] EDGE #10862 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54366000: uvm_test_top.env.sb [sb] EDGE #10867 neg rst=0 we=1 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54371000: uvm_test_top.env.sb [sb] EDGE #10868 pos rst=0 we=1 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54396000: uvm_test_top.env.sb [sb] EDGE #10873 neg rst=1 we=0 div=252: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54401000: uvm_test_top.env.sb [sb] EDGE #10874 pos rst=1 we=0 div=252: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54406000: uvm_test_top.env.sb [sb] EDGE #10875 neg rst=1 we=0 div=252: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54411000: uvm_test_top.env.sb [sb] EDGE #10876 pos rst=1 we=0 div=252: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54426000: uvm_test_top.env.sb [sb] EDGE #10879 neg rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54431000: uvm_test_top.env.sb [sb] EDGE #10880 pos rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54466000: uvm_test_top.env.sb [sb] EDGE #10887 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54471000: uvm_test_top.env.sb [sb] EDGE #10888 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54496000: uvm_test_top.env.sb [sb] EDGE #10893 neg rst=0 we=1 div=40: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54501000: uvm_test_top.env.sb [sb] EDGE #10894 pos rst=0 we=1 div=40: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 54996000: uvm_test_top.env.sb [sb] EDGE #10993 neg rst=1 we=0 div=176: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55001000: uvm_test_top.env.sb [sb] EDGE #10994 pos rst=1 we=0 div=176: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55006000: uvm_test_top.env.sb [sb] EDGE #10995 neg rst=1 we=0 div=176: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55011000: uvm_test_top.env.sb [sb] EDGE #10996 pos rst=1 we=0 div=176: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55086000: uvm_test_top.env.sb [sb] EDGE #11011 neg rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55091000: uvm_test_top.env.sb [sb] EDGE #11012 pos rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55136000: uvm_test_top.env.sb [sb] EDGE #11021 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55141000: uvm_test_top.env.sb [sb] EDGE #11022 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55206000: uvm_test_top.env.sb [sb] EDGE #11035 neg rst=0 we=1 div=255: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55211000: uvm_test_top.env.sb [sb] EDGE #11036 pos rst=0 we=1 div=255: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55236000: uvm_test_top.env.sb [sb] EDGE #11041 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55241000: uvm_test_top.env.sb [sb] EDGE #11042 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55376000: uvm_test_top.env.sb [sb] EDGE #11069 neg rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55381000: uvm_test_top.env.sb [sb] EDGE #11070 pos rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55416000: uvm_test_top.env.sb [sb] EDGE #11077 neg rst=0 we=1 div=27: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55421000: uvm_test_top.env.sb [sb] EDGE #11078 pos rst=0 we=1 div=27: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55446000: uvm_test_top.env.sb [sb] EDGE #11083 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55451000: uvm_test_top.env.sb [sb] EDGE #11084 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55716000: uvm_test_top.env.sb [sb] EDGE #11137 neg rst=0 we=1 div=163: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55721000: uvm_test_top.env.sb [sb] EDGE #11138 pos rst=0 we=1 div=163: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55756000: uvm_test_top.env.sb [sb] EDGE #11145 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55761000: uvm_test_top.env.sb [sb] EDGE #11146 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55816000: uvm_test_top.env.sb [sb] EDGE #11157 neg rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55821000: uvm_test_top.env.sb [sb] EDGE #11158 pos rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55846000: uvm_test_top.env.sb [sb] EDGE #11163 neg rst=0 we=1 div=10: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 55851000: uvm_test_top.env.sb [sb] EDGE #11164 pos rst=0 we=1 div=10: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56086000: uvm_test_top.env.sb [sb] EDGE #11211 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56091000: uvm_test_top.env.sb [sb] EDGE #11212 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56216000: uvm_test_top.env.sb [sb] EDGE #11237 neg rst=1 we=0 div=44: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56221000: uvm_test_top.env.sb [sb] EDGE #11238 pos rst=1 we=0 div=44: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56226000: uvm_test_top.env.sb [sb] EDGE #11239 neg rst=1 we=0 div=44: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56231000: uvm_test_top.env.sb [sb] EDGE #11240 pos rst=1 we=0 div=44: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56316000: uvm_test_top.env.sb [sb] EDGE #11257 neg rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56321000: uvm_test_top.env.sb [sb] EDGE #11258 pos rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56406000: uvm_test_top.env.sb [sb] EDGE #11275 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56411000: uvm_test_top.env.sb [sb] EDGE #11276 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56446000: uvm_test_top.env.sb [sb] EDGE #11283 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56451000: uvm_test_top.env.sb [sb] EDGE #11284 pos rst=0 we=1 div=10: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56646000: uvm_test_top.env.sb [sb] EDGE #11323 neg rst=0 we=1 div=157: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56651000: uvm_test_top.env.sb [sb] EDGE #11324 pos rst=0 we=1 div=157: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61376000: uvm_test_top.env.sb [sb] EDGE #12269 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61381000: uvm_test_top.env.sb [sb] EDGE #12270 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61526000: uvm_test_top.env.sb [sb] EDGE #12299 neg rst=0 we=1 div=3: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61531000: uvm_test_top.env.sb [sb] EDGE #12300 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61556000: uvm_test_top.env.sb [sb] EDGE #12305 neg rst=0 we=1 div=21: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61561000: uvm_test_top.env.sb [sb] EDGE #12306 pos rst=0 we=1 div=21: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61596000: uvm_test_top.env.sb [sb] EDGE #12313 neg rst=0 we=1 div=134: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61601000: uvm_test_top.env.sb [sb] EDGE #12314 pos rst=0 we=1 div=134: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 64956000: uvm_test_top.env.sb [sb] EDGE #12985 neg rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 64961000: uvm_test_top.env.sb [sb] EDGE #12986 pos rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65036000: uvm_test_top.env.sb [sb] EDGE #13001 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65041000: uvm_test_top.env.sb [sb] EDGE #13002 pos rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65146000: uvm_test_top.env.sb [sb] EDGE #13023 neg rst=1 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65151000: uvm_test_top.env.sb [sb] EDGE #13024 pos rst=1 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65156000: uvm_test_top.env.sb [sb] EDGE #13025 neg rst=1 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65161000: uvm_test_top.env.sb [sb] EDGE #13026 pos rst=1 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65166000: uvm_test_top.env.sb [sb] EDGE #13027 neg rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65171000: uvm_test_top.env.sb [sb] EDGE #13028 pos rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65226000: uvm_test_top.env.sb [sb] EDGE #13039 neg rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65231000: uvm_test_top.env.sb [sb] EDGE #13040 pos rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65346000: uvm_test_top.env.sb [sb] EDGE #13063 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65351000: uvm_test_top.env.sb [sb] EDGE #13064 pos rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65386000: uvm_test_top.env.sb [sb] EDGE #13071 neg rst=0 we=1 div=201: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 65391000: uvm_test_top.env.sb [sb] EDGE #13072 pos rst=0 we=1 div=201: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66766000: uvm_test_top.env.sb [sb] EDGE #13347 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66771000: uvm_test_top.env.sb [sb] EDGE #13348 pos rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66806000: uvm_test_top.env.sb [sb] EDGE #13355 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66811000: uvm_test_top.env.sb [sb] EDGE #13356 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66966000: uvm_test_top.env.sb [sb] EDGE #13387 neg rst=0 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66971000: uvm_test_top.env.sb [sb] EDGE #13388 pos rst=0 we=1 div=2: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66976000: uvm_test_top.env.sb [sb] EDGE #13389 neg rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66981000: uvm_test_top.env.sb [sb] EDGE #13390 pos rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67016000: uvm_test_top.env.sb [sb] EDGE #13397 neg rst=0 we=1 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67021000: uvm_test_top.env.sb [sb] EDGE #13398 pos rst=0 we=1 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67026000: uvm_test_top.env.sb [sb] EDGE #13399 neg rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67031000: uvm_test_top.env.sb [sb] EDGE #13400 pos rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67556000: uvm_test_top.env.sb [sb] EDGE #13505 neg rst=0 we=1 div=140: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67561000: uvm_test_top.env.sb [sb] EDGE #13506 pos rst=0 we=1 div=140: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67576000: uvm_test_top.env.sb [sb] EDGE #13509 neg rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 67581000: uvm_test_top.env.sb [sb] EDGE #13510 pos rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68096000: uvm_test_top.env.sb [sb] EDGE #13613 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68101000: uvm_test_top.env.sb [sb] EDGE #13614 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68116000: uvm_test_top.env.sb [sb] EDGE #13617 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68121000: uvm_test_top.env.sb [sb] EDGE #13618 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68216000: uvm_test_top.env.sb [sb] EDGE #13637 neg rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68221000: uvm_test_top.env.sb [sb] EDGE #13638 pos rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68276000: uvm_test_top.env.sb [sb] EDGE #13649 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68281000: uvm_test_top.env.sb [sb] EDGE #13650 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68436000: uvm_test_top.env.sb [sb] EDGE #13681 neg rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68441000: uvm_test_top.env.sb [sb] EDGE #13682 pos rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68496000: uvm_test_top.env.sb [sb] EDGE #13693 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68501000: uvm_test_top.env.sb [sb] EDGE #13694 pos rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68586000: uvm_test_top.env.sb [sb] EDGE #13711 neg rst=0 we=1 div=8: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68591000: uvm_test_top.env.sb [sb] EDGE #13712 pos rst=0 we=1 div=8: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68806000: uvm_test_top.env.sb [sb] EDGE #13755 neg rst=0 we=1 div=21: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68811000: uvm_test_top.env.sb [sb] EDGE #13756 pos rst=0 we=1 div=21: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68816000: uvm_test_top.env.sb [sb] EDGE #13757 neg rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68821000: uvm_test_top.env.sb [sb] EDGE #13758 pos rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68866000: uvm_test_top.env.sb [sb] EDGE #13767 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 68871000: uvm_test_top.env.sb [sb] EDGE #13768 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69016000: uvm_test_top.env.sb [sb] EDGE #13797 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69021000: uvm_test_top.env.sb [sb] EDGE #13798 pos rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69216000: uvm_test_top.env.sb [sb] EDGE #13837 neg rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69221000: uvm_test_top.env.sb [sb] EDGE #13838 pos rst=0 we=1 div=15: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69476000: uvm_test_top.env.sb [sb] EDGE #13889 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69481000: uvm_test_top.env.sb [sb] EDGE #13890 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69636000: uvm_test_top.env.sb [sb] EDGE #13921 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69641000: uvm_test_top.env.sb [sb] EDGE #13922 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69726000: uvm_test_top.env.sb [sb] EDGE #13939 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69731000: uvm_test_top.env.sb [sb] EDGE #13940 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69936000: uvm_test_top.env.sb [sb] EDGE #13981 neg rst=0 we=1 div=26: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69941000: uvm_test_top.env.sb [sb] EDGE #13982 pos rst=0 we=1 div=26: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69956000: uvm_test_top.env.sb [sb] EDGE #13985 neg rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 69961000: uvm_test_top.env.sb [sb] EDGE #13986 pos rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70076000: uvm_test_top.env.sb [sb] EDGE #14009 neg rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70081000: uvm_test_top.env.sb [sb] EDGE #14010 pos rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70156000: uvm_test_top.env.sb [sb] EDGE #14025 neg rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70161000: uvm_test_top.env.sb [sb] EDGE #14026 pos rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70256000: uvm_test_top.env.sb [sb] EDGE #14045 neg rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70261000: uvm_test_top.env.sb [sb] EDGE #14046 pos rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70276000: uvm_test_top.env.sb [sb] EDGE #14049 neg rst=0 we=1 div=31: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70281000: uvm_test_top.env.sb [sb] EDGE #14050 pos rst=0 we=1 div=31: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70356000: uvm_test_top.env.sb [sb] EDGE #14065 neg rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70361000: uvm_test_top.env.sb [sb] EDGE #14066 pos rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70396000: uvm_test_top.env.sb [sb] EDGE #14073 neg rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70401000: uvm_test_top.env.sb [sb] EDGE #14074 pos rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70556000: uvm_test_top.env.sb [sb] EDGE #14105 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70561000: uvm_test_top.env.sb [sb] EDGE #14106 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70726000: uvm_test_top.env.sb [sb] EDGE #14139 neg rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70731000: uvm_test_top.env.sb [sb] EDGE #14140 pos rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70746000: uvm_test_top.env.sb [sb] EDGE #14143 neg rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70751000: uvm_test_top.env.sb [sb] EDGE #14144 pos rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70926000: uvm_test_top.env.sb [sb] EDGE #14179 neg rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 70931000: uvm_test_top.env.sb [sb] EDGE #14180 pos rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71216000: uvm_test_top.env.sb [sb] EDGE #14237 neg rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71221000: uvm_test_top.env.sb [sb] EDGE #14238 pos rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71526000: uvm_test_top.env.sb [sb] EDGE #14299 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71531000: uvm_test_top.env.sb [sb] EDGE #14300 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71596000: uvm_test_top.env.sb [sb] EDGE #14313 neg rst=0 we=1 div=15: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71601000: uvm_test_top.env.sb [sb] EDGE #14314 pos rst=0 we=1 div=15: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71666000: uvm_test_top.env.sb [sb] EDGE #14327 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71671000: uvm_test_top.env.sb [sb] EDGE #14328 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71836000: uvm_test_top.env.sb [sb] EDGE #14361 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71841000: uvm_test_top.env.sb [sb] EDGE #14362 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71866000: uvm_test_top.env.sb [sb] EDGE #14367 neg rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71871000: uvm_test_top.env.sb [sb] EDGE #14368 pos rst=0 we=1 div=14: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71946000: uvm_test_top.env.sb [sb] EDGE #14383 neg rst=0 we=1 div=3: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71951000: uvm_test_top.env.sb [sb] EDGE #14384 pos rst=0 we=1 div=3: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72086000: uvm_test_top.env.sb [sb] EDGE #14411 neg rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72091000: uvm_test_top.env.sb [sb] EDGE #14412 pos rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72366000: uvm_test_top.env.sb [sb] EDGE #14467 neg rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72371000: uvm_test_top.env.sb [sb] EDGE #14468 pos rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72386000: uvm_test_top.env.sb [sb] EDGE #14471 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72391000: uvm_test_top.env.sb [sb] EDGE #14472 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72566000: uvm_test_top.env.sb [sb] EDGE #14507 neg rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72571000: uvm_test_top.env.sb [sb] EDGE #14508 pos rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72586000: uvm_test_top.env.sb [sb] EDGE #14511 neg rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72591000: uvm_test_top.env.sb [sb] EDGE #14512 pos rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72626000: uvm_test_top.env.sb [sb] EDGE #14519 neg rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72631000: uvm_test_top.env.sb [sb] EDGE #14520 pos rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72666000: uvm_test_top.env.sb [sb] EDGE #14527 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72671000: uvm_test_top.env.sb [sb] EDGE #14528 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72946000: uvm_test_top.env.sb [sb] EDGE #14583 neg rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 72951000: uvm_test_top.env.sb [sb] EDGE #14584 pos rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73116000: uvm_test_top.env.sb [sb] EDGE #14617 neg rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73121000: uvm_test_top.env.sb [sb] EDGE #14618 pos rst=0 we=1 div=8: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73176000: uvm_test_top.env.sb [sb] EDGE #14629 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73181000: uvm_test_top.env.sb [sb] EDGE #14630 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73186000: uvm_test_top.env.sb [sb] EDGE #14631 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73191000: uvm_test_top.env.sb [sb] EDGE #14632 pos rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73416000: uvm_test_top.env.sb [sb] EDGE #14677 neg rst=0 we=1 div=34: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 73421000: uvm_test_top.env.sb [sb] EDGE #14678 pos rst=0 we=1 div=34: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 74266000: uvm_test_top.env.sb [sb] EDGE #14847 neg rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 74271000: uvm_test_top.env.sb [sb] EDGE #14848 pos rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 74296000: uvm_test_top.env.sb [sb] EDGE #14853 neg rst=0 we=1 div=209: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 74301000: uvm_test_top.env.sb [sb] EDGE #14854 pos rst=0 we=1 div=209: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 79076000: uvm_test_top.env.sb [sb] EDGE #15809 neg rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 79081000: uvm_test_top.env.sb [sb] EDGE #15810 pos rst=0 we=1 div=9: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 79246000: uvm_test_top.env.sb [sb] EDGE #15843 neg rst=0 we=1 div=125: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 79251000: uvm_test_top.env.sb [sb] EDGE #15844 pos rst=0 we=1 div=125: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 82956000: uvm_test_top.env.sb [sb] EDGE #16585 neg rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 82961000: uvm_test_top.env.sb [sb] EDGE #16586 pos rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83086000: uvm_test_top.env.sb [sb] EDGE #16611 neg rst=0 we=1 div=37: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83091000: uvm_test_top.env.sb [sb] EDGE #16612 pos rst=0 we=1 div=37: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83106000: uvm_test_top.env.sb [sb] EDGE #16615 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83111000: uvm_test_top.env.sb [sb] EDGE #16616 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83136000: uvm_test_top.env.sb [sb] EDGE #16621 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83141000: uvm_test_top.env.sb [sb] EDGE #16622 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83316000: uvm_test_top.env.sb [sb] EDGE #16657 neg rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83321000: uvm_test_top.env.sb [sb] EDGE #16658 pos rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83446000: uvm_test_top.env.sb [sb] EDGE #16683 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83451000: uvm_test_top.env.sb [sb] EDGE #16684 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83556000: uvm_test_top.env.sb [sb] EDGE #16705 neg rst=0 we=1 div=255: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 83561000: uvm_test_top.env.sb [sb] EDGE #16706 pos rst=0 we=1 div=255: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 90886000: uvm_test_top.env.sb [sb] EDGE #18171 neg rst=0 we=1 div=16: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 90891000: uvm_test_top.env.sb [sb] EDGE #18172 pos rst=0 we=1 div=16: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91336000: uvm_test_top.env.sb [sb] EDGE #18261 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91341000: uvm_test_top.env.sb [sb] EDGE #18262 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91526000: uvm_test_top.env.sb [sb] EDGE #18299 neg rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91531000: uvm_test_top.env.sb [sb] EDGE #18300 pos rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91606000: uvm_test_top.env.sb [sb] EDGE #18315 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91611000: uvm_test_top.env.sb [sb] EDGE #18316 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91816000: uvm_test_top.env.sb [sb] EDGE #18357 neg rst=1 we=0 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91821000: uvm_test_top.env.sb [sb] EDGE #18358 pos rst=1 we=0 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91826000: uvm_test_top.env.sb [sb] EDGE #18359 neg rst=1 we=0 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91831000: uvm_test_top.env.sb [sb] EDGE #18360 pos rst=1 we=0 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91866000: uvm_test_top.env.sb [sb] EDGE #18367 neg rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91871000: uvm_test_top.env.sb [sb] EDGE #18368 pos rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91896000: uvm_test_top.env.sb [sb] EDGE #18373 neg rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91901000: uvm_test_top.env.sb [sb] EDGE #18374 pos rst=0 we=1 div=11: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92126000: uvm_test_top.env.sb [sb] EDGE #18419 neg rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92131000: uvm_test_top.env.sb [sb] EDGE #18420 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92226000: uvm_test_top.env.sb [sb] EDGE #18439 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92231000: uvm_test_top.env.sb [sb] EDGE #18440 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92426000: uvm_test_top.env.sb [sb] EDGE #18479 neg rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92431000: uvm_test_top.env.sb [sb] EDGE #18480 pos rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92466000: uvm_test_top.env.sb [sb] EDGE #18487 neg rst=0 we=1 div=248: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 92471000: uvm_test_top.env.sb [sb] EDGE #18488 pos rst=0 we=1 div=248: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 95846000: uvm_test_top.env.sb [sb] EDGE #19163 neg rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 95851000: uvm_test_top.env.sb [sb] EDGE #19164 pos rst=0 we=1 div=3: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 95856000: uvm_test_top.env.sb [sb] EDGE #19165 neg rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 95861000: uvm_test_top.env.sb [sb] EDGE #19166 pos rst=0 we=1 div=12: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 96016000: uvm_test_top.env.sb [sb] EDGE #19197 neg rst=0 we=1 div=10: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 96021000: uvm_test_top.env.sb [sb] EDGE #19198 pos rst=0 we=1 div=10: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 96316000: uvm_test_top.env.sb [sb] EDGE #19257 neg rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 96321000: uvm_test_top.env.sb [sb] EDGE #19258 pos rst=0 we=1 div=255: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 102966000: uvm_test_top.env.sb [sb] EDGE #20587 neg rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 102971000: uvm_test_top.env.sb [sb] EDGE #20588 pos rst=0 we=1 div=7: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 102986000: uvm_test_top.env.sb [sb] EDGE #20591 neg rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 102991000: uvm_test_top.env.sb [sb] EDGE #20592 pos rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103006000: uvm_test_top.env.sb [sb] EDGE #20595 neg rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103011000: uvm_test_top.env.sb [sb] EDGE #20596 pos rst=0 we=1 div=6: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103086000: uvm_test_top.env.sb [sb] EDGE #20611 neg rst=0 we=1 div=40: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103091000: uvm_test_top.env.sb [sb] EDGE #20612 pos rst=0 we=1 div=40: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103606000: uvm_test_top.env.sb [sb] EDGE #20715 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103611000: uvm_test_top.env.sb [sb] EDGE #20716 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103826000: uvm_test_top.env.sb [sb] EDGE #20759 neg rst=0 we=1 div=215: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103831000: uvm_test_top.env.sb [sb] EDGE #20760 pos rst=0 we=1 div=215: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103836000: uvm_test_top.env.sb [sb] EDGE #20761 neg rst=0 we=1 div=31: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 103841000: uvm_test_top.env.sb [sb] EDGE #20762 pos rst=0 we=1 div=31: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 104326000: uvm_test_top.env.sb [sb] EDGE #20859 neg rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 104331000: uvm_test_top.env.sb [sb] EDGE #20860 pos rst=0 we=1 div=13: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 104346000: uvm_test_top.env.sb [sb] EDGE #20863 neg rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 104351000: uvm_test_top.env.sb [sb] EDGE #20864 pos rst=0 we=1 div=13: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 104466000: uvm_test_top.env.sb [sb] EDGE #20887 neg rst=0 we=1 div=28: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 104471000: uvm_test_top.env.sb [sb] EDGE #20888 pos rst=0 we=1 div=28: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105106000: uvm_test_top.env.sb [sb] EDGE #21015 neg rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105111000: uvm_test_top.env.sb [sb] EDGE #21016 pos rst=0 we=1 div=11: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105146000: uvm_test_top.env.sb [sb] EDGE #21023 neg rst=0 we=1 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105151000: uvm_test_top.env.sb [sb] EDGE #21024 pos rst=0 we=1 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105186000: uvm_test_top.env.sb [sb] EDGE #21031 neg rst=0 we=1 div=27: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105191000: uvm_test_top.env.sb [sb] EDGE #21032 pos rst=0 we=1 div=27: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105216000: uvm_test_top.env.sb [sb] EDGE #21037 neg rst=1 we=0 div=209: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105221000: uvm_test_top.env.sb [sb] EDGE #21038 pos rst=1 we=0 div=209: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105226000: uvm_test_top.env.sb [sb] EDGE #21039 neg rst=1 we=0 div=209: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105231000: uvm_test_top.env.sb [sb] EDGE #21040 pos rst=1 we=0 div=209: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105456000: uvm_test_top.env.sb [sb] EDGE #21085 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105461000: uvm_test_top.env.sb [sb] EDGE #21086 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105526000: uvm_test_top.env.sb [sb] EDGE #21099 neg rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105531000: uvm_test_top.env.sb [sb] EDGE #21100 pos rst=0 we=1 div=10: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105546000: uvm_test_top.env.sb [sb] EDGE #21103 neg rst=0 we=1 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105551000: uvm_test_top.env.sb [sb] EDGE #21104 pos rst=0 we=1 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105566000: uvm_test_top.env.sb [sb] EDGE #21107 neg rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105571000: uvm_test_top.env.sb [sb] EDGE #21108 pos rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105746000: uvm_test_top.env.sb [sb] EDGE #21143 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105751000: uvm_test_top.env.sb [sb] EDGE #21144 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105906000: uvm_test_top.env.sb [sb] EDGE #21175 neg rst=0 we=1 div=217: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105911000: uvm_test_top.env.sb [sb] EDGE #21176 pos rst=0 we=1 div=217: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105926000: uvm_test_top.env.sb [sb] EDGE #21179 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 105931000: uvm_test_top.env.sb [sb] EDGE #21180 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106096000: uvm_test_top.env.sb [sb] EDGE #21213 neg rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106101000: uvm_test_top.env.sb [sb] EDGE #21214 pos rst=0 we=1 div=9: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106196000: uvm_test_top.env.sb [sb] EDGE #21233 neg rst=0 we=1 div=16: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106201000: uvm_test_top.env.sb [sb] EDGE #21234 pos rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106216000: uvm_test_top.env.sb [sb] EDGE #21237 neg rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106221000: uvm_test_top.env.sb [sb] EDGE #21238 pos rst=0 we=1 div=7: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106266000: uvm_test_top.env.sb [sb] EDGE #21247 neg rst=0 we=1 div=24: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106271000: uvm_test_top.env.sb [sb] EDGE #21248 pos rst=0 we=1 div=24: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106296000: uvm_test_top.env.sb [sb] EDGE #21253 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106301000: uvm_test_top.env.sb [sb] EDGE #21254 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106426000: uvm_test_top.env.sb [sb] EDGE #21279 neg rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106431000: uvm_test_top.env.sb [sb] EDGE #21280 pos rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106496000: uvm_test_top.env.sb [sb] EDGE #21293 neg rst=1 we=0 div=89: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106501000: uvm_test_top.env.sb [sb] EDGE #21294 pos rst=1 we=0 div=89: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106506000: uvm_test_top.env.sb [sb] EDGE #21295 neg rst=1 we=0 div=89: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106511000: uvm_test_top.env.sb [sb] EDGE #21296 pos rst=1 we=0 div=89: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 108956000: uvm_test_top.env.sb [sb] EDGE #21785 neg rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 108961000: uvm_test_top.env.sb [sb] EDGE #21786 pos rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 108986000: uvm_test_top.env.sb [sb] EDGE #21791 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 108991000: uvm_test_top.env.sb [sb] EDGE #21792 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 108996000: uvm_test_top.env.sb [sb] EDGE #21793 neg rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109001000: uvm_test_top.env.sb [sb] EDGE #21794 pos rst=0 we=1 div=6: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109216000: uvm_test_top.env.sb [sb] EDGE #21837 neg rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109221000: uvm_test_top.env.sb [sb] EDGE #21838 pos rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109226000: uvm_test_top.env.sb [sb] EDGE #21839 neg rst=0 we=1 div=5: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109231000: uvm_test_top.env.sb [sb] EDGE #21840 pos rst=0 we=1 div=5: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109286000: uvm_test_top.env.sb [sb] EDGE #21851 neg rst=0 we=1 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109291000: uvm_test_top.env.sb [sb] EDGE #21852 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109356000: uvm_test_top.env.sb [sb] EDGE #21865 neg rst=0 we=1 div=40: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109361000: uvm_test_top.env.sb [sb] EDGE #21866 pos rst=0 we=1 div=40: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109616000: uvm_test_top.env.sb [sb] EDGE #21917 neg rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109621000: uvm_test_top.env.sb [sb] EDGE #21918 pos rst=0 we=1 div=14: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109826000: uvm_test_top.env.sb [sb] EDGE #21959 neg rst=0 we=1 div=27: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109831000: uvm_test_top.env.sb [sb] EDGE #21960 pos rst=0 we=1 div=27: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109856000: uvm_test_top.env.sb [sb] EDGE #21965 neg rst=1 we=0 div=54: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109861000: uvm_test_top.env.sb [sb] EDGE #21966 pos rst=1 we=0 div=54: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109866000: uvm_test_top.env.sb [sb] EDGE #21967 neg rst=1 we=0 div=54: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109871000: uvm_test_top.env.sb [sb] EDGE #21968 pos rst=1 we=0 div=54: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109946000: uvm_test_top.env.sb [sb] EDGE #21983 neg rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109951000: uvm_test_top.env.sb [sb] EDGE #21984 pos rst=0 we=1 div=1: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109976000: uvm_test_top.env.sb [sb] EDGE #21989 neg rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 109981000: uvm_test_top.env.sb [sb] EDGE #21990 pos rst=0 we=1 div=16: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 110006000: uvm_test_top.env.sb [sb] EDGE #21995 neg rst=0 we=1 div=31: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 110011000: uvm_test_top.env.sb [sb] EDGE #21996 pos rst=0 we=1 div=31: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 110026000: uvm_test_top.env.sb [sb] EDGE #21999 neg rst=0 we=1 div=24: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 110031000: uvm_test_top.env.sb [sb] EDGE #22000 pos rst=0 we=1 div=24: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 110136000: uvm_test_top.env.sb [sb] EDGE #22021 neg rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 110141000: uvm_test_top.env.sb [sb] EDGE #22022 pos rst=0 we=1 div=4: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 110551000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(134) @ 110551000: uvm_test_top.env.sb [sb] summary: edges_checked=22104 matched=22104 mismatched=0 resets=31 writes=230 periods_ok=450 periods_bad=0 high_ok=525 high_bad=0 cg_div=100.0% cg_wr=100.0% cg_rst=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  575
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   571
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 110551 ns  Iteration: 55  Instance: /top
+---- summary (cd_demo_test)
+summary: edges_checked=22104 matched=22104 mismatched=0 resets=31 writes=230 periods_ok=450 periods_bad=0 high_ok=525 high_bad=0 cg_div=100.0% cg_wr=100.0% cg_rst=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0

@@ -1,0 +1,241 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=cd_demo_test -coverage -do cov.do -c -sv_seed 1 vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.cd_cfg_pkg(fast)
+# Loading work.cd_tlm_pkg(fast)
+# Loading work.cd_seq_pkg(fast)
+# Loading work.cd_chk_pkg(fast)
+# Loading work.cd_agent_pkg(fast)
+# Loading work.cd_env_pkg(fast)
+# Loading work.cd_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.cd_if(fast)
+# Loading work.clk_div(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test cd_demo_test...
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 36000: uvm_test_top.env.sb [sb] EDGE #1 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 41000: uvm_test_top.env.sb [sb] EDGE #2 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 46000: uvm_test_top.env.sb [sb] EDGE #3 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 51000: uvm_test_top.env.sb [sb] EDGE #4 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 56000: uvm_test_top.env.sb [sb] EDGE #5 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 61000: uvm_test_top.env.sb [sb] EDGE #6 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 66000: uvm_test_top.env.sb [sb] EDGE #7 neg rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 71000: uvm_test_top.env.sb [sb] EDGE #8 pos rst=1 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 76000: uvm_test_top.env.sb [sb] EDGE #9 neg rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 81000: uvm_test_top.env.sb [sb] EDGE #10 pos rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 86000: uvm_test_top.env.sb [sb] EDGE #11 neg rst=0 we=0 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 91000: uvm_test_top.env.sb [sb] EDGE #12 pos rst=0 we=0 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 96000: uvm_test_top.env.sb [sb] EDGE #13 neg rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 101000: uvm_test_top.env.sb [sb] EDGE #14 pos rst=0 we=0 div=0: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 106000: uvm_test_top.env.sb [sb] EDGE #15 neg rst=0 we=0 div=225: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 111000: uvm_test_top.env.sb [sb] EDGE #16 pos rst=0 we=0 div=225: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 116000: uvm_test_top.env.sb [sb] EDGE #17 neg rst=0 we=0 div=75: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 121000: uvm_test_top.env.sb [sb] EDGE #18 pos rst=0 we=0 div=75: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 126000: uvm_test_top.env.sb [sb] EDGE #19 neg rst=0 we=0 div=217: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 131000: uvm_test_top.env.sb [sb] EDGE #20 pos rst=0 we=0 div=217: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 136000: uvm_test_top.env.sb [sb] EDGE #21 neg rst=0 we=0 div=157: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 141000: uvm_test_top.env.sb [sb] EDGE #22 pos rst=0 we=0 div=157: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 146000: uvm_test_top.env.sb [sb] EDGE #23 neg rst=0 we=0 div=141: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 151000: uvm_test_top.env.sb [sb] EDGE #24 pos rst=0 we=0 div=141: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 156000: uvm_test_top.env.sb [sb] EDGE #25 neg rst=0 we=0 div=105: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 161000: uvm_test_top.env.sb [sb] EDGE #26 pos rst=0 we=0 div=105: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 166000: uvm_test_top.env.sb [sb] EDGE #27 neg rst=0 we=0 div=18: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 171000: uvm_test_top.env.sb [sb] EDGE #28 pos rst=0 we=0 div=18: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 176000: uvm_test_top.env.sb [sb] EDGE #29 neg rst=0 we=0 div=167: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 181000: uvm_test_top.env.sb [sb] EDGE #30 pos rst=0 we=0 div=167: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 186000: uvm_test_top.env.sb [sb] EDGE #31 neg rst=0 we=0 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 191000: uvm_test_top.env.sb [sb] EDGE #32 pos rst=0 we=0 div=4: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 196000: uvm_test_top.env.sb [sb] EDGE #33 neg rst=0 we=0 div=228: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 201000: uvm_test_top.env.sb [sb] EDGE #34 pos rst=0 we=0 div=228: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 206000: uvm_test_top.env.sb [sb] EDGE #35 neg rst=0 we=0 div=72: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 211000: uvm_test_top.env.sb [sb] EDGE #36 pos rst=0 we=0 div=72: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 216000: uvm_test_top.env.sb [sb] EDGE #37 neg rst=0 we=0 div=181: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 221000: uvm_test_top.env.sb [sb] EDGE #38 pos rst=0 we=0 div=181: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 226000: uvm_test_top.env.sb [sb] EDGE #39 neg rst=0 we=0 div=113: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 231000: uvm_test_top.env.sb [sb] EDGE #40 pos rst=0 we=0 div=113: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 236000: uvm_test_top.env.sb [sb] EDGE #41 neg rst=0 we=0 div=249: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 241000: uvm_test_top.env.sb [sb] EDGE #42 pos rst=0 we=0 div=249: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 246000: uvm_test_top.env.sb [sb] EDGE #43 neg rst=0 we=0 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 251000: uvm_test_top.env.sb [sb] EDGE #44 pos rst=0 we=0 div=12: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 256000: uvm_test_top.env.sb [sb] EDGE #45 neg rst=0 we=0 div=239: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 261000: uvm_test_top.env.sb [sb] EDGE #46 pos rst=0 we=0 div=239: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 266000: uvm_test_top.env.sb [sb] EDGE #47 neg rst=0 we=0 div=41: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 271000: uvm_test_top.env.sb [sb] EDGE #48 pos rst=0 we=0 div=41: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 276000: uvm_test_top.env.sb [sb] EDGE #49 neg rst=0 we=0 div=174: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 281000: uvm_test_top.env.sb [sb] EDGE #50 pos rst=0 we=0 div=174: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 286000: uvm_test_top.env.sb [sb] EDGE #51 neg rst=0 we=0 div=193: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 291000: uvm_test_top.env.sb [sb] EDGE #52 pos rst=0 we=0 div=193: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 296000: uvm_test_top.env.sb [sb] EDGE #53 neg rst=0 we=0 div=246: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 301000: uvm_test_top.env.sb [sb] EDGE #54 pos rst=0 we=0 div=246: EXPECTED out=1 ACTUAL out=1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 306000: uvm_test_top.env.sb [sb] EDGE #55 neg rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(70) @ 311000: uvm_test_top.env.sb [sb] EDGE #56 pos rst=0 we=1 div=0: EXPECTED out=0 ACTUAL out=0 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 316000: uvm_test_top.env.sb [sb] EDGE #57 neg rst=0 we=0 div=170: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 321000: uvm_test_top.env.sb [sb] EDGE #58 pos rst=0 we=0 div=170: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 326000: uvm_test_top.env.sb [sb] EDGE #59 neg rst=0 we=0 div=174: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 331000: uvm_test_top.env.sb [sb] EDGE #60 pos rst=0 we=0 div=174: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 336000: uvm_test_top.env.sb [sb] EDGE #61 neg rst=0 we=0 div=38: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 341000: uvm_test_top.env.sb [sb] EDGE #62 pos rst=0 we=0 div=38: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 346000: uvm_test_top.env.sb [sb] EDGE #63 neg rst=0 we=0 div=40: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 351000: uvm_test_top.env.sb [sb] EDGE #64 pos rst=0 we=0 div=40: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 356000: uvm_test_top.env.sb [sb] EDGE #65 neg rst=0 we=0 div=48: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 361000: uvm_test_top.env.sb [sb] EDGE #66 pos rst=0 we=0 div=48: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 366000: uvm_test_top.env.sb [sb] EDGE #67 neg rst=0 we=0 div=249: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 371000: uvm_test_top.env.sb [sb] EDGE #68 pos rst=0 we=0 div=249: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 376000: uvm_test_top.env.sb [sb] EDGE #69 neg rst=0 we=0 div=57: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 381000: uvm_test_top.env.sb [sb] EDGE #70 pos rst=0 we=0 div=57: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 386000: uvm_test_top.env.sb [sb] EDGE #71 neg rst=0 we=0 div=243: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 391000: uvm_test_top.env.sb [sb] EDGE #72 pos rst=0 we=0 div=243: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 396000: uvm_test_top.env.sb [sb] EDGE #73 neg rst=0 we=0 div=218: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 401000: uvm_test_top.env.sb [sb] EDGE #74 pos rst=0 we=0 div=218: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 406000: uvm_test_top.env.sb [sb] EDGE #75 neg rst=0 we=0 div=118: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 411000: uvm_test_top.env.sb [sb] EDGE #76 pos rst=0 we=0 div=118: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 416000: uvm_test_top.env.sb [sb] EDGE #77 neg rst=0 we=0 div=191: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 421000: uvm_test_top.env.sb [sb] EDGE #78 pos rst=0 we=0 div=191: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 426000: uvm_test_top.env.sb [sb] EDGE #79 neg rst=0 we=0 div=220: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 431000: uvm_test_top.env.sb [sb] EDGE #80 pos rst=0 we=0 div=220: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 436000: uvm_test_top.env.sb [sb] EDGE #81 neg rst=0 we=0 div=76: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 441000: uvm_test_top.env.sb [sb] EDGE #82 pos rst=0 we=0 div=76: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 446000: uvm_test_top.env.sb [sb] EDGE #83 neg rst=0 we=0 div=65: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 451000: uvm_test_top.env.sb [sb] EDGE #84 pos rst=0 we=0 div=65: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 456000: uvm_test_top.env.sb [sb] EDGE #85 neg rst=0 we=0 div=213: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 461000: uvm_test_top.env.sb [sb] EDGE #86 pos rst=0 we=0 div=213: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 466000: uvm_test_top.env.sb [sb] EDGE #87 neg rst=0 we=0 div=5: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 471000: uvm_test_top.env.sb [sb] EDGE #88 pos rst=0 we=0 div=5: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 476000: uvm_test_top.env.sb [sb] EDGE #89 neg rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 481000: uvm_test_top.env.sb [sb] EDGE #90 pos rst=0 we=1 div=1: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 486000: uvm_test_top.env.sb [sb] EDGE #91 neg rst=0 we=0 div=19: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 491000: uvm_test_top.env.sb [sb] EDGE #92 pos rst=0 we=0 div=19: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 496000: uvm_test_top.env.sb [sb] EDGE #93 neg rst=0 we=0 div=221: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 501000: uvm_test_top.env.sb [sb] EDGE #94 pos rst=0 we=0 div=221: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 506000: uvm_test_top.env.sb [sb] EDGE #95 neg rst=0 we=0 div=50: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 511000: uvm_test_top.env.sb [sb] EDGE #96 pos rst=0 we=0 div=50: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 516000: uvm_test_top.env.sb [sb] EDGE #97 neg rst=0 we=0 div=89: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 521000: uvm_test_top.env.sb [sb] EDGE #98 pos rst=0 we=0 div=89: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 526000: uvm_test_top.env.sb [sb] EDGE #99 neg rst=0 we=0 div=102: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 531000: uvm_test_top.env.sb [sb] EDGE #100 pos rst=0 we=0 div=102: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 536000: uvm_test_top.env.sb [sb] EDGE #101 neg rst=0 we=0 div=33: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 541000: uvm_test_top.env.sb [sb] EDGE #102 pos rst=0 we=0 div=33: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 546000: uvm_test_top.env.sb [sb] EDGE #103 neg rst=0 we=0 div=188: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 551000: uvm_test_top.env.sb [sb] EDGE #104 pos rst=0 we=0 div=188: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 556000: uvm_test_top.env.sb [sb] EDGE #105 neg rst=0 we=0 div=79: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 561000: uvm_test_top.env.sb [sb] EDGE #106 pos rst=0 we=0 div=79: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 566000: uvm_test_top.env.sb [sb] EDGE #107 neg rst=0 we=0 div=67: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 571000: uvm_test_top.env.sb [sb] EDGE #108 pos rst=0 we=0 div=67: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 576000: uvm_test_top.env.sb [sb] EDGE #109 neg rst=0 we=0 div=16: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 581000: uvm_test_top.env.sb [sb] EDGE #110 pos rst=0 we=0 div=16: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 586000: uvm_test_top.env.sb [sb] EDGE #111 neg rst=0 we=0 div=234: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 591000: uvm_test_top.env.sb [sb] EDGE #112 pos rst=0 we=0 div=234: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 596000: uvm_test_top.env.sb [sb] EDGE #113 neg rst=0 we=0 div=23: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 601000: uvm_test_top.env.sb [sb] EDGE #114 pos rst=0 we=0 div=23: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 606000: uvm_test_top.env.sb [sb] EDGE #115 neg rst=0 we=0 div=202: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 611000: uvm_test_top.env.sb [sb] EDGE #116 pos rst=0 we=0 div=202: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 616000: uvm_test_top.env.sb [sb] EDGE #117 neg rst=0 we=0 div=181: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 621000: uvm_test_top.env.sb [sb] EDGE #118 pos rst=0 we=0 div=181: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 626000: uvm_test_top.env.sb [sb] EDGE #119 neg rst=0 we=0 div=168: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 631000: uvm_test_top.env.sb [sb] EDGE #120 pos rst=0 we=0 div=168: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 636000: uvm_test_top.env.sb [sb] EDGE #121 neg rst=0 we=0 div=135: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 641000: uvm_test_top.env.sb [sb] EDGE #122 pos rst=0 we=0 div=135: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 646000: uvm_test_top.env.sb [sb] EDGE #123 neg rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 651000: uvm_test_top.env.sb [sb] EDGE #124 pos rst=0 we=1 div=2: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 656000: uvm_test_top.env.sb [sb] EDGE #125 neg rst=0 we=0 div=174: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 661000: uvm_test_top.env.sb [sb] EDGE #126 pos rst=0 we=0 div=174: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 666000: uvm_test_top.env.sb [sb] EDGE #127 neg rst=0 we=0 div=63: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 671000: uvm_test_top.env.sb [sb] EDGE #128 pos rst=0 we=0 div=63: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 676000: uvm_test_top.env.sb [sb] EDGE #129 neg rst=0 we=0 div=207: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 681000: uvm_test_top.env.sb [sb] EDGE #130 pos rst=0 we=0 div=207: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 686000: uvm_test_top.env.sb [sb] EDGE #131 neg rst=0 we=0 div=203: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 691000: uvm_test_top.env.sb [sb] EDGE #132 pos rst=0 we=0 div=203: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 696000: uvm_test_top.env.sb [sb] EDGE #133 neg rst=0 we=0 div=164: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 701000: uvm_test_top.env.sb [sb] EDGE #134 pos rst=0 we=0 div=164: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 706000: uvm_test_top.env.sb [sb] EDGE #135 neg rst=0 we=0 div=217: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 711000: uvm_test_top.env.sb [sb] EDGE #136 pos rst=0 we=0 div=217: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 716000: uvm_test_top.env.sb [sb] EDGE #137 neg rst=0 we=0 div=172: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 721000: uvm_test_top.env.sb [sb] EDGE #138 pos rst=0 we=0 div=172: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 726000: uvm_test_top.env.sb [sb] EDGE #139 neg rst=0 we=0 div=87: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 731000: uvm_test_top.env.sb [sb] EDGE #140 pos rst=0 we=0 div=87: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 736000: uvm_test_top.env.sb [sb] EDGE #141 neg rst=0 we=0 div=25: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 741000: uvm_test_top.env.sb [sb] EDGE #142 pos rst=0 we=0 div=25: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 746000: uvm_test_top.env.sb [sb] EDGE #143 neg rst=0 we=0 div=138: EXPECTED out=0 ACTUAL out=1 MISMATCHED
+# ... [log trimmed for the repository: 10397 lines in the full run, the lines above are the first ones, the report below is the end of the run] ...
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110391000: uvm_test_top.env.sb [sb] EDGE #22072 pos rst=0 we=0 div=122: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110396000: uvm_test_top.env.sb [sb] EDGE #22073 neg rst=0 we=0 div=25: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110401000: uvm_test_top.env.sb [sb] EDGE #22074 pos rst=0 we=0 div=25: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110426000: uvm_test_top.env.sb [sb] EDGE #22079 neg rst=0 we=0 div=203: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110431000: uvm_test_top.env.sb [sb] EDGE #22080 pos rst=0 we=0 div=203: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110436000: uvm_test_top.env.sb [sb] EDGE #22081 neg rst=0 we=0 div=139: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110441000: uvm_test_top.env.sb [sb] EDGE #22082 pos rst=0 we=0 div=139: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110466000: uvm_test_top.env.sb [sb] EDGE #22087 neg rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110471000: uvm_test_top.env.sb [sb] EDGE #22088 pos rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110476000: uvm_test_top.env.sb [sb] EDGE #22089 neg rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110481000: uvm_test_top.env.sb [sb] EDGE #22090 pos rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110506000: uvm_test_top.env.sb [sb] EDGE #22095 neg rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110511000: uvm_test_top.env.sb [sb] EDGE #22096 pos rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110516000: uvm_test_top.env.sb [sb] EDGE #22097 neg rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110521000: uvm_test_top.env.sb [sb] EDGE #22098 pos rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110546000: uvm_test_top.env.sb [sb] EDGE #22103 neg rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(74) @ 110551000: uvm_test_top.env.sb [sb] EDGE #22104 pos rst=0 we=0 div=200: EXPECTED out=1 ACTUAL out=0 MISMATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 110551000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/clk_div/tb/chk/cd_sb.sv(134) @ 110551000: uvm_test_top.env.sb [sb] summary: edges_checked=22104 matched=12156 mismatched=9948 resets=31 writes=230 periods_ok=335 periods_bad=11 high_ok=374 high_bad=13 cg_div=100.0% cg_wr=100.0% cg_rst=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  350
+# UVM_WARNING :    0
+# UVM_ERROR : 9972
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb] 10318
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 110551 ns  Iteration: 55  Instance: /top
+---- summary (cd_demo_test)
+summary: edges_checked=22104 matched=12156 mismatched=9948 resets=31 writes=230 periods_ok=335 periods_bad=11 high_ok=374 high_bad=13 cg_div=100.0% cg_wr=100.0% cg_rst=100.0%
+# UVM_WARNING :    0
+# UVM_ERROR : 9972
+# UVM_FATAL :    0
+simulator errors (assertion failures): 0
