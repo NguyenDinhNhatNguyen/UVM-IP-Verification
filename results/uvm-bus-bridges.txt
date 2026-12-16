@@ -1,0 +1,13 @@
+IP           test             run          seed        result
+------------ ---------------- ------------ ----------- ------
+axil_regfile ax_demo_test     normal       545095034   PASS  (UVM_ERROR=0 assertion_failures=0)
+axil_regfile ax_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=106 assertion_failures=0, first FAIL checkpoint: 3. A3: byte strobes: each lane alone, pairs, none)
+axil_regfile ax_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=107 assertion_failures=0, first FAIL checkpoint: 3. A3: byte strobes: each lane alone, pairs, none)
+apb2wb       br_demo_test     normal       516121212   PASS  (UVM_ERROR=0 assertion_failures=0)
+apb2wb       br_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=199 assertion_failures=0, first FAIL checkpoint: 1. W1: every word, write and read back)
+apb2wb       br_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=40 assertion_failures=0, first FAIL checkpoint: 3. W3: timeouts: the write must not change the memory)
+ahb2apb      ha_demo_test     normal       958966255   PASS  (UVM_ERROR=0 assertion_failures=0)
+ahb2apb      ha_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=692 assertion_failures=0, first FAIL checkpoint: 1. H2: every word, write then read, with an idle clock in be)
+ahb2apb      ha_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=430 assertion_failures=43, first FAIL checkpoint: 5. H6: ERROR responses, the next transfer is cancelled after)
+
+ALL OK

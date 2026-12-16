@@ -1,0 +1,22 @@
+IP           test             run          seed        result
+------------ ---------------- ------------ ----------- ------
+uart_rx      uart_demo_test   normal       804288866   PASS  (UVM_ERROR=0 assertion_failures=0)
+uart_rx      uart_err_test    normal       971120824   PASS  (UVM_ERROR=0 assertion_failures=0)
+uart_rx      uart_demo_test   BUG=1        1           CAUGHT  (UVM_ERROR=24 assertion_failures=0, first FAIL checkpoint: 1. 1.2, 1.3: corner bytes 00 FF 55 AA 01 80)
+spi_master   spi_demo_test    normal       703729634   PASS  (UVM_ERROR=0 assertion_failures=0)
+spi_master   spi_demo_test    BUG=1        1           CAUGHT  (UVM_ERROR=23 assertion_failures=0, first FAIL checkpoint: 1. O1 to O5, I1 to I4: directed lengths 8 1 32 33 64 128 7 1)
+uart_tx      utx_demo_test    normal       1028400928  PASS  (UVM_ERROR=0 assertion_failures=0)
+uart_tx      utx_busy_test    normal       502304204   PASS  (UVM_ERROR=0 assertion_failures=0)
+uart_tx      utx_demo_test    BUG=1        1           CAUGHT  (UVM_ERROR=23 assertion_failures=0, first FAIL checkpoint: 1. corner bytes 00 FF 55 AA 01 80)
+uart_tx      utx_demo_test    BUG=2        1           CAUGHT  (UVM_ERROR=0 assertion_failures=76)
+i2c_master   ic_demo_test     normal       534020655   PASS  (UVM_ERROR=0 assertion_failures=0)
+i2c_master   ic_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=2549 assertion_failures=0, first FAIL checkpoint: 5. R5: read transfers)
+i2c_master   ic_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=1081 assertion_failures=0, first FAIL checkpoint: 4. R4: write transfers, 1 to 8 bytes, corner data)
+spi_slave    ss_demo_test     normal       575059064   PASS  (UVM_ERROR=0 assertion_failures=0)
+spi_slave    ss_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=226 assertion_failures=0, first FAIL checkpoint: 1. S1: every mode, every half period, a byte in each directi)
+spi_slave    ss_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=61 assertion_failures=0, first FAIL checkpoint: 1. S1: every mode, every half period, a byte in each directi)
+uart_fifo    uf_demo_test     normal       203163221   PASS  (UVM_ERROR=0 assertion_failures=0)
+uart_fifo    uf_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=2343 assertion_failures=0, first FAIL checkpoint: 6. U6: fill the receive FIFO with 16 bytes, read nothing, 17)
+uart_fifo    uf_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=2113 assertion_failures=0, first FAIL checkpoint: 6. U6: fill the receive FIFO with 16 bytes, read nothing, 17)
+
+ALL OK

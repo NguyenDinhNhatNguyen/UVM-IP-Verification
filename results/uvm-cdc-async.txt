@@ -1,0 +1,10 @@
+IP           test             run          seed        result
+------------ ---------------- ------------ ----------- ------
+async_fifo   af_demo_test     normal       453452112   PASS  (UVM_ERROR=0 assertion_failures=0)
+async_fifo   af_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=207 assertion_failures=0, first FAIL checkpoint: 1. whole sequence)
+async_fifo   af_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=166 assertion_failures=0, first FAIL checkpoint: 1. whole sequence)
+cdc_handshake ch_demo_test     normal       88355902    PASS  (UVM_ERROR=0 assertion_failures=0)
+cdc_handshake ch_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=222 assertion_failures=0, first FAIL checkpoint: 1. C1: corner data at the first ratio)
+cdc_handshake ch_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=147 assertion_failures=0, first FAIL checkpoint: 1. C1: corner data at the first ratio)
+
+ALL OK

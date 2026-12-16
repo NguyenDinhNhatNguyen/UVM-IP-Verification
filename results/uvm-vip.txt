@@ -1,0 +1,16 @@
+test           seed         bug    result
+vip_apb_test   461235962    -      PASS
+vip_apb_test   728199089    -      PASS
+vip_apb_test   1064672506   -      PASS
+vip_apb_test   560513755    -      PASS
+vip_apb_test   538257943    -      PASS
+vip_uart_test  865056224    -      PASS
+vip_uart_test  1033993388   -      PASS
+vip_uart_test  286222572    -      PASS
+vip_uart_test  354001966    -      PASS
+vip_uart_test  1005525398   -      PASS
+vip_apb_test   1            1      CAUGHT  (** Error: A_STABLE_WAIT: master changed the transfer during a wait state)
+vip_apb_test   1            2      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/apb_sb.sv(29) [APB_SB] MISMATCHED read: EXPECTED 0xa5a50001 ACTUAL RD addr=0x000)
+vip_uart_test  1            3      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/uart_sb.sv(25) [uart_chk_p] MISMATCHED: EXPECTED data=0x1e parity_err=0 frame_er)
+
+ALL OK

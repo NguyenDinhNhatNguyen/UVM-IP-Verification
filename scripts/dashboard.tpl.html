@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UVM-IP-Verification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #eef1f4;
+    --ink: #1c2733;
+    --muted: #556270;
+    --grid: #d5dbe2;
+    --bad: #b03a2e;
+    --l0: #2f6db5; --l1: #2e8b6e; --l2: #8a5a9e; --l3: #a88615; --l4: #b04a5a; --l5: #3d7f95;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    /* layout-viewer grid, 24 px pitch */
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: var(--ink);
+    font: 400 16px/1.5 "Archivo", system-ui, sans-serif;
+  }
+  main { max-width: 1120px; margin: 0 auto; padding: 48px 24px 72px; }
+  header { max-width: 68ch; margin-bottom: 40px; }
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    font-stretch: 72%;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+  header p { margin: 0; color: var(--muted); }
+  .totals { display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .totals b { font-weight: 800; font-stretch: 110%; font-size: 1.25rem; margin-right: 6px; }
+
+  /* the die: one region per repository, sized by its IP count */
+  .die {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: 6px;
+    padding: 6px;
+    background: var(--ink);
+    border-radius: 3px;
+  }
+  .block {
+    background: color-mix(in srgb, var(--c) 9%, white);
+    border-top: 6px solid var(--c);
+    padding: 16px 16px 18px;
+  }
+  .block.l0 { --c: var(--l0); } .block.l1 { --c: var(--l1); } .block.l2 { --c: var(--l2); }
+  .block.l3 { --c: var(--l3); } .block.l4 { --c: var(--l4); } .block.l5 { --c: var(--l5); }
+  .block:has(.cells > :nth-child(10)), .block:last-child { grid-column: 1 / -1; }
+  h2 { margin: 0; font-size: 1.2rem; font-weight: 750; font-stretch: 90%; }
+  h2 a { color: inherit; text-decoration: none; }
+  h2 a:hover { text-decoration: underline; text-decoration-color: var(--c); text-underline-offset: 3px; }
+  .focus { margin: 2px 0 14px; color: var(--muted); font-size: 0.92rem; }
+  .cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 4px; }
+  .cell {
+    display: block;
+    padding: 8px 10px;
+    background: white;
+    border: 1px solid color-mix(in srgb, var(--c) 35%, white);
+    border-left: 4px solid var(--c);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .cell.bad { border-left-color: var(--bad); background: #fbeeec; }
+  .cell:hover { border-color: var(--c); }
+  .cell:focus-visible, h2 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .ip { display: block; font-weight: 650; }
+  .nums { display: block; font-size: 0.8rem; color: var(--muted); }
+  footer { margin-top: 28px; color: var(--muted); font-size: 0.9rem; max-width: 72ch; }
+  footer a { color: var(--ink); }
+  @media (max-width: 760px) { .block:has(.cells > :nth-child(10)) { grid-column: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>UVM-IP-Verification</h1>
+    <p>UVM testbenches for small IP blocks, each with a scoreboard, SVA, functional coverage and bug-injection runs that show the testbench can fail. Every number on this page comes from the last saved regression of each repository, Questa 10.2c with UVM 1.1d.</p>
+    <ul class="totals">
+      <li><b>{{IPS}}</b>IPs and agents</li>
+      <li><b>{{PASS}}</b>normal runs passed</li>
+      <li><b>{{CAUGHT}}</b>bug runs caught</li>
+    </ul>
+  </header>
+  <div class="die">
+{{BLOCKS}}
+  </div>
+  <footer>
+    <p>Open a block to see the IP folder with its spec, test plan and logs. Hover a cell to see which tests ran. A red cell means a normal run failed or a bug run was not caught.</p>
+    <p>Author: Nguyen Dinh Nhat Nguyen. Index repository: <a href="https://github.com/NguyenDinhNhatNguyen/UVM-IP-Verification">UVM-IP-Verification</a>.</p>
+  </footer>
+</main>
+</body>
+</html>

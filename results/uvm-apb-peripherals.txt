@@ -1,0 +1,19 @@
+IP           test             run          seed        result
+------------ ---------------- ------------ ----------- ------
+apb_gpio     gp_demo_test     normal       935511434   PASS  (UVM_ERROR=0 assertion_failures=0)
+apb_gpio     gp_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=175 assertion_failures=0, first FAIL checkpoint: 5. G6: write 0 does nothing, write 1 clears)
+apb_gpio     gp_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=13 assertion_failures=0, first FAIL checkpoint: 3. G4: DATA_IN shows the pins after 2 clocks, a write to it )
+apb_timer    tm_demo_test     normal       989395716   PASS  (UVM_ERROR=0 assertion_failures=0)
+apb_timer    tm_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=78 assertion_failures=0, first FAIL checkpoint: 9. W9, W10: PWM configurations)
+apb_timer    tm_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=266 assertion_failures=0, first FAIL checkpoint: 5. W6: write 0 does nothing, write 1 clears)
+watchdog     wd_demo_test     normal       103534894   PASS  (UVM_ERROR=0 assertion_failures=0)
+watchdog     wd_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=66 assertion_failures=0, first FAIL checkpoint: 1. whole sequence)
+watchdog     wd_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=360 assertion_failures=0, first FAIL checkpoint: 1. whole sequence)
+apb_intc     ir_demo_test     normal       422973617   PASS  (UVM_ERROR=0 assertion_failures=0)
+apb_intc     ir_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=119 assertion_failures=0, first FAIL checkpoint: 3. I3: level sources)
+apb_intc     ir_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=42 assertion_failures=0, first FAIL checkpoint: 3. I3: level sources)
+apb_pwm      pw_demo_test     normal       982923828   PASS  (UVM_ERROR=0 assertion_failures=0)
+apb_pwm      pw_demo_test     BUG=1        1           CAUGHT  (UVM_ERROR=561 assertion_failures=0, first FAIL checkpoint: 2. P2: write and read back, bits above the register width)
+apb_pwm      pw_demo_test     BUG=2        1           CAUGHT  (UVM_ERROR=88 assertion_failures=0, first FAIL checkpoint: 3. P3: period 7 (8 clocks), duties 0, 1, 3, 7, 8, 20)
+
+ALL OK
