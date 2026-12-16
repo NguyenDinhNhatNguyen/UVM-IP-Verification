@@ -1,16 +1,40 @@
-test           seed         bug    result
-vip_apb_test   461235962    -      PASS
-vip_apb_test   728199089    -      PASS
-vip_apb_test   1064672506   -      PASS
-vip_apb_test   560513755    -      PASS
-vip_apb_test   538257943    -      PASS
-vip_uart_test  865056224    -      PASS
-vip_uart_test  1033993388   -      PASS
-vip_uart_test  286222572    -      PASS
-vip_uart_test  354001966    -      PASS
-vip_uart_test  1005525398   -      PASS
-vip_apb_test   1            1      CAUGHT  (** Error: A_STABLE_WAIT: master changed the transfer during a wait state)
-vip_apb_test   1            2      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/apb_sb.sv(29) [APB_SB] MISMATCHED read: EXPECTED 0xa5a50001 ACTUAL RD addr=0x000)
-vip_uart_test  1            3      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/uart_sb.sv(25) [uart_chk_p] MISMATCHED: EXPECTED data=0x1e parity_err=0 frame_er)
+test                 seed         bug    result
+vip_apb_test         345683706    -      PASS
+vip_apb_test         619820896    -      PASS
+vip_apb_test         234502161    -      PASS
+vip_apb_test         1054897826   -      PASS
+vip_apb_test         779175149    -      PASS
+vip_uart_test        529086851    -      PASS
+vip_uart_test        954451828    -      PASS
+vip_uart_test        519104727    -      PASS
+vip_uart_test        642962901    -      PASS
+vip_uart_test        120709055    -      PASS
+vip_reg_test         704245849    -      PASS
+vip_reg_test         1053442716   -      PASS
+vip_reg_test         579878452    -      PASS
+vip_reg_test         1063436802   -      PASS
+vip_reg_test         250276718    -      PASS
+vip_apb_slave_test   621485527    -      PASS
+vip_apb_slave_test   87161373     -      PASS
+vip_apb_slave_test   126769252    -      PASS
+vip_apb_slave_test   278374412    -      PASS
+vip_apb_slave_test   934640655    -      PASS
+vip_spi_test         345123872    -      PASS
+vip_spi_test         645740805    -      PASS
+vip_spi_test         902944808    -      PASS
+vip_spi_test         89866160     -      PASS
+vip_spi_test         416257051    -      PASS
+vip_i2c_test         656902556    -      PASS
+vip_i2c_test         842862691    -      PASS
+vip_i2c_test         385134710    -      PASS
+vip_i2c_test         251340503    -      PASS
+vip_i2c_test         781208143    -      PASS
+vip_apb_test         1            1      CAUGHT  (** Error: A_STABLE_WAIT: master changed the transfer during a wait state)
+vip_apb_test         1            2      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/apb_sb.sv(32) [APB_SB] MISMATCHED read: EXPECTED 0xa5a50001 ACTUAL RD addr=0x000)
+vip_uart_test        1            3      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/uart_sb.sv(25) [uart_chk_p] MISMATCHED: EXPECTED data=0x1e parity_err=0 frame_er)
+vip_reg_test         1            2      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/apb_sb.sv(32) [APB_SB] MISMATCHED read: EXPECTED 0x00000000 ACTUAL RD addr=0x000)
+vip_spi_test         1            4      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/spi_sb.sv(32) [SPI_SB] MISMATCHED transfer 2 mode 0: MASTER 1 bits mosi=0x000000)
+vip_i2c_test         1            5      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/i2c/i2c_monitor.sv(30) [monitor]  STOP after 19 bits, inside a byte)
+vip_apb_slave_test   1            6      CAUGHT  (UVM_ERROR D:/uvm-repos/uvm-vip/selftest/apb_sb.sv(32) [APB_SB] MISMATCHED read: EXPECTED 0xa5a5b6d8 ACTUAL RD addr=0x000)
 
 ALL OK

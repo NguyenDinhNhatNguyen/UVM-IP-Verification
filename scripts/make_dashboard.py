@@ -18,7 +18,7 @@ REPOS = {  # order and one-line focus, the same as the README table
     "uvm-serial-comm": "Serial peripherals: UART, SPI, I2C",
     "uvm-cdc-async": "Clock domain crossing",
     "uvm-fundamentals": "Datapath, memory and control blocks",
-    "uvm-vip": "Reusable APB and UART agents, active and passive",
+    "uvm-vip": "Reusable APB (master, slave, uvm_reg adapter), UART, SPI and I2C agents, active and passive",
 }
 ROW = re.compile(r"^(\S+)\s+(\S+)\s+(normal|BUG=\d+)\s+(\S+)\s+(PASS|FAIL|CAUGHT|NOT CAUGHT)\b")
 # uvm-vip/sim/run_regress.sh prints: test seed bug result, one IP per test (vip_apb_test -> apb agent)
@@ -34,7 +34,8 @@ def parse(path):
             ip, test, run, seed, result = m.groups()
         elif v:
             ip, seed, bug, result = v.groups()
-            ip, test, run = f"{ip} agent", f"vip_{ip}_test", "normal" if bug == "-" else f"BUG={bug}"
+            test, run = f"vip_{ip}_test", "normal" if bug == "-" else f"BUG={bug}"
+            ip = "apb reg adapter" if ip == "reg" else f"{ip} agent"
         else:
             continue
         d = ips.setdefault(ip, {"pass": 0, "fail": 0, "caught": 0, "missed": 0, "tests": set(), "seeds": []})
